@@ -40,27 +40,51 @@ const commandsData = [
     }
   },
   {
+    name: "/discuter",
+    category: "tamagotchi",
+    desc: {
+      fr: "Discute avec Chihiro, l'IA du bot, dans ta langue. Elle se souvient de la conversation dans le salon et refuse les contenus déplacés et les tentatives de lui faire changer de personnage.",
+      en: "Chat with Chihiro, the bot's AI, in your language. She remembers the conversation in the channel and refuses inappropriate content and attempts to make her change character."
+    }
+  },
+  {
+    name: "/effacer_chat",
+    category: "tamagotchi",
+    desc: {
+      fr: "Efface la mémoire de conversation de Chihiro dans ce salon pour repartir de zéro.",
+      en: "Clears Chihiro's conversation memory in this channel to start fresh."
+    }
+  },
+  {
+    name: "/a-propos",
+    category: "tamagotchi",
+    desc: {
+      fr: "Présente le bot : version, nombre de serveurs et de joueurs, crédits, aide et liens vers la documentation et le serveur support.",
+      en: "Introduces the bot: version, server and player counts, credits, help and links to the documentation and support server."
+    }
+  },
+  {
+    name: "/ping",
+    category: "tamagotchi",
+    desc: {
+      fr: "Vérifie la latence et depuis combien de temps Chihiro est en ligne.",
+      en: "Checks Chihiro's latency and how long she has been online."
+    }
+  },
+  {
+    name: "/parametres langue",
+    category: "tamagotchi",
+    desc: {
+      fr: "Choisis la langue de Chihiro parmi le français, l'anglais, l'espagnol, le portugais, l'allemand, le japonais, le russe et le chinois.",
+      en: "Pick Chihiro's language among French, English, Spanish, Portuguese, German, Japanese, Russian and Chinese."
+    }
+  },
+  {
     name: "/chihiro",
     category: "tamagotchi",
     desc: {
       fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux contient aussi la pêche et le Mode École. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls les cadeaux (objets qui ne se mangent pas) retirent des crânes. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie.",
       en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab also holds fishing and School Mode. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only gifts (items you can't eat) remove skulls. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game."
-    }
-  },
-  {
-    name: "/nourrir",
-    category: "tamagotchi",
-    desc: {
-      fr: "Donne à Chihiro un objet de ton inventaire : la nourriture remonte sa faim, et chaque objet est un cadeau qui baisse le Désespoir de 1. Chihiro réagit selon ses goûts de Danganronpa 1 (il adore le Parfum Myrtille et déteste la Barrette Chaton).",
-      en: "Gives Chihiro an item from your inventory: food restores hunger, and every object is a present that lowers Despair by 1. Chihiro reacts according to his tastes from Danganronpa 1 (he loves the Blueberry Perfume and hates the Kitten Hairclip)."
-    }
-  },
-  {
-    name: "/dormir",
-    category: "tamagotchi",
-    desc: {
-      fr: "Envoie Chihiro faire une sieste réparatrice dans son lit. Le réveiller avant la fin annule le bonus d'Espoir.",
-      en: "Puts Chihiro to sleep for a restorative nap in bed. Waking him up early cancels the Hope bonus."
     }
   },
   {
@@ -72,7 +96,7 @@ const commandsData = [
     }
   },
   {
-    name: "/profil afficher",
+    name: "/profil",
     category: "tamagotchi",
     desc: {
       fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 41 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier.",
@@ -80,15 +104,15 @@ const commandsData = [
     }
   },
   {
-    name: "/jeu debat",
+    name: "/minijeu debat",
     category: "games",
     desc: {
-      fr: "Engage un Débat Non-Stop contre Monokuma et tire sur la contradiction ! 75 situations tirées de Danganronpa 1, 2, V3, Ultra Despair Girls et Ultimate Summer Camp. Bouton Rejouer en fin de partie.",
-      en: "Engage in a Non-Stop Debate against Monokuma and shoot the weak point! 75 situations from Danganronpa 1, 2, V3, Ultra Despair Girls and Ultimate Summer Camp. Play again button at the end of the game."
+      fr: "Engage un Débat Non-Stop contre Monokuma et tire sur la contradiction ! 132 situations tirées de Danganronpa 1, 2, V3, Ultra Despair Girls et Ultimate Summer Camp, dont des débats plus durs où les personnages de jeux différents se croisent. L'ordre des déclarations change à chaque partie. Bouton Rejouer en fin de partie.",
+      en: "Engage in a Non-Stop Debate against Monokuma and shoot the weak point! 132 situations from Danganronpa 1, 2, V3, Ultra Despair Girls and Ultimate Summer Camp, including harder debates where characters from different games meet. Statements are shuffled every game. Play again button at the end of the game."
     }
   },
   {
-    name: "/jeu refutation",
+    name: "/minijeu refutation",
     category: "games",
     desc: {
       fr: "Défends ton argumentaire lors d'un duel de réfutation intense et tranche l'argument faux parmi 80 situations, avec le sujet affiché à l'écran. Bouton Rejouer en fin de partie.",
@@ -96,7 +120,7 @@ const commandsData = [
     }
   },
   {
-    name: "/jeu pendu",
+    name: "/minijeu mot-du-desespoir",
     category: "games",
     desc: {
       fr: "Hangman's Gambit : devine le mot mystère avant que Monokuma ne frappe. Bouton Rejouer en fin de partie.",
@@ -104,7 +128,7 @@ const commandsData = [
     }
   },
   {
-    name: "/jeu morpion",
+    name: "/minijeu morpion",
     category: "games",
     desc: {
       fr: "Morpion classé contre Chiaki Nanami : elle s'adapte à ton Elo (Bronze à Ultime) et retient les coups qui l'ont battue. Option adversaire pour défier un autre joueur.",
@@ -112,7 +136,7 @@ const commandsData = [
     }
   },
   {
-    name: "/jeu rps",
+    name: "/minijeu chifoumi",
     category: "games",
     desc: {
       fr: "Pierre-Papier-Ciseaux classique contre Monokuma. Bouton Rejouer en fin de partie.",
@@ -120,7 +144,7 @@ const commandsData = [
     }
   },
   {
-    name: "/jeu quiz",
+    name: "/minijeu quiz",
     category: "games",
     desc: {
       fr: "Réponds à un quiz Danganronpa (106 questions, 3 difficultés) pour gagner des Monocoins. Une question toutes les 30 minutes.",
@@ -157,6 +181,14 @@ const commandsData = [
     desc: {
       fr: "Ouvre une fenêtre d'échange en direct à deux colonnes avec un joueur : chacun ajoute jusqu'à 6 poissons et des Monocoins de son côté, tout se met à jour en temps réel, et l'échange se fait seulement quand les deux appuient sur Prêt.",
       en: "Opens a live two-column trade window with another player: each adds up to 6 fish and some Monocoins on their side, everything updates in real time, and the trade only happens when both press Ready."
+    }
+  },
+  {
+    name: "/peche inventaire",
+    category: "fishing",
+    desc: {
+      fr: "Affiche les poissons de ton coffre, triables par date, nom ou taille.",
+      en: "Shows the fish in your vault, sortable by date, name or size."
     }
   },
   {
@@ -197,6 +229,22 @@ const commandsData = [
     desc: {
       fr: "Utilise un code cadeau partagé lors des événements du serveur support.",
       en: "Redeem a gift code shared during support server events."
+    }
+  },
+  {
+    name: "/succes",
+    category: "progression",
+    desc: {
+      fr: "Affiche tes succès débloqués et ceux qu'il te reste à obtenir.",
+      en: "Shows the achievements you unlocked and the ones left to earn."
+    }
+  },
+  {
+    name: "/themes",
+    category: "progression",
+    desc: {
+      fr: "Change l'apparence de Chihiro avec les thèmes que tu as débloqués (personnages de Danganronpa).",
+      en: "Change Chihiro's look with the themes you unlocked (Danganronpa characters)."
     }
   },
   {
