@@ -275,11 +275,11 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/dle", en: "/dle" },
+    name: { fr: "/devine", en: "/guess" },
     category: "games",
     desc: {
-      fr: "Danganronpa-dle : devine l'élève du jour en 6 essais grâce au jeu, au genre, à la taille et à l'anniversaire (vert = pareil, jaune = proche, flèche = dans quel sens chercher). Le bouton Partager publie ta grille sans rien divulguer.",
-      en: "Danganronpa-dle: guess the student of the day in 6 tries using game, gender, height and birthday (green = same, yellow = close, arrow = which way to look). The Share button posts your grid without spoilers."
+      fr: "Élève du jour : trouve l'élève Danganronpa du jour en 6 essais grâce au jeu, au genre, à la taille et à l'anniversaire (vert = pareil, jaune = proche, flèche = dans quel sens chercher). Le bouton Partager publie ta grille sans rien divulguer.",
+      en: "Student of the Day: find today's Danganronpa student in 6 tries using game, gender, height and birthday (green = same, yellow = close, arrow = which way to look). The Share button posts your grid without spoilers."
     }
   },
   {
@@ -326,8 +326,8 @@ const commandsData = [
     name: { fr: "/mail liste", en: "/mail box" },
     category: "mail",
     desc: {
-      fr: "Consulte ta boîte de réception (visible par toi seul), récupère tes cadeaux et gère tes messages.",
-      en: "Opens your private inbox (only you can see it) to read messages and claim attachments."
+      fr: "Consulte ta boîte de réception (visible par toi seul), récupère tes cadeaux et gère tes messages. Les onglets Joueurs et Système séparent les mails des joueurs des notes de mise à jour et récompenses, et le bouton Tout lire marque l'onglet ouvert comme lu.",
+      en: "Opens your private inbox (only you can see it) to read messages and claim attachments. The Players and System tabs keep player mail apart from update notes and rewards, and Read all marks the open tab as read."
     }
   },
   {
@@ -545,7 +545,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.20.0 EN LIGNE", en: "ALTER EGO v2.20.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.20.1 EN LIGNE", en: "ALTER EGO v2.20.1 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
