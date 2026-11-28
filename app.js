@@ -1,35 +1,30 @@
-/* ==========================================================================
-   CHIHIRO [AI] · Interactive Logic & Documentation Engine
-   ========================================================================== */
-
-// State
-let currentLang = 'fr'; // 'fr' | 'en'
-let currentDoc = 'tos';  // 'tos' | 'privacy' | 'readme'
+let currentLang = 'fr';
+let currentDoc = 'tos';
 let currentCategory = 'all';
 
-// Dialogue quotes for interactive sprite
 const quotes = {
   fr: [
     "Bonjour ! Je suis Chihiro Fujisaki. Tout va bien aujourd'hui ?",
     "Alter Ego fonctionne à 100% de ses capacités !",
-    "N'oublie pas de nourrir ton Chihiro avec `/nourrir` !",
+    "N'oublie pas de nourrir ton Chihiro depuis /chihiro !",
     "Monokuma prépare un mauvais coup... Reste sur tes gardes !",
     "L'espoir l'emportera toujours sur le désespoir !",
-    "Tu as regardé dans ta boîte mail aujourd'hui avec `/mail liste` ?",
+    "Tu as regardé dans ta boîte mail aujourd'hui avec /mail liste ?",
     "Le lac de Kibougamine a plein de poissons rares à pêcher !"
   ],
   en: [
     "Hello! I am Chihiro Fujisaki. Is everything okay today?",
     "Alter Ego is running at 100% computational capacity!",
-    "Don't forget to feed your Chihiro using `/feed`!",
+    "Don't forget to feed your Chihiro from /chihiro!",
     "Monokuma is up to something... Stay vigilant!",
     "Hope will always prevail over despair!",
-    "Have you checked your inbox today with `/mail box`?",
+    "Have you checked your inbox today with /mail box?",
     "The Kibougamine Lake has many rare fish to catch!"
   ]
 };
 
-// Full Command Database
+const quoteFaces = [1, 4, 12, 11, 3, 13, 2];
+
 const commandsData = [
   {
     name: "/help",
@@ -305,7 +300,6 @@ const commandsData = [
   }
 ];
 
-// Content for Legal Documents (TOS / Privacy / README)
 const legalDocs = {
   tos: {
     fr: `
@@ -501,142 +495,22 @@ const legalDocs = {
   }
 };
 
-// UI Elements & Handlers
-function initApp() {
-  renderCommands();
-  renderLegalDoc();
-  setupEventListeners();
-}
-
-function renderCommands() {
-  const container = document.getElementById('commands-list');
-  const searchVal = document.getElementById('cmd-search').value.toLowerCase().trim();
-
-  const filtered = commandsData.filter(cmd => {
-    const matchCat = (currentCategory === 'all' || cmd.category === currentCategory);
-    const matchSearch = cmd.name.toLowerCase().includes(searchVal) ||
-      cmd.desc[currentLang].toLowerCase().includes(searchVal);
-    return matchCat && matchSearch;
-  });
-
-  if (filtered.length === 0) {
-    container.innerHTML = `
-      <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--text-dim);">
-        <p>🔍 ${currentLang === 'fr' ? 'Aucune commande trouvée.' : 'No commands found.'}</p>
-      </div>
-    `;
-    return;
-  }
-
-  container.innerHTML = filtered.map(cmd => `
-    <div class="command-card">
-      <div class="cmd-header">
-        <span class="cmd-name">${cmd.name}</span>
-        <span class="cmd-badge">${cmd.category}</span>
-      </div>
-      <p class="cmd-desc">${cmd.desc[currentLang]}</p>
-    </div>
-  `).join('');
-}
-
-function renderLegalDoc() {
-  const docContainer = document.getElementById('doc-body');
-  if (legalDocs[currentDoc] && legalDocs[currentDoc][currentLang]) {
-    docContainer.innerHTML = legalDocs[currentDoc][currentLang];
-  }
-}
-
-function setupEventListeners() {
-  // Dual Language Buttons (FR / EN)
-  const btnFr = document.getElementById('lang-fr');
-  const btnEn = document.getElementById('lang-en');
-
-  function setLanguage(lang) {
-    currentLang = lang;
-    if (btnFr && btnEn) {
-      btnFr.classList.toggle('active', lang === 'fr');
-      btnEn.classList.toggle('active', lang === 'en');
-    }
-    applyLanguageUI();
-    renderCommands();
-    renderLegalDoc();
-    // Update speech bubble quote in new language
-    const speechBubble = document.getElementById('speech-bubble');
-    if (speechBubble) {
-      speechBubble.textContent = (lang === 'fr'
-        ? "Bonjour ! Je suis Chihiro Fujisaki. Tout va bien aujourd'hui ?"
-        : "Hello! I am Chihiro Fujisaki. Is everything okay today?");
-    }
-    // Update search placeholder
-    const cmdSearch = document.getElementById('cmd-search');
-    if (cmdSearch) {
-      cmdSearch.placeholder = (lang === 'fr' ? 'Rechercher une commande...' : 'Search for a command...');
-    }
-  }
-
-  if (btnFr) btnFr.addEventListener('click', () => setLanguage('fr'));
-  if (btnEn) btnEn.addEventListener('click', () => setLanguage('en'));
-
-  // Sprite click speech bubble
-  const spriteCard = document.getElementById('hero-sprite');
-  const speechBubble = document.getElementById('speech-bubble');
-  spriteCard.addEventListener('click', () => {
-    const list = quotes[currentLang];
-    const randomQuote = list[Math.floor(Math.random() * list.length)];
-    speechBubble.textContent = randomQuote;
-    speechBubble.style.transform = 'scale(1.05)';
-    setTimeout(() => {
-      speechBubble.style.transform = 'scale(1)';
-    }, 200);
-  });
-
-  // Command search
-  const cmdSearch = document.getElementById('cmd-search');
-  cmdSearch.addEventListener('input', renderCommands);
-
-  // Command tabs
-  const tabBtns = document.querySelectorAll('.tab-btn');
-  tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      tabBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      currentCategory = btn.getAttribute('data-cat');
-      renderCommands();
-    });
-  });
-
-  // Legal Doc tabs
-  const docTabBtns = document.querySelectorAll('.doc-tab-btn');
-  docTabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      docTabBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      currentDoc = btn.getAttribute('data-doc');
-      renderLegalDoc();
-    });
-  });
-}
-
-function applyLanguageUI() {
-  // Update static localized texts across page
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (i18nTexts[key] && i18nTexts[key][currentLang]) {
-      el.innerHTML = i18nTexts[key][currentLang];
-    }
-  });
-}
-
 const i18nTexts = {
+  "page_title": { fr: "Chihiro [AI] · L'Ultime Bot Discord Danganronpa", en: "Chihiro [AI] · The Ultimate Danganronpa Discord Bot" },
+  "meta_desc": { fr: "Chihiro [AI] est un bot Discord Danganronpa persistant avec Tamagotchi Alter Ego, mini-jeux de procès de classe, pêche, quêtes, niveaux, cartes de profil et boîte mail Components V2.", en: "Chihiro [AI] is a persistent Danganronpa Discord bot with an Alter Ego Tamagotchi, Class Trial mini-games, fishing, quests, levels, profile cards and a Components V2 mailbox." },
+  "skip": { fr: "Aller au contenu", en: "Skip to content" },
   "nav_features": { fr: "Fonctionnalités", en: "Features" },
   "nav_commands": { fr: "Commandes", en: "Commands" },
   "nav_docs": { fr: "Documentation & ToS", en: "Docs & ToS" },
   "nav_support": { fr: "Support Discord", en: "Support Server" },
-  "hero_tag": { fr: "ALTER EGO v2.0.0 EN LIGNE", en: "ALTER EGO v2.0.0 ONLINE" },
+  "dock_features": { fr: "Fonctions", en: "Features" },
+  "dock_legal": { fr: "Légal", en: "Legal" },
+  "hero_tag": { fr: "ALTER EGO v2.17.9 EN LIGNE", en: "ALTER EGO v2.17.9 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
   "btn_support": { fr: "Serveur de Support", en: "Support Server" },
+  "talk_label": { fr: "Parler à Chihiro", en: "Talk to Chihiro" },
   "sprite_hint": { fr: "✨ Clique sur Chihiro pour lui parler !", en: "✨ Click on Chihiro to talk!" },
   "features_tag": { fr: "CAPACITÉS DU SYSTÈME", en: "SYSTEM CAPABILITIES" },
   "features_title": { fr: "Une immersion complète dans l'Espoir", en: "Complete immersion in Hope" },
@@ -649,9 +523,25 @@ const i18nTexts = {
   "feat3_desc": { fr: "Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.", en: "Catch dozens of unique species, hunt chromatic fish, challenge friends to duels and open MonoMono capsules." },
   "feat4_title": { fr: "Boîte Mail Components V2", en: "Components V2 Mailbox" },
   "feat4_desc": { fr: "Système de courrier nouvelle génération inspiré de Koya avec boutons d'actions et envoi de pièces jointes sans spam.", en: "Next-gen mailbox layout styled after Koya with quick actions, attachments, and zero-spam delivery." },
+  "gallery_label": { fr: "Galerie d'écrans du bot", en: "Bot screenshot gallery" },
+  "gallery_prev": { fr: "Image précédente", en: "Previous image" },
+  "gallery_next": { fr: "Image suivante", en: "Next image" },
+  "g1": { fr: "Élève ton Alter Ego", en: "Raise your Alter Ego" },
+  "g2": { fr: "Gagne le procès de classe", en: "Win the Class Trial" },
+  "g3": { fr: "Attrape 50 poissons", en: "Catch 50 fish" },
+  "g4": { fr: "Ouvre des capsules MonoMono", en: "Open MonoMono capsules" },
+  "g5": { fr: "Grimpe dans les classements", en: "Climb the leaderboards" },
   "cmd_tag": { fr: "CONSOLE DES COMMANDES", en: "COMMAND CONSOLE" },
   "cmd_title": { fr: "Toutes les commandes en un coup d'œil", en: "All commands at a glance" },
+  "search_label": { fr: "Rechercher une commande", en: "Search for a command" },
   "search_placeholder": { fr: "Rechercher une commande...", en: "Search for a command..." },
+  "cat_label": { fr: "Catégories", en: "Categories" },
+  "count_one": { fr: "{n} commande", en: "{n} command" },
+  "count_many": { fr: "{n} commandes", en: "{n} commands" },
+  "empty": { fr: "Aucune commande trouvée.", en: "No commands found." },
+  "show_all": { fr: "Tout afficher", en: "Show all" },
+  "read_more": { fr: "Lire la suite", en: "Read more" },
+  "read_less": { fr: "Réduire", en: "Show less" },
   "tab_all": { fr: "Toutes", en: "All" },
   "tab_tamagotchi": { fr: "Tamagotchi", en: "Tamagotchi" },
   "tab_games": { fr: "Mini-Jeux", en: "Mini-Games" },
@@ -665,17 +555,355 @@ const i18nTexts = {
   "tab_privacy": { fr: "Politique de Confidentialité", en: "Privacy Policy" },
   "tab_readme": { fr: "Documentation", en: "Documentation" },
   "stat_langs": { fr: "Langues", en: "Languages" },
+  "stat_cmds": { fr: "Commandes", en: "Commands" },
   "stat_hope": { fr: "Espoir", en: "Hope" },
   "footer_desc": { fr: "L'Ultime Programmeur et Alter Ego au service de vos serveurs Discord.", en: "The Ultimate Programmer and Alter Ego at the service of your Discord guilds." },
   "footer_nav": { fr: "Navigation", en: "Navigation" },
   "footer_community": { fr: "Communauté", en: "Community" },
+  "footer_discord_terms": { fr: "Conditions Discord", en: "Discord Terms" },
+  "footer_discord_privacy": { fr: "Vie Privée Discord", en: "Discord Privacy" },
   "footer_dev": { fr: "Développeur", en: "Developer" },
-  "footer_copy": { fr: "© 2026 Chihiro [AI] · Développé avec Espoir par KITS Progress Inc.", en: "© 2026 Chihiro [AI] — Developed with Hope by KITS Progress Inc." },
+  "footer_copy": { fr: "© 2026 Chihiro [AI] · Développé avec Espoir par KITS Progress Inc.", en: "© 2026 Chihiro [AI] · Developed with Hope by KITS Progress Inc." },
   "footer_host": { fr: "Hébergé fièrement sur GitHub Pages.", en: "Proudly hosted on GitHub Pages." },
   "disclaimer": {
-    fr: "⚠️ <strong>Avertissement Fan Project :</strong> Chihiro [AI] est un projet de fan à but non lucratif créé à des fins d'apprentissage et de divertissement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les noms, personnages, sprites et univers appartiennent exclusivement à leurs ayants droit respectifs.",
-    en: "⚠️ <strong>Fan Project Disclaimer:</strong> Chihiro [AI] is an unofficial non-profit fan project created for learning and entertainment purposes. It is in no way affiliated with <strong>Spike Chunsoft Co., Ltd.</strong> All names, characters, sprites, and assets belong exclusively to their respective rights holders."
-  },
+    fr: "<strong>Avertissement Fan Project :</strong> Chihiro [AI] est un projet de fan à but non lucratif créé à des fins d'apprentissage et de divertissement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les noms, personnages, sprites et univers appartiennent exclusivement à leurs ayants droit respectifs.",
+    en: "<strong>Fan Project Disclaimer:</strong> Chihiro [AI] is an unofficial non-profit fan project created for learning and entertainment purposes. It is in no way affiliated with <strong>Spike Chunsoft Co., Ltd.</strong> All names, characters, sprites, and assets belong exclusively to their respective rights holders."
+  }
 };
 
-document.addEventListener('DOMContentLoaded', initApp);
+const categoryIcons = {
+  all: 'assets/ui/star.png',
+  tamagotchi: 'assets/ui/heart.png',
+  games: 'assets/ui/tictactoe.png',
+  economy: 'assets/ui/monocoins.png',
+  fishing: 'assets/ui/fish.png',
+  progression: 'assets/ui/trophy.png',
+  mail: 'assets/ui/mailbox.png'
+};
+
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const searchInput = document.getElementById('cmd-search');
+const commandList = document.getElementById('commands-list');
+const commandCount = document.getElementById('cmd-count');
+const chipBar = document.getElementById('chips');
+const docBody = document.getElementById('doc-body');
+const docTabs = [...document.querySelectorAll('.doc-tab')];
+const sprite = document.getElementById('chihiro-sprite');
+const dialogueText = document.getElementById('dialogue-text');
+const dialogueLive = document.getElementById('dialogue-live');
+
+let quoteIndex = 0;
+let typingTimer = 0;
+
+function t(key) {
+  return i18nTexts[key] ? i18nTexts[key][currentLang] : key;
+}
+
+function escapeHtml(text) {
+  return text.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+}
+
+function fold(text) {
+  return text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+}
+
+function highlight(text, query) {
+  const folded = fold(text);
+  if (!query || folded.length !== text.length) return escapeHtml(text);
+  let html = '';
+  let from = 0;
+  let at = folded.indexOf(query);
+  while (at !== -1) {
+    html += `${escapeHtml(text.slice(from, at))}<mark>${escapeHtml(text.slice(at, at + query.length))}</mark>`;
+    from = at + query.length;
+    at = folded.indexOf(query, from);
+  }
+  return html + escapeHtml(text.slice(from));
+}
+
+function matchesQuery(cmd, query) {
+  return !query || [cmd.name, cmd.desc[currentLang], t(`tab_${cmd.category}`)].some((text) => fold(text).includes(query));
+}
+
+function countLabel(count) {
+  const singular = currentLang === 'fr' ? count <= 1 : count === 1;
+  return t(singular ? 'count_one' : 'count_many').replace('{n}', count);
+}
+
+function buildChips() {
+  chipBar.innerHTML = Object.keys(categoryIcons).map((cat) => `
+    <button type="button" class="chip plate" data-cat="${cat}" aria-pressed="false">
+      <img src="${categoryIcons[cat]}" alt="" width="22" height="22">
+      <span data-i18n="tab_${cat}"></span>
+      <span class="chip-count"></span>
+    </button>`).join('');
+}
+
+function emptyState() {
+  return `
+    <div class="empty">
+      <img src="assets/sprites/monokuma.webp" alt="" width="215" height="360">
+      <p class="empty-quote">Upupupu...</p>
+      <p>${t('empty')}</p>
+      <button type="button" class="plate plate--pink" data-reset>${t('show_all')}</button>
+    </div>`;
+}
+
+function renderCommands(animate = false) {
+  const query = fold(searchInput.value.trim());
+  const matching = commandsData.filter((cmd) => matchesQuery(cmd, query));
+  const counts = { all: matching.length };
+  matching.forEach((cmd) => { counts[cmd.category] = (counts[cmd.category] || 0) + 1; });
+
+  chipBar.querySelectorAll('.chip').forEach((chip) => {
+    chip.setAttribute('aria-pressed', chip.dataset.cat === currentCategory);
+    chip.querySelector('.chip-count').textContent = counts[chip.dataset.cat] || 0;
+  });
+
+  const shown = matching.filter((cmd) => currentCategory === 'all' || cmd.category === currentCategory);
+  commandCount.textContent = countLabel(shown.length);
+  commandList.classList.toggle('is-searching', Boolean(query));
+  commandList.classList.toggle('animate', animate);
+
+  if (!shown.length) {
+    commandList.innerHTML = emptyState();
+    return;
+  }
+
+  commandList.innerHTML = shown.map((cmd, index) => `
+    <article class="panel cmd" data-cat="${cmd.category}" style="--i:${index}">
+      <span class="panel-tab"><img src="${categoryIcons[cmd.category]}" alt="" width="22" height="22">${t(`tab_${cmd.category}`)}</span>
+      <h3 class="cmd-name">${highlight(cmd.name, query)}</h3>
+      <p class="cmd-desc" id="cmd-desc-${index}">${highlight(cmd.desc[currentLang], query)}</p>
+      <button type="button" class="cmd-more" aria-expanded="false" aria-controls="cmd-desc-${index}" hidden><span>${t('read_more')}</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </article>`).join('');
+  updateClamps();
+}
+
+function updateClamps() {
+  if (commandList.classList.contains('is-searching')) return;
+  commandList.querySelectorAll('.cmd:not(.is-open)').forEach((card) => {
+    const desc = card.querySelector('.cmd-desc');
+    card.querySelector('.cmd-more').hidden = desc.scrollHeight <= desc.clientHeight + 2;
+  });
+}
+
+function renderLegalDoc(animate = false) {
+  docBody.innerHTML = legalDocs[currentDoc][currentLang];
+  if (!animate) return;
+  docBody.classList.remove('is-entering');
+  void docBody.offsetWidth;
+  docBody.classList.add('is-entering');
+}
+
+function selectDoc(tab, moveFocus = false) {
+  docTabs.forEach((item) => {
+    item.setAttribute('aria-selected', item === tab);
+    item.tabIndex = item === tab ? 0 : -1;
+  });
+  currentDoc = tab.dataset.doc;
+  docBody.setAttribute('aria-labelledby', tab.id);
+  renderLegalDoc(true);
+  if (moveFocus) tab.focus();
+}
+
+function showQuote(index, announce = false) {
+  const text = quotes[currentLang][index];
+  quoteIndex = index;
+  sprite.src = `assets/sprites/chihiro-${quoteFaces[index]}.webp`;
+  if (announce) dialogueLive.textContent = text;
+  clearInterval(typingTimer);
+  typingTimer = 0;
+  if (reducedMotion.matches) {
+    dialogueText.textContent = text;
+    return;
+  }
+  let typed = 0;
+  dialogueText.textContent = '';
+  typingTimer = setInterval(() => {
+    typed += 1;
+    dialogueText.textContent = text.slice(0, typed);
+    if (typed >= text.length) {
+      clearInterval(typingTimer);
+      typingTimer = 0;
+    }
+  }, 22);
+}
+
+function talk() {
+  if (typingTimer) {
+    clearInterval(typingTimer);
+    typingTimer = 0;
+    dialogueText.textContent = quotes[currentLang][quoteIndex];
+    return;
+  }
+  let next = Math.floor(Math.random() * (quotes[currentLang].length - 1));
+  if (next >= quoteIndex) next += 1;
+  showQuote(next, true);
+  sprite.classList.remove('is-bump');
+  void sprite.offsetWidth;
+  sprite.classList.add('is-bump');
+}
+
+function storeLanguage(lang) {
+  try {
+    localStorage.setItem('lang', lang);
+  } catch {
+    return;
+  }
+}
+
+function storedLanguage() {
+  try {
+    return localStorage.getItem('lang');
+  } catch {
+    return null;
+  }
+}
+
+function setLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.title = t('page_title');
+  document.querySelector('meta[name="description"]').content = t('meta_desc');
+  document.querySelectorAll('.lang-btn').forEach((button) => button.setAttribute('aria-pressed', button.dataset.lang === lang));
+  document.querySelectorAll('[data-i18n]').forEach((el) => { el.innerHTML = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-attr]').forEach((el) => {
+    el.dataset.i18nAttr.split(',').forEach((pair) => {
+      const [attr, key] = pair.split(':');
+      el.setAttribute(attr, t(key));
+    });
+  });
+  renderCommands();
+  renderLegalDoc();
+  showQuote(quoteIndex);
+}
+
+function initialLanguage() {
+  const stored = storedLanguage();
+  if (stored === 'fr' || stored === 'en') return stored;
+  return (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+}
+
+function setupGallery() {
+  const track = document.getElementById('gallery-track');
+  const slides = [...track.children];
+  const prev = document.getElementById('gallery-prev');
+  const next = document.getElementById('gallery-next');
+  const counter = document.getElementById('gallery-count');
+  let current = 0;
+  const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
+  const update = () => {
+    const atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+    current = atEnd ? slides.length - 1 : Math.round(track.scrollLeft / step());
+    counter.textContent = `${current + 1} / ${slides.length}`;
+    prev.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+  };
+  const go = (index) => track.scrollTo({ left: index * step(), behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+  prev.addEventListener('click', () => go(current - 1));
+  next.addEventListener('click', () => go(current + 1));
+  track.addEventListener('scroll', update, { passive: true });
+  update();
+}
+
+function setupObservers() {
+  if (!('IntersectionObserver' in window)) return;
+  if (!reducedMotion.matches) {
+    document.documentElement.classList.add('has-reveal');
+    const revealer = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-in');
+      revealer.unobserve(entry.target);
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => revealer.observe(el));
+  }
+  const links = document.querySelectorAll('[data-spy]');
+  const spy = new IntersectionObserver((entries) => entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    links.forEach((link) => {
+      if (link.dataset.spy === entry.target.id) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  ['top', 'features', 'commands', 'legal'].forEach((id) => spy.observe(document.getElementById(id)));
+}
+
+function bindEvents() {
+  document.querySelectorAll('.lang-btn').forEach((button) => button.addEventListener('click', () => {
+    setLanguage(button.dataset.lang);
+    storeLanguage(button.dataset.lang);
+  }));
+  document.getElementById('talk').addEventListener('click', talk);
+  searchInput.addEventListener('input', () => renderCommands());
+
+  chipBar.addEventListener('click', (event) => {
+    const chip = event.target.closest('.chip');
+    if (!chip) return;
+    currentCategory = chip.dataset.cat;
+    renderCommands(true);
+  });
+
+  commandList.addEventListener('click', (event) => {
+    const more = event.target.closest('.cmd-more');
+    if (more) {
+      const open = more.closest('.cmd').classList.toggle('is-open');
+      more.setAttribute('aria-expanded', open);
+      more.querySelector('span').textContent = t(open ? 'read_less' : 'read_more');
+      return;
+    }
+    if (event.target.closest('[data-reset]')) {
+      searchInput.value = '';
+      currentCategory = 'all';
+      renderCommands(true);
+      searchInput.focus();
+    }
+  });
+
+  document.querySelector('.doc-tabs').addEventListener('click', (event) => {
+    const tab = event.target.closest('[role="tab"]');
+    if (tab) selectDoc(tab);
+  });
+
+  document.querySelector('.doc-tabs').addEventListener('keydown', (event) => {
+    const index = docTabs.indexOf(document.activeElement);
+    const moves = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: docTabs.length - 1 };
+    if (index < 0 || !(event.key in moves)) return;
+    event.preventDefault();
+    selectDoc(docTabs[(moves[event.key] + docTabs.length) % docTabs.length], true);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+    event.preventDefault();
+    searchInput.focus();
+  });
+
+  let resizeFrame = 0;
+  window.addEventListener('resize', () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(updateClamps);
+  });
+
+  window.addEventListener('load', () => {
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'instant' });
+    const preload = () => new Set(quoteFaces).forEach((face) => { new Image().src = `assets/sprites/chihiro-${face}.webp`; });
+    if ('requestIdleCallback' in window) requestIdleCallback(preload);
+    else setTimeout(preload, 1500);
+  });
+
+  if (document.fonts) document.fonts.ready.then(updateClamps);
+}
+
+function init() {
+  document.querySelectorAll('[data-cmd-total]').forEach((el) => { el.textContent = commandsData.length; });
+  buildChips();
+  setLanguage(initialLanguage());
+  setupGallery();
+  setupObservers();
+  bindEvents();
+}
+
+init();

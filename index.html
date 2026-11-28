@@ -2,259 +2,260 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Chihiro [AI] · L'Ultime Bot Discord Danganronpa</title>
   <meta name="description" content="Chihiro [AI] est un bot Discord Danganronpa persistant avec Tamagotchi Alter Ego, mini-jeux de procès de classe, pêche, quêtes, niveaux, cartes de profil et boîte mail Components V2.">
-  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="canonical" href="https://chihiro.kitsoune.fr/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#0c090d">
 
-  <!-- OpenGraph / Discord Embed Preview -->
   <meta property="og:title" content="Chihiro [AI] · L'Ultime Bot Discord Danganronpa">
-  <meta property="og:description" content="Documentation officielle, Conditions d'Utilisation, Politique de Confidentialité et console de commandes pour Chihiro [AI] v2.0.0.">
-  <meta property="og:image" content="https://kitsoune.github.io/Chihiro-IA-Docs/assets/icon.png">
+  <meta property="og:description" content="Documentation officielle, Conditions d'Utilisation, Politique de Confidentialité et console de commandes pour Chihiro [AI].">
+  <meta property="og:image" content="https://chihiro.kitsoune.fr/assets/og-banner.jpg">
+  <meta property="og:url" content="https://chihiro.kitsoune.fr/">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#00ff88">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Google Fonts -->
+  <link rel="preload" href="assets/fonts/pixel.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <!-- FontAwesome 6 Pro Icons (CDN) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <svg width="0" height="0" class="sprite-defs" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 12 12"><path d="M5 0h2v4h1v1h4v2H8v1H7v4H5V8H4V7H0V5h4V4h1z"/></symbol>
+    <symbol id="i-cmd" viewBox="0 0 12 12"><path fill-rule="evenodd" d="M0 1h12v10H0zM1 3h10v7H1zM2 4h1v1h1v1h1v1H4v1H3v1H2V8h1V7h1V6H3V5H2zM6 8h4v1H6z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 12 12"><path fill-rule="evenodd" d="M1 0h7v1h1v1h1v1h1v9H1zM2 1h5v3h3v7H2zM3 5h6v1H3zM3 7h6v1H3zM3 9h4v1H3z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 12 12"><path fill-rule="evenodd" d="M0 1h12v8H6v1H5v1H4v1H3V9H0zM2 4h2v2H2zM5 4h2v2H5zM8 4h2v2H8z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 12 12"><path fill-rule="evenodd" d="M2 0h4v1h1v1h1v4H7v1H6v1H2V7H1V6H0V2h1V1h1zM2 2h4v4H2zM7 8h2v1h1v1h1v2H9v-1H8v-1H7z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 12 12"><path d="M3 0h2v1h1v1h1v1h1v1h1v1h1v2H9v1H8v1H7v1H6v1H5v1H3v-2h1V9h1V8h1V7h1V5H6V4H5V3H4V2H3z"/></symbol>
+  </svg>
 
-  <!-- Navigation Bar -->
-  <header class="navbar">
-    <div class="container nav-container">
-      <a href="#" class="brand">
-        <img src="assets/icon.png" alt="Chihiro Fujisaki" class="brand-avatar">
-        <div class="brand-title">
-          <span class="brand-name">Chihiro [AI]</span>
-          <span class="brand-badge">Alter Ego v2.0.0</span>
-        </div>
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img src="assets/avatar.webp" alt="" class="brand-avatar" width="40" height="40">
+        <span class="brand-name">CHIHIRO <span class="brand-ai">[AI]</span></span>
+        <span class="brand-version">v2.17.9</span>
       </a>
 
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#features" class="nav-link"><i class="fa-solid fa-layer-group"></i> <span data-i18n="nav_features">Fonctionnalités</span></a></li>
-          <li><a href="#commands" class="nav-link"><i class="fa-solid fa-terminal"></i> <span data-i18n="nav_commands">Commandes</span></a></li>
-          <li><a href="#legal" class="nav-link"><i class="fa-solid fa-book"></i> <span data-i18n="nav_docs">Documentation & ToS</span></a></li>
-          <li><a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="nav-link"><i class="fa-brands fa-discord"></i> <span data-i18n="nav_support">Support Discord</span></a></li>
-        </ul>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#features" data-spy="features"><span data-i18n="nav_features">Fonctionnalités</span></a>
+        <a href="#commands" data-spy="commands"><span data-i18n="nav_commands">Commandes</span></a>
+        <a href="#legal" data-spy="legal"><span data-i18n="nav_docs">Documentation & ToS</span></a>
+        <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><span data-i18n="nav_support">Support Discord</span></a>
       </nav>
 
-      <div class="nav-actions">
-        <!-- Dual Language Switcher (FR / EN) -->
-        <div class="lang-switcher" role="group" aria-label="Langue / Language">
-          <button id="lang-fr" class="lang-btn active" data-lang="fr">🇫🇷 FR</button>
-          <button id="lang-en" class="lang-btn" data-lang="en">🇺🇸 EN</button>
-        </div>
-
-        <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn btn-discord">
-          <i class="fa-brands fa-discord"></i>
-          Discord
-        </a>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="hero-tag">
-          <span class="status-dot"></span>
-          <span data-i18n="hero_tag">ALTER EGO v2.0.0 EN LIGNE</span>
-        </div>
-        <h1 class="hero-title">
-          <span class="gradient-text" data-i18n="hero_title">L'Ultime Intelligence Artificielle sur Discord</span>
-        </h1>
-        <p class="hero-subtitle" data-i18n="hero_subtitle">
-          Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !
-        </p>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero_tag">ALTER EGO v2.17.9 EN LIGNE</span></p>
+          <h1 class="logo">
+            <span class="logo-word">CHIHIRO</span>
+            <span class="plate plate--pink logo-ai">[AI]</span>
+          </h1>
+          <p class="plate kicker">ALTER EGO · DANGANRONPA TAMAGOTCHI</p>
+          <p class="hero-title" data-i18n="hero_title">L'Ultime Intelligence Artificielle sur Discord</p>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !</p>
 
-        <div class="hero-actions">
-          <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn btn-primary">
-            <i class="fa-solid fa-robot"></i> <span data-i18n="btn_invite">Inviter Chihiro</span>
-          </a>
-          <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn btn-secondary">
-            <i class="fa-solid fa-headset"></i> <span data-i18n="btn_support">Serveur de Support</span>
-          </a>
-        </div>
-
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-value">v2.0.0</span>
-            <span class="stat-label">Version</span>
+          <div class="hero-actions">
+            <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn plate plate--pink">
+              <img src="assets/ui/heart.png" alt="" width="24" height="24" class="px">
+              <span data-i18n="btn_invite">Inviter Chihiro</span>
+            </a>
+            <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn plate">
+              <svg class="icon"><use href="#i-chat"/></svg>
+              <span data-i18n="btn_support">Serveur de Support</span>
+            </a>
           </div>
-          <div class="stat-item">
-            <span class="stat-value">7</span>
-            <span class="stat-label" data-i18n="stat_langs">Langues</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">100%</span>
-            <span class="stat-label" data-i18n="stat_hope">Espoir</span>
-          </div>
+
+          <dl class="stats">
+            <div class="stat"><dt>Version</dt><dd>v2.17.9</dd></div>
+            <div class="stat"><dt data-i18n="stat_langs">Langues</dt><dd>8</dd></div>
+            <div class="stat"><dt data-i18n="stat_cmds">Commandes</dt><dd data-cmd-total>34</dd></div>
+            <div class="stat"><dt data-i18n="stat_hope">Espoir</dt><dd>100%</dd></div>
+          </dl>
+        </div>
+
+        <div class="stage">
+          <div class="stage-rays" aria-hidden="true"></div>
+          <button type="button" class="stage-talk" id="talk" aria-label="Parler à Chihiro" data-i18n-attr="aria-label:talk_label">
+            <img class="stage-sprite" id="chihiro-sprite" src="assets/sprites/chihiro-1.webp" alt="" width="294" height="544" fetchpriority="high">
+            <span class="dialogue">
+              <span class="plate plate--pink dialogue-name">CHIHIRO FUJISAKI</span>
+              <span class="dialogue-text" id="dialogue-text">Bonjour ! Je suis Chihiro Fujisaki. Tout va bien aujourd'hui ?</span>
+              <span class="dialogue-next" aria-hidden="true"></span>
+            </span>
+          </button>
+          <p class="sr-only" id="dialogue-live" aria-live="polite"></p>
+          <p class="stage-hint" data-i18n="sprite_hint">✨ Clique sur Chihiro pour lui parler !</p>
         </div>
       </div>
+      <div class="checker" aria-hidden="true"></div>
+    </section>
 
-      <!-- Interactive Talking Sprite -->
-      <div class="hero-sprite-card" id="hero-sprite">
-        <div class="sprite-container">
-          <img src="assets/chihiro.gif" alt="Chihiro Pixel Sprite" class="sprite-img">
-        </div>
-        <div class="speech-bubble" id="speech-bubble">
-          "Bonjour ! Je suis Chihiro Fujisaki. Tout va bien aujourd'hui ?"
-        </div>
-        <span class="sprite-hint"><i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="sprite_hint">Clique sur Chihiro pour lui parler !</span></span>
-      </div>
-    </div>
-  </section>
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="plate plate--pink section-tag" data-i18n="features_tag">CAPACITÉS DU SYSTÈME</p>
+          <h2 class="section-title" data-i18n="features_title">Une immersion complète dans l'Espoir</h2>
+          <p class="section-desc" data-i18n="features_desc">Développé pour apporter l'ambiance authentique de Kibougamine avec une interface ultra-moderne.</p>
+        </header>
 
-  <!-- Features Section -->
-  <section class="section" id="features">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="features_tag">CAPACITÉS DU SYSTÈME</span>
-        <h2 class="section-title" data-i18n="features_title">Une immersion complète dans l'Espoir</h2>
-        <p class="section-desc" data-i18n="features_desc">Développé pour apporter l'ambiance authentique de Kibougamine avec une interface ultra-moderne.</p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon"><i class="fa-solid fa-id-card"></i></div>
-          <h3 class="feature-title" data-i18n="feat1_title">e-Handbook & Tamagotchi</h3>
-          <p class="feature-text" data-i18n="feat1_desc">
-            Dashboard interactif /chihiro avec 8 raccourcis rapides, jauges d'Espoir/Faim, thèmes de personnages et cartes de profil V2.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><i class="fa-solid fa-gamepad"></i></div>
-          <h3 class="feature-title" data-i18n="feat2_title">Mini-Jeux & Débats de Classe</h3>
-          <p class="feature-text" data-i18n="feat2_desc">
-            Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami.
-          </p>
+        <div class="features">
+          <article class="panel feature reveal" data-cat="tamagotchi">
+            <span class="panel-tab"><img src="assets/ui/heart.png" alt="" width="24" height="24" class="px">01</span>
+            <h3 class="feature-title" data-i18n="feat1_title">e-Handbook & Tamagotchi</h3>
+            <p data-i18n="feat1_desc">Dashboard interactif /chihiro avec 8 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.</p>
+          </article>
+          <article class="panel feature reveal" data-cat="games">
+            <span class="panel-tab"><img src="assets/ui/truth-bullet.png" alt="" width="54" height="16">02</span>
+            <h3 class="feature-title" data-i18n="feat2_title">Mini-Jeux & Débats de Classe</h3>
+            <p data-i18n="feat2_desc">Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami.</p>
+          </article>
+          <article class="panel feature reveal" data-cat="fishing">
+            <span class="panel-tab"><img src="assets/ui/fishing-rod.png" alt="" width="24" height="24" class="px">03</span>
+            <h3 class="feature-title" data-i18n="feat3_title">Lac de l'Espoir & Capsules</h3>
+            <p data-i18n="feat3_desc">Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.</p>
+          </article>
+          <article class="panel feature reveal" data-cat="mail">
+            <span class="panel-tab"><img src="assets/ui/mailbox.png" alt="" width="24" height="24">04</span>
+            <h3 class="feature-title" data-i18n="feat4_title">Boîte Mail Components V2</h3>
+            <p data-i18n="feat4_desc">Système de courrier nouvelle génération inspiré de Koya avec boutons d'actions et envoi de pièces jointes sans spam.</p>
+          </article>
         </div>
 
-        <div class="feature-card">
-          <div class="feature-icon"><i class="fa-solid fa-fish"></i></div>
-          <h3 class="feature-title" data-i18n="feat3_title">Lac de l'Espoir & Capsules</h3>
-          <p class="feature-text" data-i18n="feat3_desc">
-            Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
-          <h3 class="feature-title" data-i18n="feat4_title">Boîte Mail Components V2</h3>
-          <p class="feature-text" data-i18n="feat4_desc">
-            Système de courrier nouvelle génération inspiré de Koya avec boutons d'actions et envoi de pièces jointes sans spam.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Commands Section -->
-  <section class="section" id="commands">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="cmd_tag">CONSOLE DES COMMANDES</span>
-        <h2 class="section-title" data-i18n="cmd_title">Toutes les commandes en un coup d'œil</h2>
-      </div>
-
-      <div class="commands-controls">
-        <div class="search-wrapper">
-          <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
-          <input type="text" id="cmd-search" class="search-input" placeholder="Rechercher une commande...">
-        </div>
-
-        <div class="category-tabs">
-          <button class="tab-btn active" data-cat="all"><i class="fa-solid fa-border-all"></i> <span data-i18n="tab_all">Toutes</span></button>
-          <button class="tab-btn" data-cat="tamagotchi"><i class="fa-solid fa-heart-pulse"></i> <span data-i18n="tab_tamagotchi">Tamagotchi</span></button>
-          <button class="tab-btn" data-cat="games"><i class="fa-solid fa-gamepad"></i> <span data-i18n="tab_games">Mini-Jeux</span></button>
-          <button class="tab-btn" data-cat="economy"><i class="fa-solid fa-coins"></i> <span data-i18n="tab_economy">Économie</span></button>
-          <button class="tab-btn" data-cat="fishing"><i class="fa-solid fa-fish"></i> <span data-i18n="tab_fishing">Pêche</span></button>
-          <button class="tab-btn" data-cat="progression"><i class="fa-solid fa-ranking-star"></i> <span data-i18n="tab_progression">Progression</span></button>
-          <button class="tab-btn" data-cat="mail"><i class="fa-solid fa-envelope"></i> <span data-i18n="tab_mail">Courrier</span></button>
-        </div>
-      </div>
-
-      <div class="commands-grid" id="commands-list">
-        <!-- Rendered dynamically via app.js -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Legal & Documentation Section -->
-  <section class="section" id="legal">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="doc_tag">DOCUMENTS LÉGAUX</span>
-        <h2 class="section-title" data-i18n="doc_title">Transparence & Documentation</h2>
-      </div>
-
-      <div class="docs-wrapper">
-        <div class="docs-header">
-          <div class="docs-tabs">
-            <button class="doc-tab-btn active" data-doc="tos"><i class="fa-solid fa-file-contract"></i> <span data-i18n="tab_tos">Conditions d'Utilisation</span></button>
-            <button class="doc-tab-btn" data-doc="privacy"><i class="fa-solid fa-user-shield"></i> <span data-i18n="tab_privacy">Politique de Confidentialité</span></button>
-            <button class="doc-tab-btn" data-doc="readme"><i class="fa-solid fa-book-bookmark"></i> <span data-i18n="tab_readme">Documentation</span></button>
+        <div class="gallery reveal" role="region" aria-roledescription="carousel" aria-label="Galerie" data-i18n-attr="aria-label:gallery_label">
+          <ul class="gallery-track" id="gallery-track" tabindex="0">
+            <li class="slide">
+              <figure>
+                <img src="assets/promo/tamagotchi.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption class="plate plate--pink" data-i18n="g1">Élève ton Alter Ego</figcaption>
+              </figure>
+            </li>
+            <li class="slide">
+              <figure>
+                <img src="assets/promo/trial.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption class="plate plate--pink" data-i18n="g2">Gagne le procès de classe</figcaption>
+              </figure>
+            </li>
+            <li class="slide">
+              <figure>
+                <img src="assets/promo/fishing.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption class="plate plate--pink" data-i18n="g3">Attrape 50 poissons</figcaption>
+              </figure>
+            </li>
+            <li class="slide">
+              <figure>
+                <img src="assets/promo/capsules.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption class="plate plate--pink" data-i18n="g4">Ouvre des capsules MonoMono</figcaption>
+              </figure>
+            </li>
+            <li class="slide">
+              <figure>
+                <img src="assets/promo/leaderboards.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption class="plate plate--pink" data-i18n="g5">Grimpe dans les classements</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="gallery-ui">
+            <button type="button" class="gallery-btn plate" id="gallery-prev" aria-label="Image précédente" data-i18n-attr="aria-label:gallery_prev"><svg class="icon flip"><use href="#i-arrow"/></svg></button>
+            <p class="gallery-count" id="gallery-count" aria-live="polite">1 / 5</p>
+            <button type="button" class="gallery-btn plate" id="gallery-next" aria-label="Image suivante" data-i18n-attr="aria-label:gallery_next"><svg class="icon"><use href="#i-arrow"/></svg></button>
           </div>
         </div>
-
-        <div class="docs-content" id="doc-body">
-          <!-- Rendered dynamically via app.js -->
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
+    <section class="section" id="commands">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="plate plate--pink section-tag" data-i18n="cmd_tag">CONSOLE DES COMMANDES</p>
+          <h2 class="section-title" data-i18n="cmd_title">Toutes les commandes en un coup d'œil</h2>
+        </header>
+
+        <div class="toolbar reveal">
+          <label class="search">
+            <span class="sr-only" data-i18n="search_label">Rechercher une commande</span>
+            <svg class="icon search-icon"><use href="#i-search"/></svg>
+            <input type="search" id="cmd-search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Rechercher une commande..." data-i18n-attr="placeholder:search_placeholder">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </label>
+          <div class="chips" id="chips" role="group" aria-label="Catégories" data-i18n-attr="aria-label:cat_label"></div>
+          <p class="cmd-count" id="cmd-count" aria-live="polite"></p>
+        </div>
+
+        <div class="cmd-grid" id="commands-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="legal">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="plate plate--pink section-tag" data-i18n="doc_tag">DOCUMENTS LÉGAUX</p>
+          <h2 class="section-title" data-i18n="doc_title">Transparence & Documentation</h2>
+        </header>
+
+        <div class="doc-tabs" role="tablist" aria-label="Documents">
+          <button type="button" role="tab" class="doc-tab plate" id="tab-tos" data-doc="tos" aria-controls="doc-body" aria-selected="true"><span data-i18n="tab_tos">Conditions d'Utilisation</span></button>
+          <button type="button" role="tab" class="doc-tab plate" id="tab-privacy" data-doc="privacy" aria-controls="doc-body" aria-selected="false" tabindex="-1"><span data-i18n="tab_privacy">Politique de Confidentialité</span></button>
+          <button type="button" role="tab" class="doc-tab plate" id="tab-readme" data-doc="readme" aria-controls="doc-body" aria-selected="false" tabindex="-1"><span data-i18n="tab_readme">Documentation</span></button>
+        </div>
+
+        <article class="panel doc" id="doc-body" role="tabpanel" aria-labelledby="tab-tos" tabindex="0"></article>
+      </div>
+    </section>
+  </main>
+
   <footer class="footer">
+    <div class="checker walk" aria-hidden="true"><img class="walker" src="assets/chihiro_walk.gif" alt="" width="69" height="90"></div>
     <div class="container">
-      <div class="disclaimer-box" data-i18n="disclaimer">
-        <i class="fa-solid fa-triangle-exclamation"></i> <strong>Avertissement Fan Project :</strong> Chihiro [AI] est un projet de fan à but non lucratif créé à des fins d'apprentissage et de divertissement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les noms, personnages, sprites et univers appartiennent exclusivement à leurs ayants droit respectifs.
-      </div>
+      <p class="disclaimer" data-i18n="disclaimer"><strong>Avertissement Fan Project :</strong> Chihiro [AI] est un projet de fan à but non lucratif créé à des fins d'apprentissage et de divertissement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les noms, personnages, sprites et univers appartiennent exclusivement à leurs ayants droit respectifs.</p>
 
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="brand">
-            <img src="assets/icon.png" alt="Chihiro" class="brand-avatar">
-            <span class="brand-name">Chihiro [AI]</span>
+          <a href="#top" class="brand">
+            <img src="assets/avatar.webp" alt="" class="brand-avatar" width="40" height="40" loading="lazy">
+            <span class="brand-name">CHIHIRO <span class="brand-ai">[AI]</span></span>
           </a>
-          <p class="footer-desc" data-i18n="footer_desc">
-            L'Ultime Programmeur et Alter Ego au service de vos serveurs Discord.
-          </p>
+          <p data-i18n="footer_desc">L'Ultime Programmeur et Alter Ego au service de vos serveurs Discord.</p>
         </div>
 
         <div class="footer-col">
-          <h4 class="footer-col-title" data-i18n="footer_nav">Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#features"><i class="fa-solid fa-layer-group"></i> <span data-i18n="nav_features">Fonctionnalités</span></a></li>
-            <li><a href="#commands"><i class="fa-solid fa-terminal"></i> <span data-i18n="nav_commands">Commandes</span></a></li>
-            <li><a href="#legal"><i class="fa-solid fa-book"></i> <span data-i18n="nav_docs">ToS & Confidentialité</span></a></li>
+          <h2 class="footer-title" data-i18n="footer_nav">Navigation</h2>
+          <ul>
+            <li><a href="#features" data-i18n="nav_features">Fonctionnalités</a></li>
+            <li><a href="#commands" data-i18n="nav_commands">Commandes</a></li>
+            <li><a href="#legal" data-i18n="nav_docs">Documentation & ToS</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4 class="footer-col-title" data-i18n="footer_community">Communauté</h4>
-          <ul class="footer-links">
-            <li><a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i> Serveur de Support</a></li>
-            <li><a href="https://discord.com/terms" target="_blank" rel="noopener"><i class="fa-solid fa-scale-balanced"></i> Conditions Discord</a></li>
-            <li><a href="https://discord.com/privacy" target="_blank" rel="noopener"><i class="fa-solid fa-shield-halved"></i> Vie Privée Discord</a></li>
+          <h2 class="footer-title" data-i18n="footer_community">Communauté</h2>
+          <ul>
+            <li><a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" data-i18n="btn_support">Serveur de Support</a></li>
+            <li><a href="https://discord.com/terms" target="_blank" rel="noopener" data-i18n="footer_discord_terms">Conditions Discord</a></li>
+            <li><a href="https://discord.com/privacy" target="_blank" rel="noopener" data-i18n="footer_discord_privacy">Vie Privée Discord</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4 class="footer-col-title" data-i18n="footer_dev">Développeur</h4>
-          <ul class="footer-links">
-            <li><a href="https://github.com/Kitsoune" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub @Kitsoune</a></li>
-            <li><span><i class="fa-brands fa-discord"></i> Discord : @xkitsoune</span></li>
+          <h2 class="footer-title" data-i18n="footer_dev">Développeur</h2>
+          <ul>
+            <li><a href="https://github.com/Kitsoune" target="_blank" rel="noopener">GitHub @Kitsoune</a></li>
+            <li>Discord : @xkitsoune</li>
           </ul>
         </div>
       </div>
@@ -266,6 +267,13 @@
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <nav class="dock" aria-label="Navigation">
+    <a href="#features" data-spy="features"><svg class="icon"><use href="#i-star"/></svg><span data-i18n="dock_features">Fonctions</span></a>
+    <a href="#commands" data-spy="commands"><svg class="icon"><use href="#i-cmd"/></svg><span data-i18n="nav_commands">Commandes</span></a>
+    <a href="#legal" data-spy="legal"><svg class="icon"><use href="#i-doc"/></svg><span data-i18n="dock_legal">Légal</span></a>
+    <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg><span>Discord</span></a>
+  </nav>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
