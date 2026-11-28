@@ -27,7 +27,7 @@ const quoteFaces = [1, 4, 12, 11, 3, 13, 2];
 
 const commandsData = [
   {
-    name: "/help",
+    name: { fr: "/help", en: "/help" },
     category: "tamagotchi",
     desc: {
       fr: "Affiche la liste de toutes les commandes de Chihiro, rangées par catégorie, et une page « Comment ça marche » qui explique l'espoir, la faim, le sommeil, les cacas et le Désespoir, les cadeaux et le game over. Le même panneau s'ouvre avec le bouton ? de /a-propos.",
@@ -35,7 +35,7 @@ const commandsData = [
     }
   },
   {
-    name: "/discuter",
+    name: { fr: "/discuter", en: "/chat" },
     category: "tamagotchi",
     desc: {
       fr: "Discute avec Chihiro, l'IA du bot, dans ta langue. Elle se souvient de la conversation dans le salon et refuse les contenus déplacés et les tentatives de lui faire changer de personnage.",
@@ -43,7 +43,7 @@ const commandsData = [
     }
   },
   {
-    name: "/effacer_chat",
+    name: { fr: "/effacer_chat", en: "/clear_chat" },
     category: "tamagotchi",
     desc: {
       fr: "Efface la mémoire de conversation de Chihiro dans ce salon pour repartir de zéro.",
@@ -51,7 +51,7 @@ const commandsData = [
     }
   },
   {
-    name: "/a-propos",
+    name: { fr: "/a-propos", en: "/about" },
     category: "tamagotchi",
     desc: {
       fr: "Présente le bot : version, nombre de serveurs et de joueurs, crédits, aide et liens vers la documentation et le serveur support.",
@@ -59,7 +59,7 @@ const commandsData = [
     }
   },
   {
-    name: "/ping",
+    name: { fr: "/ping", en: "/ping" },
     category: "tamagotchi",
     desc: {
       fr: "Vérifie la latence et depuis combien de temps Chihiro est en ligne.",
@@ -67,7 +67,7 @@ const commandsData = [
     }
   },
   {
-    name: "/parametres langue",
+    name: { fr: "/parametres langue", en: "/settings lang" },
     category: "tamagotchi",
     desc: {
       fr: "Choisis la langue de Chihiro parmi le français, l'anglais, l'espagnol, le portugais, l'allemand, le japonais, le russe et le chinois.",
@@ -75,7 +75,7 @@ const commandsData = [
     }
   },
   {
-    name: "/chihiro",
+    name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
       fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux contient aussi la pêche et le Mode École. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls les cadeaux (objets qui ne se mangent pas) retirent des crânes. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie.",
@@ -83,7 +83,7 @@ const commandsData = [
     }
   },
   {
-    name: "/ecole",
+    name: { fr: "/ecole", en: "/school" },
     category: "tamagotchi",
     desc: {
       fr: "Le Mode École de Danganronpa 1 : envoie tes camarades 2 h dans 10 salles récolter de vrais matériaux, ou 1 h faire le ménage. Sous 25 % de propreté, Monokuma confisque la moitié des récoltes. Fabrique pièces, outils et en-cas à l'atelier, construis les 10 Monokuma de secours pour gagner Monocoins et tickets de voyage, puis emmène tes camarades en voyage pour remplir leurs bulletins.",
@@ -91,7 +91,7 @@ const commandsData = [
     }
   },
   {
-    name: "/profil",
+    name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
       fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 41 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier.",
@@ -99,7 +99,7 @@ const commandsData = [
     }
   },
   {
-    name: "/minijeu debat",
+    name: { fr: "/minijeu debat", en: "/game debate" },
     category: "games",
     desc: {
       fr: "Engage un Débat Non-Stop contre Monokuma et tire sur la contradiction ! 132 situations tirées de Danganronpa 1, 2, V3, Ultra Despair Girls et Ultimate Summer Camp, dont des débats plus durs où les personnages de jeux différents se croisent. L'ordre des déclarations change à chaque partie. Bouton Rejouer en fin de partie.",
@@ -107,7 +107,7 @@ const commandsData = [
     }
   },
   {
-    name: "/minijeu refutation",
+    name: { fr: "/minijeu refutation", en: "/game rebuttal" },
     category: "games",
     desc: {
       fr: "Défends ton argumentaire lors d'un duel de réfutation intense et tranche l'argument faux parmi 80 situations, avec le sujet affiché à l'écran. Bouton Rejouer en fin de partie.",
@@ -115,7 +115,7 @@ const commandsData = [
     }
   },
   {
-    name: "/minijeu mot-du-desespoir",
+    name: { fr: "/minijeu mot-du-desespoir", en: "/game hangman" },
     category: "games",
     desc: {
       fr: "Hangman's Gambit : devine le mot mystère avant que Monokuma ne frappe. Bouton Rejouer en fin de partie.",
@@ -123,7 +123,7 @@ const commandsData = [
     }
   },
   {
-    name: "/minijeu morpion",
+    name: { fr: "/minijeu morpion", en: "/game tictactoe" },
     category: "games",
     desc: {
       fr: "Morpion classé contre Chiaki Nanami : +16 points par victoire, -16 par défaite. Tout le monde part de 0 (tes anciennes victoires donnent un bonus de départ), rangs Bronze (0), Argent (50), Or (200), Diamant (400) et Ultime (600). Chiaki joue mieux à mesure que tu montes et retient les coups qui l'ont battue. Option adversaire pour défier un autre joueur (hors classement).",
@@ -131,7 +131,7 @@ const commandsData = [
     }
   },
   {
-    name: "/minijeu chifoumi",
+    name: { fr: "/minijeu chifoumi", en: "/game rps" },
     category: "games",
     desc: {
       fr: "Pierre-Papier-Ciseaux classique contre Monokuma. Bouton Rejouer en fin de partie.",
@@ -139,7 +139,7 @@ const commandsData = [
     }
   },
   {
-    name: "/minijeu quiz",
+    name: { fr: "/minijeu quiz", en: "/game trivia" },
     category: "games",
     desc: {
       fr: "Réponds à un quiz Danganronpa (106 questions, 3 difficultés) pour gagner des Monocoins. Une question toutes les 30 minutes.",
@@ -147,7 +147,7 @@ const commandsData = [
     }
   },
   {
-    name: "/inventaire",
+    name: { fr: "/inventaire", en: "/inventory" },
     category: "economy",
     desc: {
       fr: "Ouvre ton sac à dos illustré : une grille d'objets avec images, quantités et rareté, le détail de chaque objet, et un onglet Poissons.",
@@ -155,7 +155,7 @@ const commandsData = [
     }
   },
   {
-    name: "/item boutique",
+    name: { fr: "/item boutique", en: "/item shop" },
     category: "economy",
     desc: {
       fr: "Boutique illustrée : cartes d'objets avec prix et rareté, catégories Nourriture, Objets et Thèmes, et un tampon sur ce que tu viens d'acheter.",
@@ -163,7 +163,7 @@ const commandsData = [
     }
   },
   {
-    name: "/peche lancer",
+    name: { fr: "/peche lancer", en: "/fishing cast" },
     category: "fishing",
     desc: {
       fr: "Lance ta ligne dans le lac de Kibougamine pour pêcher parmi 50 espèces (65 % commun, 25 % rare, 9 % épique, 1 % légendaire), avec 1 chance sur 500 d'un poisson chromatique. Aussi dans l'onglet mini-jeux de /chihiro, avec un bouton Relancer.",
@@ -171,7 +171,7 @@ const commandsData = [
     }
   },
   {
-    name: "/peche echange",
+    name: { fr: "/peche echange", en: "/fishing trade" },
     category: "fishing",
     desc: {
       fr: "Ouvre une fenêtre d'échange en direct à deux colonnes avec un joueur : chacun ajoute jusqu'à 6 poissons et des Monocoins de son côté, tout se met à jour en temps réel, et l'échange se fait seulement quand les deux appuient sur Prêt.",
@@ -179,7 +179,7 @@ const commandsData = [
     }
   },
   {
-    name: "/peche inventaire",
+    name: { fr: "/peche inventaire", en: "/fishing inventory" },
     category: "fishing",
     desc: {
       fr: "Affiche les poissons de ton coffre, triables par date, nom ou taille.",
@@ -187,7 +187,7 @@ const commandsData = [
     }
   },
   {
-    name: "/peche bestiaire",
+    name: { fr: "/peche bestiaire", en: "/fishing bestiary" },
     category: "fishing",
     desc: {
       fr: "Ta collection de poissons, une page par rareté comme dans ton profil, avec un menu pour ouvrir la fiche record de chaque espèce attrapée.",
@@ -195,7 +195,7 @@ const commandsData = [
     }
   },
   {
-    name: "/quetes",
+    name: { fr: "/quetes", en: "/quests" },
     category: "progression",
     desc: {
       fr: "Tes 3 quêtes du jour (1 changement gratuit), ton niveau, l'objectif commun de la semaine, le bonus ×2 XP du week-end et l'heure de la Happy Hour du jour.",
@@ -203,7 +203,7 @@ const commandsData = [
     }
   },
   {
-    name: "/capsule",
+    name: { fr: "/capsule", en: "/capsule" },
     category: "progression",
     desc: {
       fr: "Lance la Machine MonoMono (100 Monocoins ou un jeton). Les chances sont affichées et des garanties épique / légendaire existent.",
@@ -211,7 +211,7 @@ const commandsData = [
     }
   },
   {
-    name: "/roue",
+    name: { fr: "/roue", en: "/wheel" },
     category: "progression",
     desc: {
       fr: "Tourne gratuitement la roue de Monokuma une fois par jour. Ses cases changent chaque jour : jackpot de 500 Monocoins, mais aussi pertes de Monocoins, d'Espoir ou de Faim. Les vraies chances sont affichées à côté de la roue, sur la même image.",
@@ -219,7 +219,7 @@ const commandsData = [
     }
   },
   {
-    name: "/code",
+    name: { fr: "/code", en: "/code" },
     category: "progression",
     desc: {
       fr: "Utilise un code cadeau partagé lors des événements du serveur support.",
@@ -227,7 +227,7 @@ const commandsData = [
     }
   },
   {
-    name: "/succes",
+    name: { fr: "/succes", en: "/achievements" },
     category: "progression",
     desc: {
       fr: "Affiche tes succès débloqués et ceux qu'il te reste à obtenir.",
@@ -235,7 +235,7 @@ const commandsData = [
     }
   },
   {
-    name: "/themes",
+    name: { fr: "/themes", en: "/themes" },
     category: "progression",
     desc: {
       fr: "Change l'apparence de Chihiro avec les thèmes que tu as débloqués (personnages de Danganronpa).",
@@ -243,7 +243,7 @@ const commandsData = [
     }
   },
   {
-    name: "/titre",
+    name: { fr: "/titre", en: "/title" },
     category: "progression",
     desc: {
       fr: "Vitrine de tous les titres (débloqués ou à débloquer, avec la condition) et choix du titre affiché sur ta carte de profil.",
@@ -251,7 +251,7 @@ const commandsData = [
     }
   },
   {
-    name: "/prestige",
+    name: { fr: "/prestige", en: "/prestige" },
     category: "progression",
     desc: {
       fr: "Au niveau 50, remets ton niveau à 1 contre un bonus d'XP permanent (+10 % par prestige, jusqu'à +30 %).",
@@ -259,7 +259,7 @@ const commandsData = [
     }
   },
   {
-    name: "/quotidien",
+    name: { fr: "/quotidien", en: "/daily" },
     category: "economy",
     desc: {
       fr: "Récompense quotidienne avec calendrier de 7 jours, bonus et gels de série. Les séries de 7, 30 et 100 jours débloquent des titres.",
@@ -267,7 +267,7 @@ const commandsData = [
     }
   },
   {
-    name: "/classement",
+    name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
       fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10, plusieurs pages et un menu pour changer de classement (25 classements : XP de la semaine récompensée chaque lundi, niveau, Monocoins, pêche, mini-jeux, duels, succès, cacas nettoyés, Monokuma de secours, bulletins, Monokuma cachés...).",
@@ -275,7 +275,7 @@ const commandsData = [
     }
   },
   {
-    name: "/duel",
+    name: { fr: "/duel", en: "/duel" },
     category: "fishing",
     desc: {
       fr: "Défie un ami en duel de pêche : le plus beau poisson remporte les Monocoins misés, résultat affiché sur une carte face à face. Un duel utilise le temps de recharge de la pêche des deux joueurs.",
@@ -283,7 +283,7 @@ const commandsData = [
     }
   },
   {
-    name: "/mail liste",
+    name: { fr: "/mail liste", en: "/mail box" },
     category: "mail",
     desc: {
       fr: "Consulte ta boîte de réception (visible par toi seul), récupère tes cadeaux et gère tes messages.",
@@ -291,7 +291,7 @@ const commandsData = [
     }
   },
   {
-    name: "/mail ecrire",
+    name: { fr: "/mail ecrire", en: "/mail write" },
     category: "mail",
     desc: {
       fr: "Envoie une lettre, des Monocoins ou un objet à un autre élève de l'Académie.",
@@ -622,7 +622,7 @@ function highlight(text, query) {
 }
 
 function matchesQuery(cmd, query) {
-  return !query || [cmd.name, cmd.desc[currentLang], t(`tab_${cmd.category}`)].some((text) => fold(text).includes(query));
+  return !query || [cmd.name.fr, cmd.name.en, cmd.desc[currentLang], t(`tab_${cmd.category}`)].some((text) => fold(text).includes(query));
 }
 
 function countLabel(count) {
@@ -673,7 +673,7 @@ function renderCommands(animate = false) {
   commandList.innerHTML = shown.map((cmd, index) => `
     <article class="panel cmd" data-cat="${cmd.category}" style="--i:${index}">
       <span class="panel-tab"><img src="${categoryIcons[cmd.category]}" alt="" width="22" height="22">${t(`tab_${cmd.category}`)}</span>
-      <h3 class="cmd-name">${highlight(cmd.name, query)}</h3>
+      <h3 class="cmd-name">${highlight(cmd.name[currentLang], query)}</h3>
       <p class="cmd-desc" id="cmd-desc-${index}">${highlight(cmd.desc[currentLang], query)}</p>
       <button type="button" class="cmd-more" aria-expanded="false" aria-controls="cmd-desc-${index}" hidden><span>${t('read_more')}</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
     </article>`).join('');
