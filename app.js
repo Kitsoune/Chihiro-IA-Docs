@@ -131,8 +131,8 @@ const commandsData = [
     name: "/minijeu morpion",
     category: "games",
     desc: {
-      fr: "Morpion classé contre Chiaki Nanami : elle s'adapte à ton Elo (Bronze à Ultime) et retient les coups qui l'ont battue. Option adversaire pour défier un autre joueur.",
-      en: "Ranked Tic-Tac-Toe against Chiaki Nanami: she adapts to your Elo (Bronze to Ultimate) and remembers the moves that beat her. Opponent option to challenge another player."
+      fr: "Morpion classé contre Chiaki Nanami : +16 points par victoire, -16 par défaite. Tout le monde part de 0 (tes anciennes victoires donnent un bonus de départ), rangs Bronze (0), Argent (50), Or (200), Diamant (400) et Ultime (600). Chiaki joue mieux à mesure que tu montes et retient les coups qui l'ont battue. Option adversaire pour défier un autre joueur (hors classement).",
+      en: "Ranked Tic-Tac-Toe against Chiaki Nanami: +16 points per win, -16 per loss. Everyone starts at 0 (your past wins give a head start), with ranks Bronze (0), Silver (50), Gold (200), Diamond (400) and Ultimate (600). Chiaki plays better as you climb and remembers the moves that beat her. Opponent option to challenge another player (unranked)."
     }
   },
   {
