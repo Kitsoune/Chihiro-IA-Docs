@@ -267,6 +267,46 @@ const commandsData = [
     }
   },
   {
+    name: { fr: "/avent", en: "/advent" },
+    category: "economy",
+    desc: {
+      fr: "Calendrier de l'Avent, du 1er au 25 décembre : une case par jour (Monocoins, nourriture, cadeaux, jetons de capsule, XP), un thème le 25 et le titre « Ultime Espoir de Noël » si tu ouvres les 25 cases. Les cases oubliées s'ouvrent jusqu'au 31 décembre.",
+      en: "Advent calendar, December 1 to 25: one box a day (Monocoins, food, presents, capsule tokens, XP), a theme on the 25th and the \"Ultimate Christmas Hope\" title for opening all 25 boxes. Missed boxes can be opened until December 31."
+    }
+  },
+  {
+    name: { fr: "/dle", en: "/dle" },
+    category: "games",
+    desc: {
+      fr: "Danganronpa-dle : devine l'élève du jour en 6 essais grâce au jeu, au genre, à la taille et à l'anniversaire (vert = pareil, jaune = proche, flèche = dans quel sens chercher). Le bouton Partager publie ta grille sans rien divulguer.",
+      en: "Danganronpa-dle: guess the student of the day in 6 tries using game, gender, height and birthday (green = same, yellow = close, arrow = which way to look). The Share button posts your grid without spoilers."
+    }
+  },
+  {
+    name: { fr: "/rappel", en: "/reminder" },
+    category: "tamagotchi",
+    desc: {
+      fr: "Active ou coupe les rappels dans le salon : Chihiro te mentionne quand il a faim, perd espoir ou que sa chambre est sale, au plus une fois toutes les 12 h. Jamais en MP, seulement sur un serveur où le bot est installé.",
+      en: "Turns channel reminders on or off: Chihiro mentions you when hungry, losing hope or when the room is dirty, at most once every 12 hours. Never in DMs, only in servers where the bot is installed."
+    }
+  },
+  {
+    name: { fr: "/voter", en: "/vote" },
+    category: "economy",
+    desc: {
+      fr: "Vote pour Chihiro sur top.gg toutes les 12 h : chaque vote rapporte 1 jeton de capsule et 50 Monocoins, le double le week-end.",
+      en: "Vote for Chihiro on top.gg every 12 hours: each vote gives 1 capsule token and 50 Monocoins, doubled on weekends."
+    }
+  },
+  {
+    name: { fr: "/tuto", en: "/tutorial" },
+    category: "progression",
+    desc: {
+      fr: "Tutoriel en 3 chapitres de 4 étapes (nourrir, travailler, jouer, pêcher, capsule, Mode École, quêtes...). Chaque étape rapporte des Monocoins, chaque chapitre un bonus (jetons de capsule, gel de série), et le dernier le titre « Ultime Élève Modèle ». Les étapes se cochent toutes seules en jouant.",
+      en: "Tutorial in 3 chapters of 4 steps (feed, work, play, fish, capsule, School Mode, quests...). Each step pays Monocoins, each chapter a bonus (capsule tokens, streak freeze), and the last one the \"Ultimate Model Student\" title. Steps tick themselves as you play."
+    }
+  },
+  {
     name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
@@ -505,7 +545,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.17.9 EN LIGNE", en: "ALTER EGO v2.17.9 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.20.0 EN LIGNE", en: "ALTER EGO v2.20.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
