@@ -24,7 +24,7 @@ Chihiro \[AI] est un projet de fan non officiel fourni "tel quel", à des fins d
 
 ## 4\. Intelligence Artificielle
 
-- **Réponses générées :** Les réponses de Chihiro en discussion (`/chat`, mention ou réponse à ses messages) sont générées automatiquement par des services d'IA tiers. Elles peuvent être inexactes, incomplètes ou inappropriées.
+- **Réponses générées :** Les réponses de Chihiro en discussion (`/discuter parler`, mention ou réponse à ses messages) sont générées automatiquement par des services d'IA tiers. Elles peuvent être inexactes, incomplètes ou inappropriées.
 - **Responsabilité :** Ces réponses ne reflètent pas l'avis du développeur, qui ne peut être tenu responsable de leur contenu ni de l'usage qui en est fait.
 - **Filtres :** Les contenus sexuels et les insultes sont filtrés, sans garantie d'efficacité totale. Tenter de contourner ces protections est interdit et peut entraîner une exclusion du bot.
 
@@ -62,7 +62,7 @@ Chihiro [AI] is an unofficial fan project provided "as is" for entertainment pur
 
 ## 4. Artificial Intelligence
 
-- **Generated replies:** Chihiro's chat replies (`/chat`, mentions or replies to her messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.
+- **Generated replies:** Chihiro's chat replies (`/chat talk`, mentions or replies to her messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.
 - **Liability:** These replies do not reflect the developer's views, and the developer cannot be held responsible for their content or for how they are used.
 - **Filters:** Sexual content and insults are filtered, with no guarantee of complete effectiveness. Trying to bypass these protections is forbidden and may lead to being banned from the bot.
 

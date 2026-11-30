@@ -1,6 +1,6 @@
 # 🇫🇷 Politique de Confidentialité · Chihiro [AI]
 
-_Dernière mise à jour : 15 novembre 2026_
+_Dernière mise à jour : 30 novembre 2026_
 
 ## Quelles données collectons-nous ?
 
@@ -12,6 +12,9 @@ Chihiro \[AI] est un bot persistant. Pour fonctionner, il a besoin de sauvegarde
 - **Données de Progression :** Vos statistiques à long terme, comme le nombre de morts de Chihiro, votre maximum de Monocoins, et vos scores (parties jouées/gagnées) dans les mini-jeux.
 - **Données de Courrier :** Le contenu des messages, les sujets, et les informations sur les pièces jointes (objets/Monocoins) que vous envoyez via la commande `/mail write`. Les notes de mise à jour du bot sont aussi déposées dans votre boîte `/mail` (jamais en message privé Discord).
 - **Données d'Utilisation :** Le bot enregistre les erreurs et l'utilisation des commandes pour le débogage. Ces logs peuvent inclure votre ID utilisateur pour nous aider à résoudre les problèmes.
+- **Discussion avec l'IA :** Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).
+- **Message choisi par clic droit :** Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.
+- **Personnes dont vous parlez à Chihiro (mémoire commune) :** Quand vous taguez quelqu'un en lui parlant, y compris en MP, le bot peut enregistrer l'identifiant et le pseudo de la personne, un court extrait de votre message, votre identifiant et la date. L'extrait peut inclure votre message précédent si Chihiro vous avait posé une question. **Le pseudo de la personne et ces extraits sont communs à tous les joueurs, sur tous les serveurs et en MP** : ils peuvent apparaître dans les réponses de Chihiro à d'autres personnes. Votre identifiant n'est pas transmis à l'IA avec ces notes. Les messages contenant un point d'interrogation ne sont pas enregistrés dans cette mémoire. Des filtres automatiques écartent aussi les liens, adresses e-mail, numéros de téléphone et contenus inappropriés, sans garantie d'efficacité totale. Le bot garde au maximum 6 extraits par personne et 30 par auteur. Chaque extrait n'est plus utilisé 90 jours après son enregistrement, puis est supprimé automatiquement. Le développeur peut aussi créer une fiche sur une personne, sans durée limitée. Les notes privées créées avec la version 2.21.0 ne sont ni partagées ni utilisées. Elles sont supprimées automatiquement 90 jours après leur dernière mise à jour.
 
 ## Comment vos données sont-elles stockées et sécurisées ?
 
@@ -19,15 +22,16 @@ Toutes les données sont stockées dans une base de données locale (`chihiro.db
 
 ## Avec qui partageons-nous vos données ?
 
-**Personne, sauf pour la discussion avec l'IA.** Les données du jeu restent exclusivement dans l'écosystème du bot.
+**Aucune donnée n'est vendue ni louée.** Les données du jeu restent au sein de l'application Chihiro. Les notes de la mémoire commune peuvent apparaître dans les réponses de Chihiro à d'autres personnes, comme expliqué plus haut.
 
-Quand vous discutez avec Chihiro (`/chat`, mention ou réponse à l'un de ses messages), le texte de votre message (les mentions y sont remplacées par les pseudos des personnes, rôles et salons cités), votre pseudo et un court historique de la conversation sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Ces échanges sont aussi enregistrés dans un salon privé du développeur pour la modération et le débogage. N'envoyez aucune information personnelle à l'IA.
+**Discussion avec l'IA :** quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et les informations utiles de la mémoire commune sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Le message et la réponse sont aussi enregistrés dans un salon privé du développeur pour la modération et le débogage. N'envoyez aucune information personnelle à l'IA.
 
 ## Quels sont vos droits sur vos données ?
 
 Vous avez **partiellement** le contrôle de vos données :
 
 - **Données de Courrier :** Vous pouvez supprimer vos mails reçus ou envoyés directement depuis l'interface `/mail liste` à l'aide du bouton **Supprimer**.
+- **Mémoire des personnes :** `/discuter effacer` efface l'historique de la discussion du salon, mais pas la mémoire commune. Même si vous n'utilisez pas le bot, vous pouvez demander au développeur de supprimer les informations enregistrées sur vous ou d'empêcher l'ajout de nouvelles notes sur votre compte. Pour appliquer ce blocage, il conserve votre identifiant et votre pseudo. Vous pouvez aussi demander la suppression des notes que vous avez créées.
 - **Suppression Totale :** Vous pouvez demander la suppression complète de **toutes** vos données (Tamagotchi, inventaire, statistiques, mails) en contactant le développeur.
 
 ## Comment me contacter ?
@@ -42,7 +46,7 @@ _En ajoutant et en utilisant le bot Chihiro [AI], vous consentez à la collecte 
 
 # 🇺🇸 Privacy Policy — Chihiro [AI]
 
-_Last Updated: November 15, 2026_
+_Last Updated: November 30, 2026_
 
 ## What data do we collect?
 
@@ -54,6 +58,9 @@ Chihiro [AI] is a persistent bot. To function, it needs to save certain informat
 - **Progression Data:** Your long-term statistics, such as Chihiro's death count, your maximum Monocoins, and your scores (games played/won) in mini-games.
 - **Mail Data:** The content of messages, subjects, and information about attachments (items/Monocoins) that you send via the `/mail write` command. The bot's update notes are also placed in your `/mail` box (never sent as Discord direct messages).
 - **Usage Data:** The bot logs errors and command usage for debugging purposes. These logs may include your user ID to help us resolve issues.
+- **AI Chat:** The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).
+- **Message selected by right-click:** With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.
+- **People you tell Chihiro about (shared memory):** When you tag someone while talking to him, including in DMs, the bot may store the person's ID and name, a short excerpt of your message, your ID and the date. The excerpt may include your previous message if Chihiro had asked you a question. **The person's name and these excerpts are shared across all players, in every server and DM**: they may appear in Chihiro's replies to other people. Your ID is not sent to the AI with these notes. Messages containing a question mark are not saved in this memory. Automatic filters also reject links, email addresses, phone numbers and inappropriate content, with no guarantee of complete effectiveness. The bot keeps up to 6 excerpts per person and 30 per author. Each excerpt stops being used 90 days after it is saved, then is deleted automatically. The developer can also create a profile about a person, with no time limit. Private notes created with version 2.21.0 are neither shared nor used. They are deleted automatically 90 days after their last update.
 
 ## How is your data stored and secured?
 
@@ -61,15 +68,16 @@ All data is stored in a local database (`chihiro.db`) located on the private ser
 
 ## Who do we share your data with?
 
-**Nobody, except for chatting with the AI.** Game data remains exclusively within the bot's ecosystem.
+**We never sell or rent your data.** Game data stays within the bot's private ecosystem. Notes from the shared memory may appear in Chihiro's replies to other people, as explained above.
 
-When you chat with Chihiro (`/chat`, a mention or a reply to one of his messages), the text of your message (mentions are replaced by the names of the people, roles and channels you mention), your display name and a short conversation history are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. These exchanges are also logged in a private developer channel for moderation and debugging. Do not send any personal information to the AI.
+**AI chat:** when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and relevant information from the shared memory are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. The message and the reply are also logged in a private developer channel for moderation and debugging. Do not send any personal information to the AI.
 
 ## What are your rights over your data?
 
 You have **partial** control over your data:
 
 - **Mail Data:** You can delete your received or sent mail directly from the `/mail box` interface using the **Delete** button.
+- **People memory:** `/chat clear` clears the channel's conversation history, but not the shared memory. Even if you don't use the bot, you can ask the developer to delete the information stored about you, or to stop new notes from being added about your account. To apply this block, the developer keeps your ID and name. You can also ask for the notes you created to be deleted.
 - **Total Deletion:** You can request the complete deletion of **all** your data (Tamagotchi, inventory, statistics, mail) by contacting the developer.
 
 ## How to contact me?

@@ -35,11 +35,11 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/discuter", en: "/chat" },
+    name: { fr: "/discuter parler", en: "/chat talk" },
     category: "tamagotchi",
     desc: {
-      fr: "Discute avec Chihiro, l'IA du bot, dans ta langue. Chihiro se souvient de la conversation dans le salon et des personnes que tu tagues : parle-lui d'elles pour qu'il les reconnaisse plus tard, même par leur surnom. Cette mémoire est commune à tous les joueurs, sur tous les serveurs et en MP : ne lui confie jamais d'infos privées sur quelqu'un. Chihiro refuse les contenus déplacés et les tentatives de lui faire changer de personnage.",
-      en: "Chat with Chihiro, the bot's AI, in your language. Chihiro remembers the conversation in the channel and the people you tag: tell him about them so he can recognise them later, even by nickname. This memory is shared by all players, in every server and DM: never tell him private details about someone. Chihiro refuses inappropriate content and attempts to make him change character."
+      fr: "Discute avec Chihiro, l'IA du bot, dans ta langue. Chihiro se souvient de la conversation dans le salon et des personnes que tu tagues : parle-lui d'elles pour qu'il les reconnaisse plus tard, même par leur surnom. Cette mémoire est commune à tous les joueurs, sur tous les serveurs et en MP : ne lui confie jamais d'infos privées sur quelqu'un. Dans ses propres MP, aucune commande n'est nécessaire. Sur un serveur dont il est membre, il continue de te répondre automatiquement pendant 2 h. Ailleurs, utilise la commande à chaque message. Chihiro refuse les contenus déplacés et les tentatives de lui faire changer de personnage.",
+      en: "Chat with Chihiro, the bot's AI, in your language. Chihiro remembers the conversation in the channel and the people you tag: tell him about them so he can recognise them later, even by nickname. This memory is shared by all players, in every server and DM: never tell him private details about someone. In his own DMs, no command is needed. In a server he is a member of, he keeps replying to you automatically for 2 hours. Anywhere else, use the command for each message. Chihiro refuses inappropriate content and attempts to make him change character."
     }
   },
   {
@@ -51,7 +51,15 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/effacer_chat", en: "/clear_chat" },
+    name: { fr: "/discuter stop", en: "/chat stop" },
+    category: "tamagotchi",
+    desc: {
+      fr: "Arrête les réponses automatiques de Chihiro à tes messages dans ce salon ou ce MP, sans rien lui faire oublier. Une réponse déjà en cours peut encore arriver. Pour reprendre, utilise /discuter parler. Dans ses propres MP ou sur un serveur dont il est membre, tu peux aussi le mentionner ou répondre à l'un de ses messages. En MP, l'arrêt prend fin si le bot redémarre.",
+      en: "Stops Chihiro's automatic replies to you in this channel or DM, without making him forget anything. A reply already on its way may still arrive. To start again, use /chat talk. In his own DMs or in a server he is a member of, you can also mention him or reply to one of his messages. In DMs, the stop ends if the bot restarts."
+    }
+  },
+  {
+    name: { fr: "/discuter effacer", en: "/chat clear" },
     category: "tamagotchi",
     desc: {
       fr: "Efface la mémoire de conversation de Chihiro dans ce salon, sans lui faire oublier les personnes dont tu lui as parlé.",
@@ -375,7 +383,7 @@ const legalDocs = {
 
       <h2>4. Intelligence Artificielle</h2>
       <ul>
-        <li><strong>Réponses générées :</strong> Les réponses de Chihiro en discussion (<code>/discuter</code>, mention ou réponse à ses messages) sont générées automatiquement par des services d'IA tiers. Elles peuvent être inexactes, incomplètes ou inappropriées.</li>
+        <li><strong>Réponses générées :</strong> Les réponses de Chihiro en discussion (<code>/discuter parler</code>, mention ou réponse à ses messages) sont générées automatiquement par des services d'IA tiers. Elles peuvent être inexactes, incomplètes ou inappropriées.</li>
         <li><strong>Responsabilité :</strong> Ces réponses ne reflètent pas l'avis du développeur, qui ne peut être tenu responsable de leur contenu ni de l'usage qui en est fait.</li>
         <li><strong>Filtres :</strong> Les contenus sexuels et les insultes sont filtrés, sans garantie d'efficacité totale. Tenter de contourner ces protections est interdit et peut entraîner une exclusion du bot.</li>
       </ul>
@@ -410,7 +418,7 @@ const legalDocs = {
 
       <h2>4. Artificial Intelligence</h2>
       <ul>
-        <li><strong>Generated replies:</strong> Chihiro's chat replies (<code>/chat</code>, mentions or replies to his messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.</li>
+        <li><strong>Generated replies:</strong> Chihiro's chat replies (<code>/chat talk</code>, mentions or replies to his messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.</li>
         <li><strong>Liability:</strong> These replies do not reflect the developer's views, and the developer cannot be held responsible for their content or for how they are used.</li>
         <li><strong>Filters:</strong> Sexual content and insults are filtered, with no guarantee of complete effectiveness. Trying to bypass these protections is forbidden and may lead to being banned from the bot.</li>
       </ul>
@@ -424,7 +432,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 30 novembre 2026 (Version 2.22.0)</em></p>
+      <p><em>Dernière mise à jour : 30 novembre 2026 (Version 2.23.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -450,7 +458,7 @@ const legalDocs = {
       <h2>4. Vos Droits & Suppression des Données</h2>
       <ul>
         <li><strong>Gestion des Mails :</strong> Vous pouvez supprimer individuellement vos courriers directement depuis l'interface <code>/mail liste</code> grâce au bouton <em>Supprimer</em>.</li>
-        <li><strong>Mémoire des personnes :</strong> <code>/effacer_chat</code> efface l'historique de la discussion du salon, mais pas la mémoire commune. Même si vous n'utilisez pas le bot, vous pouvez demander au développeur de supprimer les informations enregistrées sur vous ou d'empêcher l'ajout de nouvelles notes sur votre compte. Pour appliquer ce blocage, il conserve votre identifiant et votre pseudo. Vous pouvez aussi demander la suppression des notes que vous avez créées.</li>
+        <li><strong>Mémoire des personnes :</strong> <code>/discuter effacer</code> efface l'historique de la discussion du salon, mais pas la mémoire commune. Même si vous n'utilisez pas le bot, vous pouvez demander au développeur de supprimer les informations enregistrées sur vous ou d'empêcher l'ajout de nouvelles notes sur votre compte. Pour appliquer ce blocage, il conserve votre identifiant et votre pseudo. Vous pouvez aussi demander la suppression des notes que vous avez créées.</li>
         <li><strong>Suppression Complète :</strong> Conformément au RGPD et aux règles de confidentialité de Discord, vous pouvez demander à tout moment la purge totale et définitive de toutes vos données en contactant le développeur sur Discord.</li>
       </ul>
 
@@ -461,7 +469,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: November 30, 2026 (Version 2.22.0)</em></p>
+      <p><em>Last Updated: November 30, 2026 (Version 2.23.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -487,7 +495,7 @@ const legalDocs = {
       <h2>4. Your Rights & Data Deletion</h2>
       <ul>
         <li><strong>Mail Management:</strong> You can delete any mail at any time directly through the <code>/mail box</code> interface using the <em>Delete</em> button.</li>
-        <li><strong>People memory:</strong> <code>/clear_chat</code> clears the channel's conversation history, but not the shared memory. Even if you don't use the bot, you can ask the developer to delete the information stored about you, or to stop new notes from being added about your account. To apply this block, the developer keeps your ID and name. You can also ask for the notes you created to be deleted.</li>
+        <li><strong>People memory:</strong> <code>/chat clear</code> clears the channel's conversation history, but not the shared memory. Even if you don't use the bot, you can ask the developer to delete the information stored about you, or to stop new notes from being added about your account. To apply this block, the developer keeps your ID and name. You can also ask for the notes you created to be deleted.</li>
         <li><strong>Full Deletion:</strong> You may request the permanent and complete deletion of all your stored data by contacting the bot developer on Discord.</li>
       </ul>
 
@@ -559,7 +567,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.22.0 EN LIGNE", en: "ALTER EGO v2.22.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.23.0 EN LIGNE", en: "ALTER EGO v2.23.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
