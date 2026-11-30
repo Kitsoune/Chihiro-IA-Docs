@@ -38,16 +38,24 @@ const commandsData = [
     name: { fr: "/discuter", en: "/chat" },
     category: "tamagotchi",
     desc: {
-      fr: "Discute avec Chihiro, l'IA du bot, dans ta langue. Elle se souvient de la conversation dans le salon et refuse les contenus déplacés et les tentatives de lui faire changer de personnage.",
-      en: "Chat with Chihiro, the bot's AI, in your language. She remembers the conversation in the channel and refuses inappropriate content and attempts to make her change character."
+      fr: "Discute avec Chihiro, l'IA du bot, dans ta langue. Chihiro se souvient de la conversation dans le salon et des personnes que tu tagues : parle-lui d'elles pour qu'il les reconnaisse plus tard, même par leur surnom. Cette mémoire ne sert que quand c'est toi qui utilises Chihiro, sur le même serveur ou dans le même MP. Chihiro refuse les contenus déplacés et les tentatives de lui faire changer de personnage.",
+      en: "Chat with Chihiro, the bot's AI, in your language. Chihiro remembers the conversation in the channel and the people you tag: tell him about them so he can recognise them later, even by nickname. This memory is only used when you are the one using Chihiro, in the same server or DM. Chihiro refuses inappropriate content and attempts to make him change character."
+    }
+  },
+  {
+    name: { fr: "Faire répondre Chihiro", en: "Make Chihiro reply" },
+    category: "tamagotchi",
+    desc: {
+      fr: "Fais un clic droit sur un message (ou un appui long sur mobile), puis Applications > Faire répondre Chihiro. Chihiro répond à ce message, que ce soit le tien ou celui de quelqu'un d'autre, même si l'application est installée seulement sur ton compte. Il faut un message avec du texte qui n'est pas de Chihiro.",
+      en: "Right-click a message (or press and hold it on mobile), then Apps > Make Chihiro reply. Chihiro replies to that message, whether it's yours or someone else's, even if the app is only installed on your account. The message must contain text and can't be one of Chihiro's."
     }
   },
   {
     name: { fr: "/effacer_chat", en: "/clear_chat" },
     category: "tamagotchi",
     desc: {
-      fr: "Efface la mémoire de conversation de Chihiro dans ce salon pour repartir de zéro.",
-      en: "Clears Chihiro's conversation memory in this channel to start fresh."
+      fr: "Efface la mémoire de conversation de Chihiro dans ce salon, ainsi que ce que tu lui as appris sur les gens sur ce serveur ou dans ce MP.",
+      en: "Clears Chihiro's conversation memory in this channel, plus what you taught him about people in this server or DM."
     }
   },
   {
@@ -416,7 +424,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 15 novembre 2026 (Version 2.16.0)</em></p>
+      <p><em>Dernière mise à jour : 30 novembre 2026 (Version 2.21.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -426,6 +434,8 @@ const legalDocs = {
         <li><strong>Mode École :</strong> L'énergie et les tâches de vos camarades, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
+        <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
+        <li><strong>Personnes dont vous parlez à Chihiro :</strong> Quand vous taguez quelqu'un en parlant à Chihiro, le bot enregistre votre identifiant, celui du serveur ou de la conversation, ainsi que l'identifiant et le pseudo de la personne. Il peut aussi garder jusqu'à 4 courts extraits de vos messages à son sujet. Un extrait peut inclure votre message précédent si Chihiro vous avait posé une question. Ces notes servent uniquement quand vous utilisez Chihiro au même endroit : 8 personnes au maximum par endroit. Elles ne sont plus utilisées 90 jours après la dernière fois que vous avez tagué la personne, puis sont supprimées automatiquement.</li>
         <li><strong>Données de Courrier :</strong> Les messages reçus ou envoyés via le système <code>/mail</code>, ainsi que les pièces jointes (objets / Monocoins). Les notes de mise à jour du bot sont aussi déposées dans la boîte <code>/mail</code> de chaque joueur (jamais en message privé Discord).</li>
         <li><strong>Logs Techniques :</strong> Des journaux d'erreurs temporaires peuvent être conservés sur le serveur pour résoudre les pannes éventuelles.</li>
       </ul>
@@ -435,11 +445,12 @@ const legalDocs = {
 
       <h2>3. Partage des Données</h2>
       <p><strong>Aucune donnée n'est vendue ni louée.</strong> Les données du jeu restent au sein de l'application Chihiro.</p>
-      <p><strong>Seule exception, la discussion avec l'IA :</strong> quand vous parlez à Chihiro, votre message (les mentions y sont remplacées par les pseudos des personnes, rôles et salons cités), votre pseudo et un court historique sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Ces échanges sont aussi enregistrés dans un salon privé du développeur pour la modération et le débogage. N'envoyez aucune information personnelle à l'IA.</p>
+      <p><strong>Seule exception, la discussion avec l'IA :</strong> quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et vos notes sur les personnes présentées à cet endroit sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Le message et la réponse sont aussi enregistrés dans un salon privé du développeur pour la modération et le débogage. N'envoyez aucune information personnelle à l'IA.</p>
 
       <h2>4. Vos Droits & Suppression des Données</h2>
       <ul>
         <li><strong>Gestion des Mails :</strong> Vous pouvez supprimer individuellement vos courriers directement depuis l'interface <code>/mail liste</code> grâce au bouton <em>Supprimer</em>.</li>
+        <li><strong>Mémoire des personnes :</strong> <code>/effacer_chat</code> supprime les notes que vous avez créées sur le serveur ou dans la conversation où vous l'utilisez, ainsi que l'historique du salon. Si quelqu'un a parlé de vous à Chihiro, vous pouvez demander au développeur de supprimer ces notes, même si vous n'utilisez pas le bot.</li>
         <li><strong>Suppression Complète :</strong> Conformément au RGPD et aux règles de confidentialité de Discord, vous pouvez demander à tout moment la purge totale et définitive de toutes vos données en contactant le développeur sur Discord.</li>
       </ul>
 
@@ -450,7 +461,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: November 15, 2026 (Version 2.16.0)</em></p>
+      <p><em>Last Updated: November 30, 2026 (Version 2.21.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -460,6 +471,8 @@ const legalDocs = {
         <li><strong>School Mode:</strong> Your classmates' energy and tasks, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
+        <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
+        <li><strong>People you tell Chihiro about:</strong> When you tag someone while talking to Chihiro, the bot stores your ID, the server or conversation ID, and the person's ID and name. It may also keep up to 4 short excerpts of your messages about them. An excerpt may include your previous message if Chihiro had asked you a question. These notes are only used when you use Chihiro in the same place, with a maximum of 8 people per place. They stop being used 90 days after you last tagged the person, then are deleted automatically.</li>
         <li><strong>Mailbox Data:</strong> Messages received or sent through the <code>/mail</code> system, including attached gifts and Monocoins. The bot's update notes are also placed in every player's <code>/mail</code> box (never sent as Discord direct messages).</li>
         <li><strong>System Logs:</strong> Temporary error logs for debugging purposes to diagnose bot issues.</li>
       </ul>
@@ -469,11 +482,12 @@ const legalDocs = {
 
       <h2>3. Third-Party Sharing</h2>
       <p><strong>We never sell or rent your data.</strong> Game data stays within the bot's private ecosystem.</p>
-      <p><strong>The only exception is the AI chat:</strong> when you talk to Chihiro, your message (mentions are replaced by the names of the people, roles and channels you mention), display name and a short history are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. These exchanges are also logged in a private developer channel for moderation and debugging. Do not send any personal information to the AI.</p>
+      <p><strong>The only exception is the AI chat:</strong> when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and your notes about the people you introduced in that place are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. The message and the reply are also logged in a private developer channel for moderation and debugging. Do not send any personal information to the AI.</p>
 
       <h2>4. Your Rights & Data Deletion</h2>
       <ul>
         <li><strong>Mail Management:</strong> You can delete any mail at any time directly through the <code>/mail box</code> interface using the <em>Delete</em> button.</li>
+        <li><strong>People memory:</strong> <code>/clear_chat</code> deletes the notes you created in the server or conversation where you use it, along with the channel's history. If someone told Chihiro about you, you can ask the developer to delete those notes, even if you don't use the bot.</li>
         <li><strong>Full Deletion:</strong> You may request the permanent and complete deletion of all your stored data by contacting the bot developer on Discord.</li>
       </ul>
 
@@ -545,7 +559,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.20.1 EN LIGNE", en: "ALTER EGO v2.20.1 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.21.0 EN LIGNE", en: "ALTER EGO v2.21.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
