@@ -291,11 +291,19 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/devine", en: "/guess" },
+    name: { fr: "/minijeu devine", en: "/game guess" },
     category: "games",
     desc: {
-      fr: "Élève du jour : trouve l'élève Danganronpa du jour en 6 essais grâce au jeu, au genre, à la taille et à l'anniversaire (vert = pareil, jaune = proche, flèche = dans quel sens chercher). Le bouton Partager publie ta grille sans rien divulguer.",
-      en: "Student of the Day: find today's Danganronpa student in 6 tries using game, gender, height and birthday (green = same, yellow = close, arrow = which way to look). The Share button posts your grid without spoilers."
+      fr: "Élève du jour : trouve l'élève Danganronpa du jour en 6 essais grâce au jeu, au genre, à la taille et à l'anniversaire (vert = pareil, jaune = proche, flèche = dans quel sens chercher). Choisis un nom dans les menus : le même message se met à jour. Le jeu est aussi dans le menu des mini-jeux de /chihiro.",
+      en: "Student of the Day: find today's Danganronpa student in 6 tries using game, gender, height and birthday (green = same, yellow = close, arrow = which way to look). Pick a name from the menus and the same message updates. You can also open the game from the mini-game menu in /chihiro."
+    }
+  },
+  {
+    name: { fr: "/minijeu machine-a-sous", en: "/game slots" },
+    category: "games",
+    desc: {
+      fr: "MonoMono Slots : 5 rouleaux et 5 lignes. Mise de 10 à 70 ou de 100 à 700 Monocoins. Monokuma 7 (jusqu'à ×1000 par ligne), Monokubs et jokers ; chaque ligne paie sur un cinquième de la mise. 3 symboles BONUS offrent 5 tours gratuits. Aucun XP ni perte d'Espoir. Monocoins virtuels uniquement. Aussi dans le menu des mini-jeux de /chihiro.",
+      en: "MonoMono Slots: 5 reels and 5 lines. Bet 10 to 70 or 100 to 700 Monocoins. Monokuma 7s (up to ×1000 per line), Monokubs and wilds; each line pays on a fifth of the bet. 3 BONUS symbols give 5 free spins. No XP and no Hope loss. Virtual Monocoins only. Also in the mini-game menu in /chihiro."
     }
   },
   {
@@ -507,7 +515,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.6.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.26.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -531,7 +539,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.6.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.26.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -567,7 +575,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.25.0 EN LIGNE", en: "ALTER EGO v2.25.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.26.0 EN LIGNE", en: "ALTER EGO v2.26.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -580,7 +588,7 @@ const i18nTexts = {
   "feat1_title": { fr: "e-Handbook & Tamagotchi", en: "e-Handbook & Tamagotchi" },
   "feat1_desc": { fr: "Dashboard interactif /chihiro avec 8 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.", en: "Interactive /chihiro dashboard with 8 shortcuts, Hope/Hunger/Despair gauges, character themes, and custom V2 profile cards." },
   "feat2_title": { fr: "Mini-Jeux & Débats de Classe", en: "Class Trials & Mini-Games" },
-  "feat2_desc": { fr: "Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami.", en: "Battle Monokuma in Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit, or Tic-Tac-Toe against Chiaki Nanami." },
+  "feat2_desc": { fr: "Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami, et tentez les rouleaux de MonoMono Slots.", en: "Battle Monokuma in Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit or Tic-Tac-Toe against Chiaki Nanami, and try the MonoMono Slots reels." },
   "feat3_title": { fr: "Lac de l'Espoir & Capsules", en: "Lake of Hope & Capsules" },
   "feat3_desc": { fr: "Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.", en: "Catch dozens of unique species, hunt chromatic fish, challenge friends to duels and open MonoMono capsules." },
   "feat4_title": { fr: "Boîte Mail Components V2", en: "Components V2 Mailbox" },
