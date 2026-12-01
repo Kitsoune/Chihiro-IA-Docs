@@ -86,16 +86,16 @@ const commandsData = [
     name: { fr: "/parametres langue", en: "/settings lang" },
     category: "tamagotchi",
     desc: {
-      fr: "Choisis la langue de Chihiro parmi le français, l'anglais, l'espagnol, le portugais, l'allemand, le japonais, le russe et le chinois.",
-      en: "Pick Chihiro's language among French, English, Spanish, Portuguese, German, Japanese, Russian and Chinese."
+      fr: "Choisis la langue de Chihiro parmi le français, l'anglais, l'espagnol, le portugais, l'allemand, le japonais, le russe et le chinois. Tant que tu n'as pas choisi, Chihiro suit la langue de ton Discord.",
+      en: "Pick Chihiro's language among French, English, Spanish, Portuguese, German, Japanese, Russian and Chinese. Until you choose one, Chihiro follows your Discord language."
     }
   },
   {
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux contient aussi la pêche et le Mode École. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls les cadeaux (objets qui ne se mangent pas) retirent des crânes. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie.",
-      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab also holds fishing and School Mode. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only gifts (items you can't eat) remove skulls. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game."
+      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux contient aussi la pêche et le Mode École. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie.",
+      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab also holds fishing and School Mode. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game."
     }
   },
   {
@@ -166,16 +166,16 @@ const commandsData = [
     name: { fr: "/inventaire", en: "/inventory" },
     category: "economy",
     desc: {
-      fr: "Ouvre ton sac à dos illustré : une grille d'objets avec images, quantités et rareté, le détail de chaque objet, et un onglet Poissons.",
-      en: "Opens your illustrated backpack: a grid of items with pictures, quantities and rarity, each item's details, and a Fish tab."
+      fr: "Ouvre ton inventaire illustré, avec des onglets Nourriture, Objets et Poissons : images, quantités, rareté et effets de chaque article, et un bouton pour nourrir Chihiro ou lui offrir un objet.",
+      en: "Opens your illustrated inventory, with Food, Objects and Fish tabs: pictures, quantities, rarity and each item's effects, plus a button to feed Chihiro or give him an object."
     }
   },
   {
     name: { fr: "/item boutique", en: "/item shop" },
     category: "economy",
     desc: {
-      fr: "Boutique illustrée : cartes d'objets avec prix et rareté, catégories Nourriture, Objets et Thèmes, et un tampon sur ce que tu viens d'acheter.",
-      en: "Illustrated shop: item cards with prices and rarity, Food, Items and Themes categories, and a stamp on what you just bought."
+      fr: "Ouvre la Boutique de l'école : 3 aliments renouvelés toutes les 3 h (avec toujours un en-cas et un repas) et 3 objets renouvelés toutes les 6 h. Chaque carte montre les effets (Faim, Espoir, Désespoir), le prix et combien tu en possèdes. Certains articles ont un défaut. Chaque joueur a son propre stock, renouvelé quand les articles changent : une limite au hasard de 1 à 6 pour chaque aliment (tu peux en acheter plusieurs à la fois) et un seul exemplaire de chaque objet. Tu peux aussi voir les poses d'un thème avant de l'acheter.",
+      en: "Opens the School Store: 3 foods that change every 3 hours (always including a snack and a meal) and 3 objects that change every 6 hours. Each card shows its effects (Hunger, Hope, Despair), its price and how many you own. Some items have a downside. Each player has their own stock, which resets when the items change: a random limit of 1 to 6 for each food (you can buy several at once) and only one of each object. You can also see a theme's poses before you buy it."
     }
   },
   {
@@ -567,7 +567,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.23.0 EN LIGNE", en: "ALTER EGO v2.23.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.24.0 EN LIGNE", en: "ALTER EGO v2.24.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
