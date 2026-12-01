@@ -70,8 +70,8 @@ const commandsData = [
     name: { fr: "/a-propos", en: "/about" },
     category: "tamagotchi",
     desc: {
-      fr: "Présente le bot : version, nombre de serveurs et de joueurs, crédits, aide et liens vers la documentation et le serveur support.",
-      en: "Introduces the bot: version, server and player counts, credits, help and links to the documentation and support server."
+      fr: "Présente le bot : version, nombre de serveurs et de joueurs, crédits, aide, accès aux codes cadeaux et liens vers la documentation et le serveur support.",
+      en: "Introduces the bot: version, server and player counts, credits, help, where to find gift codes and links to the documentation and support server."
     }
   },
   {
@@ -238,8 +238,8 @@ const commandsData = [
     name: { fr: "/code", en: "/code" },
     category: "progression",
     desc: {
-      fr: "Utilise un code cadeau partagé lors des événements du serveur support.",
-      en: "Redeem a gift code shared during support server events."
+      fr: "Utilise un code cadeau. Les codes en cours sont affichés sur le serveur officiel de Chihiro, dans un message qui se met à jour ; les codes expirés ou épuisés sont barrés.",
+      en: "Redeem a gift code. Current codes are posted on Chihiro's official server, in a message that updates itself; expired or used up codes are crossed out."
     }
   },
   {
@@ -515,7 +515,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.26.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.27.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -539,7 +539,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.26.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.27.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -575,7 +575,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.26.0 EN LIGNE", en: "ALTER EGO v2.26.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.27.0 EN LIGNE", en: "ALTER EGO v2.27.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
