@@ -94,8 +94,8 @@ const commandsData = [
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux contient aussi la pêche et le Mode École. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie.",
-      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab also holds fishing and School Mode. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game."
+      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie.",
+      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab shows a preview of every game, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game."
     }
   },
   {
@@ -110,8 +110,8 @@ const commandsData = [
     name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 41 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier.",
-      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 41 achievements and fish collection by rarity. Change your banner, colour and title from it."
+      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 45 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier.",
+      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 45 achievements and fish collection by rarity. Change your banner, colour and title from it."
     }
   },
   {
@@ -299,11 +299,19 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/minijeu machine-a-sous", en: "/game slots" },
+    name: { fr: "/minijeu slots", en: "/game slots" },
     category: "games",
     desc: {
       fr: "MonoMono Slots : 5 rouleaux et 5 lignes. Mise de 10 à 70 ou de 100 à 700 Monocoins. Monokuma 7 (jusqu'à ×1000 par ligne), Monokubs et jokers ; chaque ligne paie sur un cinquième de la mise. 3 symboles BONUS offrent 5 tours gratuits. Aucun XP ni perte d'Espoir. Monocoins virtuels uniquement. Aussi dans le menu des mini-jeux de /chihiro.",
       en: "MonoMono Slots: 5 reels and 5 lines. Bet 10 to 70 or 100 to 700 Monocoins. Monokuma 7s (up to ×1000 per line), Monokubs and wilds; each line pays on a fifth of the bet. 3 BONUS symbols give 5 free spins. No XP and no Hope loss. Virtual Monocoins only. Also in the mini-game menu in /chihiro."
+    }
+  },
+  {
+    name: { fr: "/minijeu blackjack", en: "/game blackjack" },
+    category: "games",
+    desc: {
+      fr: "Blackjack contre Celestia Ludenberg. Mise de 10 à 70 ou de 100 à 700 Monocoins, puis tire, reste ou double ; dépasser 21, c'est perdu. Celestia joue après toi : elle tire tant qu'elle est derrière (et en cas d'égalité sous 17), elle peut donc dépasser 21 aussi. Victoire ×2, blackjack naturel ×4, égalité remboursée. Aucun XP ni perte d'Espoir. Monocoins virtuels uniquement. Aussi dans le menu des mini-jeux de /chihiro.",
+      en: "Blackjack against Celestia Ludenberg. Bet 10 to 70 or 100 to 700 Monocoins, then hit, stand or double; going over 21 loses. Celestia plays after you: she draws while she is behind (and on ties under 17), so she can go over 21 too. A win pays ×2, a natural blackjack ×4, a tie is refunded. No XP and no Hope loss. Virtual Monocoins only. Also in the mini-game menu in /chihiro."
     }
   },
   {
@@ -515,7 +523,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.27.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.28.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -539,7 +547,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.27.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.28.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -575,7 +583,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.27.0 EN LIGNE", en: "ALTER EGO v2.27.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.28.0 EN LIGNE", en: "ALTER EGO v2.28.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -588,7 +596,7 @@ const i18nTexts = {
   "feat1_title": { fr: "e-Handbook & Tamagotchi", en: "e-Handbook & Tamagotchi" },
   "feat1_desc": { fr: "Dashboard interactif /chihiro avec 8 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.", en: "Interactive /chihiro dashboard with 8 shortcuts, Hope/Hunger/Despair gauges, character themes, and custom V2 profile cards." },
   "feat2_title": { fr: "Mini-Jeux & Débats de Classe", en: "Class Trials & Mini-Games" },
-  "feat2_desc": { fr: "Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami, et tentez les rouleaux de MonoMono Slots.", en: "Battle Monokuma in Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit or Tic-Tac-Toe against Chiaki Nanami, and try the MonoMono Slots reels." },
+  "feat2_desc": { fr: "Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami, et tentez MonoMono Slots ou le blackjack contre Celestia.", en: "Battle Monokuma in Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit or Tic-Tac-Toe against Chiaki Nanami, and try MonoMono Slots or Blackjack against Celestia." },
   "feat3_title": { fr: "Lac de l'Espoir & Capsules", en: "Lake of Hope & Capsules" },
   "feat3_desc": { fr: "Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.", en: "Catch dozens of unique species, hunt chromatic fish, challenge friends to duels and open MonoMono capsules." },
   "feat4_title": { fr: "Boîte Mail Components V2", en: "Components V2 Mailbox" },
