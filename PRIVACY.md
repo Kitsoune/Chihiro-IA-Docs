@@ -1,6 +1,6 @@
 # 🇫🇷 Politique de Confidentialité · Chihiro [AI]
 
-_Dernière mise à jour : 1er décembre 2026_
+_Dernière mise à jour : 6 décembre 2026_
 
 ## Quelles données collectons-nous ?
 
@@ -8,7 +8,9 @@ Chihiro \[AI] est un bot persistant. Pour fonctionner, il a besoin de sauvegarde
 
 - **Informations d'identification Discord :** Votre ID Discord d'utilisateur est utilisé comme clé unique pour lier toutes vos données de jeu.
 - **Données du Tamagotchi :** L'état actuel de votre Chihiro, incluant vos jauges (Espoir, Faim, Désespoir), la propreté de sa chambre (nombre de cacas et compteur de pas), vos Monocoins, votre statut (éveillé/endormi) et votre inventaire.
-- **Données du Mode École :** L'énergie et les tâches de vos camarades, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.
+- **Données du Mode École :** Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.
+- **Données de Neo World Quest :** Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.
+- **Statut VIP :** Si le développeur vous l'accorde, la date de fin du statut.
 - **Données de Progression :** Vos statistiques à long terme, comme le nombre de morts de Chihiro, votre maximum de Monocoins, et vos scores (parties jouées/gagnées) dans les mini-jeux.
 - **Données de Courrier :** Le contenu des messages, les sujets, et les informations sur les pièces jointes (objets/Monocoins) que vous envoyez via la commande `/mail write`. Les notes de mise à jour du bot sont aussi déposées dans votre boîte `/mail` (jamais en message privé Discord).
 - **Données d'Utilisation :** Le bot envoie des logs dans des salons Discord privés, visibles uniquement par les administrateurs du serveur support. Ils servent à la modération et à corriger les problèmes. Ils peuvent inclure votre identifiant, votre pseudo, votre avatar, les commandes utilisées et leurs options, le serveur et le salon, les discussions avec Chihiro, les mails (objet, texte, destinataire et pièces jointes), les achats, échanges et duels, les changements de Monocoins, les nouveaux joueurs, les game over et les erreurs. Les logs indiquent aussi les serveurs que le bot rejoint ou quitte, avec leur nom, leur identifiant, leur nombre de membres et l'identifiant de leur propriétaire. Ils peuvent contenir un lien d'invitation vers un serveur. Les logs déjà envoyés dans ces salons ne sont pas supprimés automatiquement, même si vous supprimez un mail ou effacez une discussion.
@@ -44,9 +46,9 @@ Si vous avez la moindre question sur cette politique de confidentialité ou si v
 
 _En ajoutant et en utilisant le bot Chihiro [AI], vous consentez à la collecte et à l'utilisation de vos données comme décrit dans cette politique._
 
-# 🇺🇸 Privacy Policy — Chihiro [AI]
+# 🇺🇸 Privacy Policy · Chihiro [AI]
 
-_Last Updated: December 1, 2026_
+_Last Updated: December 6, 2026_
 
 ## What data do we collect?
 
@@ -54,7 +56,9 @@ Chihiro [AI] is a persistent bot. To function, it needs to save certain informat
 
 - **Discord Identification Information:** Your Discord User ID is used as a unique key to link all your game data.
 - **Tamagotchi Data:** The current state of your Chihiro, including your gauges (Hope, Hunger, Despair), the cleanliness of the room (poop count and step counter), your Monocoins, your status (awake/asleep), and your inventory.
-- **School Mode Data:** Your classmates' energy and tasks, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.
+- **School Mode Data:** The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.
+- **Neo World Quest Data:** Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.
+- **VIP status:** If the developer grants it, its end date.
 - **Progression Data:** Your long-term statistics, such as Chihiro's death count, your maximum Monocoins, and your scores (games played/won) in mini-games.
 - **Mail Data:** The content of messages, subjects, and information about attachments (items/Monocoins) that you send via the `/mail write` command. The bot's update notes are also placed in your `/mail` box (never sent as Discord direct messages).
 - **Usage Data:** The bot sends logs to private Discord channels that only administrators of the support server can see. They are used for moderation and troubleshooting. They may include your ID, name, avatar, the commands you use and their options, the server and channel, your chats with Chihiro, your mail (subject, text, recipient and attachments), purchases, trades and duels, Monocoin changes, new players, game overs and errors. The logs also show when the bot joins or leaves a server, with its name, ID, member count and owner's ID. They may contain an invite link to a server. Logs already sent to these channels are not deleted automatically, even if you delete a mail or clear a chat.
