@@ -94,24 +94,40 @@ const commandsData = [
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche, le Mode École et le Game over.",
-      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab shows a preview of every game, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing, School Mode and Game Over work the same way."
+      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over.",
+      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way."
     }
   },
   {
     name: { fr: "/ecole", en: "/school" },
     category: "tamagotchi",
     desc: {
-      fr: "Le Mode École de Danganronpa 1 : envoie tes camarades 2 h dans 10 salles récolter de vrais matériaux, ou 1 h faire le ménage. Sous 25 % de propreté, Monokuma confisque la moitié des récoltes. Fabrique pièces, outils et en-cas à l'atelier, construis les 10 Monokuma de secours pour gagner Monocoins et tickets de voyage, puis emmène tes camarades en voyage pour remplir leurs bulletins.",
-      en: "Danganronpa 1's School Mode: send classmates to 10 rooms for 2 hours to gather real materials, or to clean for 1 hour. Below 25% cleanliness, Monokuma confiscates half of every haul. Craft parts, tools and snacks in the workshop, build the 10 Monokuma backups for Monocoins and Trip Tickets, then take classmates on trips to fill their report cards."
+      fr: "Le Mode École, chapitre par chapitre : chaque chapitre demande des pièces pour construire un Monokuma de secours, avec la salle où les trouver. 3 élèves au départ, les autres rejoignent la classe en finissant les chapitres (les joueurs existants gardent tout). « Envoyer l'équipe » choisit les salles ; récoltes de 2 h (5 minutes au début), ménage en 1 h. Atelier après le chapitre 1, voyages et bulletins après le chapitre 2. Sous 25 % de propreté, Monokuma confisque la moitié des récoltes.",
+      en: "School Mode, chapter by chapter: each chapter asks for parts to build a backup Monokuma and shows the room for each one. 3 students at first, the others join as you finish chapters (existing players keep everything). \"Send the team\" picks the rooms; runs take 2 hours (5 minutes at first), cleaning 1 hour. Workshop after chapter 1, trips and report cards after chapter 2. Below 25% cleanliness Monokuma confiscates half of every haul."
+    }
+  },
+  {
+    name: { fr: "/minijeu ecole", en: "/game school" },
+    category: "games",
+    desc: {
+      fr: "Ouvre le Mode École depuis les mini-jeux.",
+      en: "Opens School Mode from the mini-games."
+    }
+  },
+  {
+    name: { fr: "/aventure", en: "/adventure" },
+    category: "games",
+    desc: {
+      fr: "Neo World Quest, un RPG dans la console pixel de Chiaki (à la couleur de ton profil). Choisis la Fondation du Futur ou l'Ultime Désespoir, une race, un sexe et une des 6 classes Ultimes. Combats au tour par tour : l'ennemi annonce son coup, Vérité bat Mensonge, qui bat Doute, qui bat Vérité. Des chapitres puis un boss par zone, jusqu'à l'Académie Saishu et aux Ruines Néo sans fin (niveaux jusqu'à 999), 1 endurance par combat (+1 toutes les 15 min). Les voyages durent des heures réelles (VIP : -20 %), avec un message privé à l'arrivée. Monnaie à part : les octets. Équipement à 4 raretés et forge sans niveau maximum, procès de classe sur les boss, événements en voyage, missions du jour, guerre des camps, boss mondial, arène, classements et duels avec /aventure adversaire. Combats variés (élites, charges, comptes à rebours, Couloir du désespoir, techniques de boss), équipes de 5 avec renforts et contrat hebdomadaire, expéditions d'Alter Ego et réputation sans fin.",
+      en: "Neo World Quest, an RPG inside Chiaki's pixel console (in your profile colour). Pick the Future Foundation or Ultimate Despair, a race, a sex and one of 6 Ultimate classes. Turn-based fights: enemies announce their move, Truth beats Lie, Lie beats Doubt, Doubt beats Truth. Chapters then a boss per zone, up to Saishu Academy and the endless Neo Ruins (levels up to 999), 1 stamina per fight (+1 every 15 min). Trips take real hours (VIP: 20% shorter) with a direct message on arrival. It has its own currency: bytes. Gear in 4 rarities and a forge with no maximum level, class trials against bosses, road events, daily missions, a faction war, a world boss, the arena, rankings and duels with /adventure opponent. Varied fights (elites, charges, countdowns, the Corridor of Despair, boss techniques), teams of 5 with backup calls and a weekly contract, Alter Ego expeditions and endless reputation."
     }
   },
   {
     name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 45 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
-      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 45 achievements and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
+      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 48 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
+      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 48 achievements and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
     }
   },
   {
@@ -448,14 +464,16 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 1er décembre 2026 (Version 2.25.0)</em></p>
+      <p><em>Dernière mise à jour : 6 décembre 2026 (Version 2.40.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
       <ul>
         <li><strong>Identifiant Discord :</strong> Votre identifiant numérique Discord (User ID) est utilisé comme clé unique pour lier vos sauvegardes de jeu.</li>
         <li><strong>État du Tamagotchi :</strong> Vos jauges d'Espoir, de Faim et de Désespoir, la propreté de la chambre (nombre de cacas et compteur de pas), votre solde de Monocoins, le statut d'activité (éveillé / endormi) et votre inventaire.</li>
-        <li><strong>Mode École :</strong> L'énergie et les tâches de vos camarades, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
+        <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
+        <li><strong>Neo World Quest :</strong> Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.</li>
+        <li><strong>Statut VIP :</strong> Si le développeur vous l'accorde, la date de fin du statut.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
         <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
@@ -485,14 +503,16 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 1, 2026 (Version 2.25.0)</em></p>
+      <p><em>Last Updated: December 6, 2026 (Version 2.40.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
       <ul>
         <li><strong>Discord User ID:</strong> Your numerical Discord ID is used as a unique primary key to bind your game saves.</li>
         <li><strong>Tamagotchi State:</strong> Your Hope, Hunger & Despair gauges, room cleanliness (poop count and step counter), Monocoins balance, activity status (awake / asleep), and inventory items.</li>
-        <li><strong>School Mode:</strong> Your classmates' energy and tasks, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
+        <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
+        <li><strong>Neo World Quest:</strong> Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.</li>
+        <li><strong>VIP status:</strong> If the developer grants it, its end date.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
         <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
@@ -523,7 +543,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.31.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.40.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -537,7 +557,8 @@ const legalDocs = {
         <li><strong>Dashboard e-Handbook v2 :</strong> Avec la commande racine <code>/chihiro</code>, accédez instantanément à toutes les commandes majeures sans retenir de syntaxes compliquées.</li>
         <li><strong>Mini-Jeux Danganronpa :</strong> Débats Non-Stop, duels de réfutation, pendu et morpion contre Chiaki Nanami.</li>
         <li><strong>Économie & Collection :</strong> Gagnez des Monocoins, attrapez des dizaines d'espèces de poissons au Lac de l'Espoir (dont de rares poissons chromatiques) et tentez votre chance à la Machine MonoMono.</li>
-        <li><strong>Mode École :</strong> Envoyez vos camarades récolter des matériaux dans 10 salles du Pic de l'Espoir, gardez l'école propre, fabriquez outils et pièces et construisez les 10 Monokuma de secours du School Mode.</li>
+        <li><strong>Mode École :</strong> 10 chapitres pour construire les Monokuma de secours, recruter la classe et remplir les bulletins.</li>
+        <li><strong>Neo World Quest :</strong> Un RPG sans fin dans la console de Chiaki : camps, races, classes Ultimes, combats au tour par tour, boss, voyages en temps réel, Ruines Néo, équipement, forge, procès de classe, missions, équipes, expéditions, réputation, guerre des camps, boss mondial, arène et duels.</li>
         <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
         <li><strong>Discussion IA :</strong> Parlez avec Chihiro dans votre langue. Les réponses sont générées par une IA tierce et filtrées contre les contenus sexuels et les insultes.</li>
         <li><strong>Boîte Mail Components V2 :</strong> Une messagerie Discord ultra soignée avec des conteneurs interactifs pour envoyer des lettres et des cadeaux.</li>
@@ -547,7 +568,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.31.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.40.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -561,7 +582,8 @@ const legalDocs = {
         <li><strong>e-Handbook Dashboard v2:</strong> Use <code>/chihiro</code> to open a streamlined, interactive control panel with 8 fast shortcuts.</li>
         <li><strong>Danganronpa Mini-Games:</strong> Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit, and Tic-Tac-Toe against Chiaki Nanami.</li>
         <li><strong>Economy & Collecting:</strong> Earn Monocoins, fish unique species in the Lake of Hope (including rare chromatic fish) and try your luck at the MonoMono Machine.</li>
-        <li><strong>School Mode:</strong> Send classmates to gather materials in 10 Hope's Peak rooms, keep the school clean, craft tools and parts, and build the 10 Monokuma backups from School Mode.</li>
+        <li><strong>School Mode:</strong> 10 chapters to build the backup Monokumas, recruit your class and fill report cards.</li>
+        <li><strong>Neo World Quest:</strong> An endless RPG inside Chiaki's console: sides, races, Ultimate classes, turn-based fights, bosses, real-time trips, the Neo Ruins, gear, a forge, class trials, missions, teams, expeditions, reputation, a faction war, a world boss, the arena and duels.</li>
         <li><strong>Progression:</strong> Levels, XP, titles, prestige, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
         <li><strong>AI Chat:</strong> Talk with Chihiro in your language. Replies are generated by a third-party AI and filtered against sexual content and insults.</li>
         <li><strong>Components V2 Mailbox:</strong> A clean, modern messaging interface designed with Discord's latest Components V2 containers.</li>
@@ -583,7 +605,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.31.0 EN LIGNE", en: "ALTER EGO v2.31.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.40.0 EN LIGNE", en: "ALTER EGO v2.40.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -601,6 +623,10 @@ const i18nTexts = {
   "feat3_desc": { fr: "Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.", en: "Catch dozens of unique species, hunt chromatic fish, challenge friends to duels and open MonoMono capsules." },
   "feat4_title": { fr: "Boîte Mail Components V2", en: "Components V2 Mailbox" },
   "feat4_desc": { fr: "Système de courrier nouvelle génération inspiré de Koya avec boutons d'actions et envoi de pièces jointes sans spam.", en: "Next-gen mailbox layout styled after Koya with quick actions, attachments, and zero-spam delivery." },
+  "feat5_title": { fr: "Neo World Quest", en: "Neo World Quest" },
+  "feat5_desc": { fr: "Un RPG sans fin dans la console pixel de Chiaki : choisissez votre camp, votre race et votre classe Ultime, battez des boss, forgez votre équipement, formez une équipe et envoyez Alter Ego en expédition.", en: "An endless RPG inside Chiaki's pixel console: pick your side, race and Ultimate class, beat bosses, forge your gear, team up and send Alter Ego on expeditions." },
+  "feat6_title": { fr: "Mode École", en: "School Mode" },
+  "feat6_desc": { fr: "10 chapitres pour reconstruire les Monokuma de secours, recruter toute la classe et remplir les bulletins.", en: "10 chapters to rebuild the backup Monokumas, recruit the whole class and fill report cards." },
   "gallery_label": { fr: "Galerie d'écrans du bot", en: "Bot screenshot gallery" },
   "gallery_prev": { fr: "Image précédente", en: "Previous image" },
   "gallery_next": { fr: "Image suivante", en: "Next image" },
