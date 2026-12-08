@@ -127,8 +127,8 @@ const commandsData = [
     name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 48 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
-      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 48 achievements and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
+      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 164 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
+      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 164 achievements and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
     }
   },
   {
@@ -231,8 +231,8 @@ const commandsData = [
     name: { fr: "/quetes", en: "/quests" },
     category: "progression",
     desc: {
-      fr: "Tes 3 quêtes du jour (1 changement gratuit), ton niveau, l'objectif commun de la semaine, le bonus ×2 XP du week-end et l'heure de la Happy Hour du jour.",
-      en: "Your 3 daily quests (1 free reroll), your level, the weekly community goal, the weekend ×2 XP bonus and today's Happy Hour."
+      fr: "Tes 3 quêtes du jour (1 changement gratuit), dont des quêtes Neo World Quest si tu as un héros, ton niveau, l'objectif commun de la semaine, le bonus ×2 XP du week-end et l'heure de la Happy Hour du jour.",
+      en: "Your 3 daily quests (1 free reroll), including Neo World Quest ones if you have a hero, your level, the weekly community goal, the weekend ×2 XP bonus and today's Happy Hour."
     }
   },
   {
@@ -263,8 +263,8 @@ const commandsData = [
     name: { fr: "/succes", en: "/achievements" },
     category: "progression",
     desc: {
-      fr: "Affiche tes succès débloqués et ceux qu'il te reste à obtenir.",
-      en: "Shows the achievements you unlocked and the ones left to earn."
+      fr: "164 succès (bronze, argent, or) à filtrer par famille : ceux que tu as et ceux qu'il te reste. Chaque succès débloque un titre.",
+      en: "164 achievements (bronze, silver, gold) filtered by family: the ones you have and the ones left. Every achievement unlocks a title."
     }
   },
   {
@@ -279,8 +279,8 @@ const commandsData = [
     name: { fr: "/titre", en: "/title" },
     category: "progression",
     desc: {
-      fr: "Vitrine de tous les titres (débloqués ou à débloquer, avec la condition) et choix du titre affiché sur ta carte de profil.",
-      en: "Showcase of every title (unlocked or not, with how to get it) and choice of the title shown on your profile card."
+      fr: "Vitrine de tous les titres avec leur condition d'obtention, même une fois obtenus, et choix du titre affiché sur ta carte de profil.",
+      en: "Showcase of every title with how to get it, even once you own it, and choice of the title shown on your profile card."
     }
   },
   {
@@ -367,8 +367,8 @@ const commandsData = [
     name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
-      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École) puis un des 25 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global.",
-      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode) then one of 25 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking."
+      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure) puis un des 30 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global.",
+      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure) then one of 30 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking."
     }
   },
   {
@@ -401,7 +401,7 @@ const legalDocs = {
   tos: {
     fr: `
       <h1>Conditions d'Utilisation · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 13 novembre 2026 (Version 2.8.0)</em></p>
+      <p><em>Dernière mise à jour : 8 décembre 2026 (Version 2.43.0)</em></p>
 
       <h2>1. Acceptation des Conditions</h2>
       <p>En invitant ou en interagissant avec le bot Discord <strong>"Chihiro [AI]"</strong>, vous reconnaissez avoir lu, compris et accepté l'intégralité de ces Conditions d'Utilisation, ainsi que la Politique de Confidentialité associée. Vous acceptez également de respecter les Conditions d'Utilisation officielles de Discord.</p>
@@ -436,7 +436,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Terms of Service · Chihiro [AI]</h1>
-      <p><em>Last Updated: November 13, 2026 (Version 2.8.0)</em></p>
+      <p><em>Last Updated: December 8, 2026 (Version 2.43.0)</em></p>
 
       <h2>1. Acceptance of Terms</h2>
       <p>By inviting or interacting with the Discord bot <strong>"Chihiro [AI]"</strong>, you acknowledge that you have read, understood, and agree to be bound by these entire Terms of Service, as well as the associated Privacy Policy. You also agree to comply with Discord's official Terms of Service.</p>
@@ -459,7 +459,7 @@ const legalDocs = {
 
       <h2>4. Artificial Intelligence</h2>
       <ul>
-        <li><strong>Generated replies:</strong> Chihiro's chat replies (<code>/chat talk</code>, mentions or replies to his messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.</li>
+        <li><strong>Generated replies:</strong> Chihiro's chat replies (<code>/chat talk</code>, mentions or replies to Chihiro's messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.</li>
         <li><strong>Liability:</strong> These replies do not reflect the developer's views, and the developer cannot be held responsible for their content or for how they are used.</li>
         <li><strong>Filters:</strong> Sexual content and insults are filtered, with no guarantee of complete effectiveness. Trying to bypass these protections is forbidden and may lead to being banned from the bot.</li>
       </ul>
@@ -554,7 +554,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.42.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.43.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -580,7 +580,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.42.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.43.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -618,7 +618,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.42.0 EN LIGNE", en: "ALTER EGO v2.42.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.43.0 EN LIGNE", en: "ALTER EGO v2.43.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -635,7 +635,7 @@ const i18nTexts = {
   "feat3_title": { fr: "Lac de l'Espoir & Capsules", en: "Lake of Hope & Capsules" },
   "feat3_desc": { fr: "Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.", en: "Catch dozens of unique species, hunt chromatic fish, challenge friends to duels and open MonoMono capsules." },
   "feat4_title": { fr: "Boîte Mail Components V2", en: "Components V2 Mailbox" },
-  "feat4_desc": { fr: "Système de courrier nouvelle génération inspiré de Koya avec boutons d'actions et envoi de pièces jointes sans spam.", en: "Next-gen mailbox layout styled after Koya with quick actions, attachments, and zero-spam delivery." },
+  "feat4_desc": { fr: "Système de courrier nouvelle génération avec boutons d'actions et envoi de pièces jointes sans spam.", en: "Next-gen mailbox with quick actions, attachments, and zero-spam delivery." },
   "feat5_title": { fr: "Neo World Quest", en: "Neo World Quest" },
   "feat5_desc": { fr: "Un RPG sans fin dans la console pixel de Chiaki : choisissez votre camp, votre race et votre classe Ultime, battez des boss, forgez votre équipement, formez une équipe et envoyez Alter Ego en expédition.", en: "An endless RPG inside Chiaki's pixel console: pick your side, race and Ultimate class, beat bosses, forge your gear, team up and send Alter Ego on expeditions." },
   "feat6_title": { fr: "Mode École", en: "School Mode" },
