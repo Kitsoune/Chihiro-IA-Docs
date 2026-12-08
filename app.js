@@ -347,6 +347,14 @@ const commandsData = [
     }
   },
   {
+    name: { fr: "/parrainage", en: "/referral" },
+    category: "progression",
+    desc: {
+      fr: "Parraine un ami : le panneau donne un bouton pour inviter Chihiro et un message à lui envoyer. Dans ses 7 premiers jours (avant le niveau 3), ton ami te choisit avec l'option parrain. À son niveau 3, vous recevez tous les deux 1 capsule et 150 Monocoins par courrier. Titre « Ultime Recruteur » à 3 filleuls, 5 récompenses de parrain par semaine au plus, compte Discord d'au moins 30 jours. Si vous avez un héros Neo World Quest du même camp, ton filleul est invité dans ton équipe.",
+      en: "Invite a friend: the panel has an Invite Chihiro button and a message to send. In their first 7 days (before level 3), your friend picks you with the sponsor option. At their level 3, you both get 1 capsule and 150 Monocoins by mail. \"Ultimate Recruiter\" title at 3 friends, at most 5 sponsor rewards a week, Discord account at least 30 days old. If you both have a Neo World Quest hero on the same side, your friend is invited to your team."
+    }
+  },
+  {
     name: { fr: "/tuto", en: "/tutorial" },
     category: "progression",
     desc: {
@@ -464,7 +472,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 6 décembre 2026 (Version 2.40.0)</em></p>
+      <p><em>Dernière mise à jour : 8 décembre 2026 (Version 2.41.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -473,6 +481,7 @@ const legalDocs = {
         <li><strong>État du Tamagotchi :</strong> Vos jauges d'Espoir, de Faim et de Désespoir, la propreté de la chambre (nombre de cacas et compteur de pas), votre solde de Monocoins, le statut d'activité (éveillé / endormi) et votre inventaire.</li>
         <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
         <li><strong>Neo World Quest :</strong> Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.</li>
+        <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
         <li><strong>Statut VIP :</strong> Si le développeur vous l'accorde, la date de fin du statut.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
@@ -503,7 +512,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 6, 2026 (Version 2.40.0)</em></p>
+      <p><em>Last Updated: December 8, 2026 (Version 2.41.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -512,6 +521,7 @@ const legalDocs = {
         <li><strong>Tamagotchi State:</strong> Your Hope, Hunger & Despair gauges, room cleanliness (poop count and step counter), Monocoins balance, activity status (awake / asleep), and inventory items.</li>
         <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
         <li><strong>Neo World Quest:</strong> Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.</li>
+        <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
         <li><strong>VIP status:</strong> If the developer grants it, its end date.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
@@ -543,7 +553,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.40.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.41.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -560,6 +570,7 @@ const legalDocs = {
         <li><strong>Mode École :</strong> 10 chapitres pour construire les Monokuma de secours, recruter la classe et remplir les bulletins.</li>
         <li><strong>Neo World Quest :</strong> Un RPG sans fin dans la console de Chiaki : camps, races, classes Ultimes, combats au tour par tour, boss, voyages en temps réel, Ruines Néo, équipement, forge, procès de classe, missions, équipes, expéditions, réputation, guerre des camps, boss mondial, arène et duels.</li>
         <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
+        <li><strong>Parrainage :</strong> Invitez un ami avec <code>/parrainage</code> : à son niveau 3, vous recevez tous les deux une capsule et des Monocoins.</li>
         <li><strong>Discussion IA :</strong> Parlez avec Chihiro dans votre langue. Les réponses sont générées par une IA tierce et filtrées contre les contenus sexuels et les insultes.</li>
         <li><strong>Boîte Mail Components V2 :</strong> Une messagerie Discord ultra soignée avec des conteneurs interactifs pour envoyer des lettres et des cadeaux.</li>
       </ul>
@@ -568,7 +579,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.40.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.41.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -585,6 +596,7 @@ const legalDocs = {
         <li><strong>School Mode:</strong> 10 chapters to build the backup Monokumas, recruit your class and fill report cards.</li>
         <li><strong>Neo World Quest:</strong> An endless RPG inside Chiaki's console: sides, races, Ultimate classes, turn-based fights, bosses, real-time trips, the Neo Ruins, gear, a forge, class trials, missions, teams, expeditions, reputation, a faction war, a world boss, the arena and duels.</li>
         <li><strong>Progression:</strong> Levels, XP, titles, prestige, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
+        <li><strong>Referral:</strong> Invite a friend with <code>/referral</code>: when they reach level 3, you both get a capsule and Monocoins.</li>
         <li><strong>AI Chat:</strong> Talk with Chihiro in your language. Replies are generated by a third-party AI and filtered against sexual content and insults.</li>
         <li><strong>Components V2 Mailbox:</strong> A clean, modern messaging interface designed with Discord's latest Components V2 containers.</li>
       </ul>
@@ -605,7 +617,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.40.0 EN LIGNE", en: "ALTER EGO v2.40.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.41.0 EN LIGNE", en: "ALTER EGO v2.41.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
