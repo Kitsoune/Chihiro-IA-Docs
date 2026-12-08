@@ -1,6 +1,6 @@
 # 🇫🇷 Conditions d'Utilisation · Chihiro [AI]
 
-_Dernière mise à jour : 12 novembre 2026_
+_Dernière mise à jour : 8 décembre 2026_
 
 ## 1\. Acceptation des Conditions
 
@@ -13,7 +13,7 @@ Si vous n'êtes pas d'accord avec l'une de ces conditions, veuillez cesser d'uti
 Chihiro \[AI] est un projet de fan non officiel fourni "tel quel", à des fins de divertissement.
 
 - **Usage Autorisé :** L'utilisation du bot se limite à ses fonctionnalités prévues (Tamagotchi, mini-jeux, courrier, etc.).
-- **Usage Interdit :** Il est interdit d'exploiter des bugs, d'abuser des commandes pour nuire au service, ou d'utiliser le bot à des fins malveillantes ou commerciales.
+- **Usage Interdit :** Il est interdit d'exploiter des bugs, d'automatiser des requêtes (macro / auto-clicker), d'abuser des commandes pour nuire au service ou fausser les classements, ou d'utiliser le bot à des fins malveillantes ou commerciales.
 - **Commandes Restreintes :** Les commandes de développement (`/dev`) et d'administration (`/reset`) sont strictement réservées à l'usage du propriétaire du bot.
 
 ## 3\. Disponibilité et Arrêt du Service
@@ -34,11 +34,13 @@ Pour toute question ou préoccupation relative à ces conditions ou au bot, veui
 
 **@xkitsoune** (ID: `437953038666170388`)
 
+**Serveur de Support :** https://discord.gg/UzPgkAeshc
+
 ---
 
-# 🇬🇧 Terms of Service — Chihiro [AI]
+# 🇬🇧 Terms of Service · Chihiro [AI]
 
-_Last Updated: November 12, 2026_
+_Last Updated: December 8, 2026_
 
 ## 1. Acceptance of Terms
 
@@ -51,7 +53,7 @@ If you do not agree with any of these terms, please cease using the bot and remo
 Chihiro [AI] is an unofficial fan project provided "as is" for entertainment purposes.
 
 - **Permitted Use:** Use of the bot is limited to its intended features (Tamagotchi, mini-games, mail, etc.).
-- **Prohibited Use:** It is forbidden to exploit bugs, abuse commands to disrupt the service, or use the bot for malicious or commercial purposes.
+- **Prohibited Use:** It is forbidden to exploit bugs, automate requests (macros / auto-clickers), abuse commands to disrupt the service or manipulate leaderboards, or use the bot for malicious or commercial purposes.
 - **Restricted Commands:** Development (`/dev`) and administration (`/reset`) commands are strictly reserved for the bot owner's use.
 
 ## 3. Availability and Termination of Service
@@ -62,7 +64,7 @@ Chihiro [AI] is an unofficial fan project provided "as is" for entertainment pur
 
 ## 4. Artificial Intelligence
 
-- **Generated replies:** Chihiro's chat replies (`/chat talk`, mentions or replies to her messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.
+- **Generated replies:** Chihiro's chat replies (`/chat talk`, mentions or replies to Chihiro's messages) are generated automatically by third-party AI services. They may be inaccurate, incomplete or inappropriate.
 - **Liability:** These replies do not reflect the developer's views, and the developer cannot be held responsible for their content or for how they are used.
 - **Filters:** Sexual content and insults are filtered, with no guarantee of complete effectiveness. Trying to bypass these protections is forbidden and may lead to being banned from the bot.
 
@@ -71,3 +73,5 @@ Chihiro [AI] is an unofficial fan project provided "as is" for entertainment pur
 For any questions or concerns regarding these terms or the bot, please contact the developer:
 
 **@xkitsoune** (ID: `437953038666170388`)
+
+**Support Server:** https://discord.gg/UzPgkAeshc
