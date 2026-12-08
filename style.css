@@ -587,6 +587,11 @@ mark {
   text-align: center;
 }
 
+.stage-hint img {
+  display: inline-block;
+  vertical-align: middle;
+}
+
 .hero .checker {
   margin-top: 48px;
 }
@@ -1380,6 +1385,10 @@ mark {
 
   .stats {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stats:has([data-live-stat]:not(:empty)) {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .features {

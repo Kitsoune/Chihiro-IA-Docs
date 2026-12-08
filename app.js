@@ -1,6 +1,7 @@
 let currentLang = 'fr';
 let currentDoc = 'tos';
 let currentCategory = 'all';
+const STATS_GIST_ID = 'fe73718d356174fe65d655e9f85e31a9';
 
 const quotes = {
   fr: [
@@ -366,8 +367,8 @@ const commandsData = [
     name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
-      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10, plusieurs pages et un menu pour changer de classement (25 classements : XP de la semaine récompensée chaque lundi, niveau, Monocoins, pêche, mini-jeux, duels, succès, cacas nettoyés, Monokuma de secours, bulletins, Monokuma cachés...).",
-      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10, pages and a menu to switch rankings (25 rankings: weekly XP rewarded every Monday, level, Monocoins, fishing, mini-games, duels, achievements, poop cleaned, Monokuma backups, report cards, hidden Monokumas...)."
+      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École) puis un des 25 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global.",
+      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode) then one of 25 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking."
     }
   },
   {
@@ -553,7 +554,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.41.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.42.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -579,7 +580,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.41.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.42.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -617,13 +618,13 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.41.0 EN LIGNE", en: "ALTER EGO v2.41.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.42.0 EN LIGNE", en: "ALTER EGO v2.42.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
   "btn_support": { fr: "Serveur de Support", en: "Support Server" },
   "talk_label": { fr: "Parler à Chihiro", en: "Talk to Chihiro" },
-  "sprite_hint": { fr: "✨ Clique sur Chihiro pour lui parler !", en: "✨ Click on Chihiro to talk!" },
+  "sprite_hint": { fr: "Clique sur Chihiro pour lui parler !", en: "Click on Chihiro to talk!" },
   "features_tag": { fr: "CAPACITÉS DU SYSTÈME", en: "SYSTEM CAPABILITIES" },
   "features_title": { fr: "Une immersion complète dans l'Espoir", en: "Complete immersion in Hope" },
   "features_desc": { fr: "Développé pour apporter l'ambiance authentique de Kibougamine avec une interface ultra-moderne.", en: "Built to bring the authentic Hope's Peak vibe with state-of-the-art Discord components." },
@@ -673,6 +674,8 @@ const i18nTexts = {
   "stat_langs": { fr: "Langues", en: "Languages" },
   "stat_cmds": { fr: "Commandes", en: "Commands" },
   "stat_hope": { fr: "Espoir", en: "Hope" },
+  "stat_players": { fr: "Joueurs", en: "Players" },
+  "stat_servers": { fr: "Serveurs", en: "Servers" },
   "footer_desc": { fr: "L'Ultime Programmeur et Alter Ego au service de vos serveurs Discord.", en: "The Ultimate Programmer and Alter Ego at the service of your Discord guilds." },
   "footer_nav": { fr: "Navigation", en: "Navigation" },
   "footer_community": { fr: "Communauté", en: "Community" },
@@ -1013,6 +1016,24 @@ function bindEvents() {
   if (document.fonts) document.fonts.ready.then(updateClamps);
 }
 
+async function loadLiveStats() {
+  if (!STATS_GIST_ID) return;
+  try {
+    const response = await fetch(`https://api.github.com/gists/${STATS_GIST_ID}`);
+    if (!response.ok) return;
+    const gist = await response.json();
+    const stats = JSON.parse(gist.files['chihiro-stats.json'].content);
+    document.querySelectorAll('[data-live-stat]').forEach((el) => {
+      const value = stats[el.dataset.liveStat];
+      if (!Number.isInteger(value) || value <= 0) return;
+      el.textContent = value.toLocaleString();
+      el.closest('.stat').hidden = false;
+    });
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
 function init() {
   document.querySelectorAll('[data-cmd-total]').forEach((el) => { el.textContent = commandsData.length; });
   buildChips();
@@ -1020,6 +1041,7 @@ function init() {
   setupGallery();
   setupObservers();
   bindEvents();
+  loadLiveStats();
 }
 
 init();
