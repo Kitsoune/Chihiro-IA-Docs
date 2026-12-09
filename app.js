@@ -108,14 +108,6 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/minijeu ecole", en: "/game school" },
-    category: "games",
-    desc: {
-      fr: "Ouvre le Mode École depuis les mini-jeux.",
-      en: "Opens School Mode from the mini-games."
-    }
-  },
-  {
     name: { fr: "/aventure", en: "/adventure" },
     category: "games",
     desc: {
@@ -554,7 +546,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.44.1</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.44.2</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -580,7 +572,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.44.1</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.44.2</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -618,7 +610,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.44.1 EN LIGNE", en: "ALTER EGO v2.44.1 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.44.2 EN LIGNE", en: "ALTER EGO v2.44.2 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
