@@ -335,8 +335,8 @@ const commandsData = [
     name: { fr: "/tcg collection", en: "/tcg collection" },
     category: "games",
     desc: {
-      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Un double et des Monocoins ajoutent une étoile (jusqu'à 10), qui augmente les dégâts et la résistance.",
-      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. A duplicate and Monocoins add a star (up to 10) that raises damage and resistance."
+      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Chaque double ajoute une étoile tout seul (jusqu'à 10), qui augmente les dégâts et la résistance.",
+      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. Every duplicate adds a star by itself (up to 10) that raises damage and resistance."
     }
   },
   {
@@ -574,7 +574,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.45.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.46.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -601,7 +601,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.45.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.46.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -640,7 +640,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.45.0 EN LIGNE", en: "ALTER EGO v2.45.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.46.0 EN LIGNE", en: "ALTER EGO v2.46.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
