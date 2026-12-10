@@ -119,8 +119,8 @@ const commandsData = [
     name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 164 succès et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
-      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 164 achievements and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
+      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 175 succès, tes cartes et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
+      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 175 achievements, your cards and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
     }
   },
   {
@@ -255,8 +255,8 @@ const commandsData = [
     name: { fr: "/succes", en: "/achievements" },
     category: "progression",
     desc: {
-      fr: "164 succès (bronze, argent, or) à filtrer par famille : ceux que tu as et ceux qu'il te reste. Chaque succès débloque un titre.",
-      en: "164 achievements (bronze, silver, gold) filtered by family: the ones you have and the ones left. Every achievement unlocks a title."
+      fr: "175 succès (bronze, argent, or) à filtrer par famille : ceux que tu as et ceux qu'il te reste. Chaque succès débloque un titre.",
+      en: "175 achievements (bronze, silver, gold) filtered by family: the ones you have and the ones left. Every achievement unlocks a title."
     }
   },
   {
@@ -327,16 +327,16 @@ const commandsData = [
     name: { fr: "/tcg chibooster", en: "/tcg chibooster" },
     category: "games",
     desc: {
-      fr: "Ouvre un Chibooster de 3 cartes (N à MR). 1 offert par jour (aussi avec /quotidien ou le sac de /chihiro), d'autres à acheter (300, 600, 900...) et 1 toutes les 5 victoires, une fois par jour. Une SSR au moins tous les 20 boosters, une LR tous les 100.",
-      en: "Opens a Chibooster of 3 cards (N to MR). 1 free a day (also through /daily or the bag button of /chihiro), more to buy (300, 600, 900...) and 1 every 5 wins, once a day. At least one SSR every 20 boosters and one LR every 100."
+      fr: "Ouvre un Chibooster de 3 cartes (N à MR). 2 offerts par jour (avec /quotidien ou le menu « Autres… » de /chihiro), d'autres à acheter (300, 600, 900...), 1 toutes les 5 victoires sans limite, 1 par niveau gagné, et d'autres avec certaines quêtes, le travail, le top 3 de la semaine et l'Avent. Un bouton ×10 ouvre jusqu'à 10 boosters d'un coup. Une SSR au moins tous les 20 boosters, une LR tous les 100.",
+      en: "Opens a Chibooster of 3 cards (N to MR). 2 free a day (through /daily or the More menu of /chihiro), more to buy (300, 600, 900...), 1 every 5 wins with no daily limit, 1 per level gained, and more from some quests, work, the weekly top 3 and the Advent calendar. A ×10 button opens up to 10 boosters at once. At least one SSR every 20 boosters and one LR every 100."
     }
   },
   {
     name: { fr: "/tcg collection", en: "/tcg collection" },
     category: "games",
     desc: {
-      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Chaque double ajoute une étoile tout seul (jusqu'à 10), qui augmente les dégâts et la résistance.",
-      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. Every duplicate adds a star by itself (up to 10) that raises damage and resistance."
+      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Chaque double ajoute une étoile tout seul (jusqu'à 10), qui augmente les dégâts et la résistance. Le bouton œil montre la carte seule en grand, le cœur en fait ta favorite, accrochée en tableau dans ta chambre de /chihiro. L'option utilisateur ouvre le classeur d'un autre joueur.",
+      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. Every duplicate adds a star by itself (up to 10) that raises damage and resistance. The eye button shows the card alone in full size, the heart makes it your favourite, hung as a painting in your /chihiro room. The user option opens another player's binder."
     }
   },
   {
@@ -375,16 +375,16 @@ const commandsData = [
     name: { fr: "/tuto", en: "/tutorial" },
     category: "progression",
     desc: {
-      fr: "Tutoriel en 3 chapitres de 4 étapes (nourrir, travailler, jouer, pêcher, capsule, Mode École, quêtes...). Chaque étape rapporte des Monocoins, chaque chapitre un bonus (jetons de capsule, gel de série), et le dernier le titre « Ultime Élève Modèle ». Les étapes se cochent toutes seules en jouant.",
-      en: "Tutorial in 3 chapters of 4 steps (feed, work, play, fish, capsule, School Mode, quests...). Each step pays Monocoins, each chapter a bonus (capsule tokens, streak freeze), and the last one the \"Ultimate Model Student\" title. Steps tick themselves as you play."
+      fr: "Tutoriel en 4 chapitres de 4 étapes (nourrir, travailler, jouer, pêcher, capsule, Mode École, quêtes, cartes...). Chaque étape rapporte des Monocoins, chaque chapitre un bonus (jetons de capsule, gel de série), et le troisième le titre « Ultime Élève Modèle ». Les étapes se cochent toutes seules en jouant.",
+      en: "Tutorial in 4 chapters of 4 steps (feed, work, play, fish, capsule, School Mode, quests, cards...). Each step pays Monocoins, each chapter a bonus (capsule tokens, streak freeze), and the third one the \"Ultimate Model Student\" title. Steps tick themselves as you play."
     }
   },
   {
     name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
-      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure) puis un des 30 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global.",
-      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure) then one of 30 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking."
+      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure, Cartes) puis un des 33 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global.",
+      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure, Cards) then one of 33 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking."
     }
   },
   {
@@ -491,7 +491,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 10 décembre 2026 (Version 2.45.0)</em></p>
+      <p><em>Dernière mise à jour : 10 décembre 2026 (Version 2.47.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -500,7 +500,7 @@ const legalDocs = {
         <li><strong>État du Tamagotchi :</strong> Vos jauges d'Espoir, de Faim et de Désespoir, la propreté de la chambre (nombre de cacas et compteur de pas), votre solde de Monocoins, le statut d'activité (éveillé / endormi) et votre inventaire.</li>
         <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
         <li><strong>Neo World Quest :</strong> Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.</li>
-        <li><strong>Cartes (Chihiro TCG) :</strong> Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité.</li>
+        <li><strong>Cartes (Chihiro TCG) :</strong> Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité. Votre carte favorite. Votre profil (/profile) et votre classeur (/tcg collection), que les autres joueurs peuvent ouvrir, montrent votre collection, votre carte favorite et vos cartes les plus rares ; les classements Cartes montrent votre pseudo et vos totaux. Les boosters ouverts et les cartes rares tirées sont notés dans un journal privé réservé au développeur.</li>
         <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
         <li><strong>Statut VIP :</strong> Si le développeur vous l'accorde, la date de fin du statut.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
@@ -532,7 +532,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 10, 2026 (Version 2.45.0)</em></p>
+      <p><em>Last Updated: December 10, 2026 (Version 2.47.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -541,7 +541,7 @@ const legalDocs = {
         <li><strong>Tamagotchi State:</strong> Your Hope, Hunger & Despair gauges, room cleanliness (poop count and step counter), Monocoins balance, activity status (awake / asleep), and inventory items.</li>
         <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
         <li><strong>Neo World Quest:</strong> Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.</li>
-        <li><strong>Cards (Chihiro TCG):</strong> The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you.</li>
+        <li><strong>Cards (Chihiro TCG):</strong> The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you. Your favourite card. Your profile (/profile) and your binder (/tcg collection), which other players can open, show your collection, your favourite card and your rarest cards; the Cards leaderboards show your name and totals. Boosters opened and rare cards drawn are written to a private log only the developer can see.</li>
         <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
         <li><strong>VIP status:</strong> If the developer grants it, its end date.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
@@ -574,7 +574,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.46.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.47.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -601,7 +601,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.46.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.47.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -640,7 +640,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.46.0 EN LIGNE", en: "ALTER EGO v2.46.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.47.0 EN LIGNE", en: "ALTER EGO v2.47.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
