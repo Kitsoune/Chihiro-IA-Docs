@@ -1,6 +1,6 @@
 # 🇫🇷 Conditions d'Utilisation · Chihiro [AI]
 
-_Dernière mise à jour : 8 décembre 2026_
+_Dernière mise à jour : 10 décembre 2026_
 
 ## 1\. Acceptation des Conditions
 
@@ -14,6 +14,7 @@ Chihiro \[AI] est un projet de fan non officiel fourni "tel quel", à des fins d
 
 - **Usage Autorisé :** L'utilisation du bot se limite à ses fonctionnalités prévues (Tamagotchi, mini-jeux, courrier, etc.).
 - **Usage Interdit :** Il est interdit d'exploiter des bugs, d'automatiser des requêtes (macro / auto-clicker), d'abuser des commandes pour nuire au service ou fausser les classements, ou d'utiliser le bot à des fins malveillantes ou commerciales.
+- **Objets virtuels :** Les Monocoins, les cartes et les boosters sont fictifs : ils n'ont aucune valeur réelle et ne s'achètent ni ne se revendent contre de l'argent réel.
 - **Commandes Restreintes :** Les commandes de développement (`/dev`) et d'administration (`/reset`) sont strictement réservées à l'usage du propriétaire du bot.
 
 ## 3\. Disponibilité et Arrêt du Service
@@ -40,7 +41,7 @@ Pour toute question ou préoccupation relative à ces conditions ou au bot, veui
 
 # 🇬🇧 Terms of Service · Chihiro [AI]
 
-_Last Updated: December 8, 2026_
+_Last Updated: December 10, 2026_
 
 ## 1. Acceptance of Terms
 
@@ -54,6 +55,7 @@ Chihiro [AI] is an unofficial fan project provided "as is" for entertainment pur
 
 - **Permitted Use:** Use of the bot is limited to its intended features (Tamagotchi, mini-games, mail, etc.).
 - **Prohibited Use:** It is forbidden to exploit bugs, automate requests (macros / auto-clickers), abuse commands to disrupt the service or manipulate leaderboards, or use the bot for malicious or commercial purposes.
+- **Virtual Items:** Monocoins, cards and boosters are fictional: they have no real-world value and cannot be bought or sold for real money.
 - **Restricted Commands:** Development (`/dev`) and administration (`/reset`) commands are strictly reserved for the bot owner's use.
 
 ## 3. Availability and Termination of Service

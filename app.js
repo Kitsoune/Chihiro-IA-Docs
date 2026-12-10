@@ -95,8 +95,8 @@ const commandsData = [
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 8 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle.",
-      en: "Opens the interactive e-Handbook dashboard with 8 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble."
+      fr: "Ouvre l'e-Handbook interactif avec les 9 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle.",
+      en: "Opens the interactive e-Handbook dashboard with 9 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble."
     }
   },
   {
@@ -324,6 +324,30 @@ const commandsData = [
     }
   },
   {
+    name: { fr: "/tcg chibooster", en: "/tcg chibooster" },
+    category: "games",
+    desc: {
+      fr: "Ouvre un Chibooster de 3 cartes (N à MR). 1 offert par jour (aussi avec /quotidien ou le sac de /chihiro), d'autres à acheter (300, 600, 900...) et 1 toutes les 5 victoires, une fois par jour. Une SSR au moins tous les 20 boosters, une LR tous les 100.",
+      en: "Opens a Chibooster of 3 cards (N to MR). 1 free a day (also through /daily or the bag button of /chihiro), more to buy (300, 600, 900...) and 1 every 5 wins, once a day. At least one SSR every 20 boosters and one LR every 100."
+    }
+  },
+  {
+    name: { fr: "/tcg collection", en: "/tcg collection" },
+    category: "games",
+    desc: {
+      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Un double et des Monocoins ajoutent une étoile (jusqu'à 10), qui augmente les dégâts et la résistance.",
+      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. A duplicate and Monocoins add a star (up to 10) that raises damage and resistance."
+    }
+  },
+  {
+    name: { fr: "/tcg index", en: "/tcg index" },
+    category: "games",
+    desc: {
+      fr: "Les 397 cartes, la chance de chacune et combien d'exemplaires existent, avec des filtres par rareté, édition et personnage.",
+      en: "All 397 cards, the odds of each and how many copies exist, filtered by rarity, edition and character."
+    }
+  },
+  {
     name: { fr: "/rappel", en: "/reminder" },
     category: "tamagotchi",
     desc: {
@@ -393,7 +417,7 @@ const legalDocs = {
   tos: {
     fr: `
       <h1>Conditions d'Utilisation · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 8 décembre 2026 (Version 2.43.0)</em></p>
+      <p><em>Dernière mise à jour : 10 décembre 2026 (Version 2.45.0)</em></p>
 
       <h2>1. Acceptation des Conditions</h2>
       <p>En invitant ou en interagissant avec le bot Discord <strong>"Chihiro [AI]"</strong>, vous reconnaissez avoir lu, compris et accepté l'intégralité de ces Conditions d'Utilisation, ainsi que la Politique de Confidentialité associée. Vous acceptez également de respecter les Conditions d'Utilisation officielles de Discord.</p>
@@ -404,6 +428,7 @@ const legalDocs = {
       <ul>
         <li><strong>Usage Autorisé :</strong> L'utilisation du bot se limite à ses fonctionnalités de jeu prévues (Tamagotchi, mini-jeux, inventaire, courrier, etc.).</li>
         <li><strong>Usage Interdit :</strong> Il est strictement interdit d'exploiter des bugs, d'automatiser des requêtes (macro / auto-clicker) pour nuire au service ou fausser les classements, ou d'utiliser le bot à des fins malveillantes ou commerciales.</li>
+        <li><strong>Objets virtuels :</strong> Les Monocoins, les cartes et les boosters sont fictifs : ils n'ont aucune valeur réelle et ne s'achètent ni ne se revendent contre de l'argent réel.</li>
         <li><strong>Commandes Restreintes :</strong> Les commandes de développement (<code>/dev</code>) et d'administration (<code>/reset</code>) sont strictement réservées à l'équipe de développement.</li>
       </ul>
 
@@ -428,7 +453,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Terms of Service · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 8, 2026 (Version 2.43.0)</em></p>
+      <p><em>Last Updated: December 10, 2026 (Version 2.45.0)</em></p>
 
       <h2>1. Acceptance of Terms</h2>
       <p>By inviting or interacting with the Discord bot <strong>"Chihiro [AI]"</strong>, you acknowledge that you have read, understood, and agree to be bound by these entire Terms of Service, as well as the associated Privacy Policy. You also agree to comply with Discord's official Terms of Service.</p>
@@ -439,6 +464,7 @@ const legalDocs = {
       <ul>
         <li><strong>Permitted Use:</strong> Use of the bot is limited to its intended features (Tamagotchi, mini-games, inventory, mail, etc.).</li>
         <li><strong>Prohibited Use:</strong> Exploiting bugs, macro automation, spamming commands to disrupt service or manipulate leaderboards, or using the bot for commercial or malicious purposes is strictly forbidden.</li>
+        <li><strong>Virtual Items:</strong> Monocoins, cards and boosters are fictional: they have no real-world value and cannot be bought or sold for real money.</li>
         <li><strong>Restricted Commands:</strong> Development (<code>/dev</code>) and administrative (<code>/reset</code>) commands are strictly reserved for the bot developer.</li>
       </ul>
 
@@ -465,7 +491,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 8 décembre 2026 (Version 2.41.0)</em></p>
+      <p><em>Dernière mise à jour : 10 décembre 2026 (Version 2.45.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -474,6 +500,7 @@ const legalDocs = {
         <li><strong>État du Tamagotchi :</strong> Vos jauges d'Espoir, de Faim et de Désespoir, la propreté de la chambre (nombre de cacas et compteur de pas), votre solde de Monocoins, le statut d'activité (éveillé / endormi) et votre inventaire.</li>
         <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
         <li><strong>Neo World Quest :</strong> Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.</li>
+        <li><strong>Cartes (Chihiro TCG) :</strong> Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité.</li>
         <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
         <li><strong>Statut VIP :</strong> Si le développeur vous l'accorde, la date de fin du statut.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
@@ -505,7 +532,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 8, 2026 (Version 2.41.0)</em></p>
+      <p><em>Last Updated: December 10, 2026 (Version 2.45.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -514,6 +541,7 @@ const legalDocs = {
         <li><strong>Tamagotchi State:</strong> Your Hope, Hunger & Despair gauges, room cleanliness (poop count and step counter), Monocoins balance, activity status (awake / asleep), and inventory items.</li>
         <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
         <li><strong>Neo World Quest:</strong> Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.</li>
+        <li><strong>Cards (Chihiro TCG):</strong> The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you.</li>
         <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
         <li><strong>VIP status:</strong> If the developer grants it, its end date.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
@@ -546,7 +574,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.44.2</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.45.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -562,6 +590,7 @@ const legalDocs = {
         <li><strong>Économie & Collection :</strong> Gagnez des Monocoins, attrapez des dizaines d'espèces de poissons au Lac de l'Espoir (dont de rares poissons chromatiques) et tentez votre chance à la Machine MonoMono.</li>
         <li><strong>Mode École :</strong> 10 chapitres pour construire les Monokuma de secours, recruter la classe et remplir les bulletins.</li>
         <li><strong>Neo World Quest :</strong> Un RPG sans fin dans la console de Chiaki : camps, races, classes Ultimes, combats au tour par tour, boss, voyages en temps réel, Ruines Néo, équipement, forge, procès de classe, missions, équipes, expéditions, réputation, guerre des camps, boss mondial, arène et duels.</li>
+        <li><strong>Chihiro TCG :</strong> 397 cartes Danganronpa à collectionner, 7 raretés, boosters quotidiens et étoiles jusqu'à 10 avec <code>/tcg</code>.</li>
         <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
         <li><strong>Parrainage :</strong> Invitez un ami avec <code>/parrainage</code> : à son niveau 3, vous recevez tous les deux une capsule et des Monocoins.</li>
         <li><strong>Discussion IA :</strong> Parlez avec Chihiro dans votre langue. Les réponses sont générées par une IA tierce et filtrées contre les contenus sexuels et les insultes.</li>
@@ -572,7 +601,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.44.2</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.45.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -588,6 +617,7 @@ const legalDocs = {
         <li><strong>Economy & Collecting:</strong> Earn Monocoins, fish unique species in the Lake of Hope (including rare chromatic fish) and try your luck at the MonoMono Machine.</li>
         <li><strong>School Mode:</strong> 10 chapters to build the backup Monokumas, recruit your class and fill report cards.</li>
         <li><strong>Neo World Quest:</strong> An endless RPG inside Chiaki's console: sides, races, Ultimate classes, turn-based fights, bosses, real-time trips, the Neo Ruins, gear, a forge, class trials, missions, teams, expeditions, reputation, a faction war, a world boss, the arena and duels.</li>
+        <li><strong>Chihiro TCG:</strong> 397 Danganronpa cards to collect, 7 rarities, daily boosters and up to 10 stars with <code>/tcg</code>.</li>
         <li><strong>Progression:</strong> Levels, XP, titles, prestige, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
         <li><strong>Referral:</strong> Invite a friend with <code>/referral</code>: when they reach level 3, you both get a capsule and Monocoins.</li>
         <li><strong>AI Chat:</strong> Talk with Chihiro in your language. Replies are generated by a third-party AI and filtered against sexual content and insults.</li>
@@ -610,7 +640,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.44.2 EN LIGNE", en: "ALTER EGO v2.44.2 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.45.0 EN LIGNE", en: "ALTER EGO v2.45.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -621,7 +651,7 @@ const i18nTexts = {
   "features_title": { fr: "Une immersion complète dans l'Espoir", en: "Complete immersion in Hope" },
   "features_desc": { fr: "Développé pour apporter l'ambiance authentique de Kibougamine avec une interface ultra-moderne.", en: "Built to bring the authentic Hope's Peak vibe with state-of-the-art Discord components." },
   "feat1_title": { fr: "e-Handbook & Tamagotchi", en: "e-Handbook & Tamagotchi" },
-  "feat1_desc": { fr: "Dashboard interactif /chihiro avec 8 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.", en: "Interactive /chihiro dashboard with 8 shortcuts, Hope/Hunger/Despair gauges, character themes, and custom V2 profile cards." },
+  "feat1_desc": { fr: "Dashboard interactif /chihiro avec 9 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.", en: "Interactive /chihiro dashboard with 8 shortcuts, Hope/Hunger/Despair gauges, character themes, and custom V2 profile cards." },
   "feat2_title": { fr: "Mini-Jeux & Débats de Classe", en: "Class Trials & Mini-Games" },
   "feat2_desc": { fr: "Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami, et tentez MonoMono Slots ou le blackjack contre Celestia.", en: "Battle Monokuma in Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit or Tic-Tac-Toe against Chiaki Nanami, and try MonoMono Slots or Blackjack against Celestia." },
   "feat3_title": { fr: "Lac de l'Espoir & Capsules", en: "Lake of Hope & Capsules" },
@@ -632,6 +662,8 @@ const i18nTexts = {
   "feat5_desc": { fr: "Un RPG sans fin dans la console pixel de Chiaki : choisissez votre camp, votre race et votre classe Ultime, battez des boss, forgez votre équipement, formez une équipe et envoyez Alter Ego en expédition.", en: "An endless RPG inside Chiaki's pixel console: pick your side, race and Ultimate class, beat bosses, forge your gear, team up and send Alter Ego on expeditions." },
   "feat6_title": { fr: "Mode École", en: "School Mode" },
   "feat6_desc": { fr: "10 chapitres pour reconstruire les Monokuma de secours, recruter toute la classe et remplir les bulletins.", en: "10 chapters to rebuild the backup Monokumas, recruit the whole class and fill report cards." },
+  "feat7_title": { fr: "Chihiro TCG", en: "Chihiro TCG" },
+  "feat7_desc": { fr: "397 cartes Danganronpa à collectionner avec /tcg : boosters quotidiens, 7 raretés, étoiles et un index mondial.", en: "397 Danganronpa cards to collect with /tcg: daily boosters, 7 rarities, stars and a worldwide index." },
   "gallery_label": { fr: "Galerie d'écrans du bot", en: "Bot screenshot gallery" },
   "gallery_prev": { fr: "Image précédente", en: "Previous image" },
   "gallery_next": { fr: "Image suivante", en: "Next image" },
