@@ -95,8 +95,8 @@ const commandsData = [
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 9 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle.",
-      en: "Opens the interactive e-Handbook dashboard with 9 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble."
+      fr: "Ouvre l'e-Handbook interactif avec les 9 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle. L'écran annonce les nouveautés pas encore essayées, avec un bouton pour les ouvrir. Le menu « Autres… » propose Tout faire (quotidien, roue, capsules gratuites, mine et passe), le marché, la liste de souhaits, la mine et le passe de combat.",
+      en: "Opens the interactive e-Handbook dashboard with 9 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble. The screen announces features you have not tried yet, with a button to open them. The More menu has Do everything (daily, wheel, free capsules, mine and pass), the market, wishlist, mine and battle pass."
     }
   },
   {
@@ -119,8 +119,8 @@ const commandsData = [
     name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 175 succès, tes cartes et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (statut donné par le développeur) portent un badge et ne paient pas l'entrée des mini-jeux.",
-      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 175 achievements, your cards and fish collection by rarity. Change your banner, colour and title from it. VIP players (a status given by the developer) wear a badge and pay no mini-game entry fee."
+      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 175 succès, tes cartes et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (à vie dans la boutique) ont un badge, des boosters en plus, un salaire en Monocoins chaque semaine et l'entrée des mini-jeux gratuite.",
+      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 175 achievements, your cards and fish collection by rarity. Change your banner, colour and title from it. VIP players (for life in the shop) get a badge, extra boosters, a weekly Monocoin salary and free mini-game entry."
     }
   },
   {
@@ -183,8 +183,8 @@ const commandsData = [
     name: { fr: "/item boutique", en: "/item shop" },
     category: "economy",
     desc: {
-      fr: "Ouvre la Boutique de l'école : 3 aliments renouvelés toutes les 3 h (avec toujours un en-cas et un repas) et 3 objets renouvelés toutes les 6 h. Chaque carte montre les effets (Faim, Espoir, Désespoir), le prix et combien tu en possèdes. Certains articles ont un défaut. Chaque joueur a son propre stock, renouvelé quand les articles changent : une limite au hasard de 1 à 6 pour chaque aliment (tu peux en acheter plusieurs à la fois) et un seul exemplaire de chaque objet. Tu peux aussi voir les poses d'un thème avant de l'acheter.",
-      en: "Opens the School Store: 3 foods that change every 3 hours (always including a snack and a meal) and 3 objects that change every 6 hours. Each card shows its effects (Hunger, Hope, Despair), its price and how many you own. Some items have a downside. Each player has their own stock, which resets when the items change: a random limit of 1 to 6 for each food (you can buy several at once) and only one of each object. You can also see a theme's poses before you buy it."
+      fr: "Ouvre la Boutique de l'école : 3 aliments renouvelés toutes les 3 h (avec toujours un en-cas et un repas) et 3 objets renouvelés toutes les 6 h. Chaque carte montre les effets (Faim, Espoir, Désespoir), le prix et combien tu en possèdes. Certains articles ont un défaut. Chaque joueur a son propre stock, renouvelé quand les articles changent : une limite au hasard de 1 à 6 pour chaque aliment (tu peux en acheter plusieurs à la fois) et un seul exemplaire de chaque objet. Tu peux aussi voir les poses d'un thème avant de l'acheter. Un onglet Gamepass permet d'acheter le VIP à vie pour 50 000 Monocoins. L'onglet Gamepass vend des avantages permanents en Monocoins : VIP, X2 Boosters, +1 Carte, X2 Chance, X2 Pêche, Zéro Cauchemar, X2 Mine et Zéro Taxe.",
+      en: "Opens the School Store: 3 foods that change every 3 hours (always including a snack and a meal) and 3 objects that change every 6 hours. Each card shows its effects (Hunger, Hope, Despair), its price and how many you own. Some items have a downside. Each player has their own stock, which resets when the items change: a random limit of 1 to 6 for each food (you can buy several at once) and only one of each object. You can also see a theme's poses before you buy it. A Gamepass tab sells lifetime VIP for 50,000 Monocoins. The Gamepass tab sells permanent perks in Monocoins: VIP, 2x Boosters, +1 Card, 2x Luck, 2x Fishing, No Nightmares, 2x Mine and No Tax."
     }
   },
   {
@@ -196,19 +196,11 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/peche echange", en: "/fishing trade" },
-    category: "fishing",
+    name: { fr: "/echange", en: "/trade" },
+    category: "economy",
     desc: {
-      fr: "Ouvre une fenêtre d'échange en direct à deux colonnes avec un joueur : chacun ajoute jusqu'à 6 poissons et des Monocoins de son côté, tout se met à jour en temps réel, et l'échange se fait seulement quand les deux appuient sur Prêt.",
-      en: "Opens a live two-column trade window with another player: each adds up to 6 fish and some Monocoins on their side, everything updates in real time, and the trade only happens when both press Ready."
-    }
-  },
-  {
-    name: { fr: "/peche inventaire", en: "/fishing inventory" },
-    category: "fishing",
-    desc: {
-      fr: "Affiche les poissons de ton coffre, triables par date, rareté, nom, taille ou poids.",
-      en: "Shows the fish in your vault, sortable by date, rarity, name, size or weight."
+      fr: "Échange en direct avec un joueur : poissons, objets, nourriture, cartes (un double ou la carte entière), boosters et Monocoins. Chacun propose jusqu'à 6 lots, et l'échange se fait seulement quand les deux appuient sur Prêt. Tu peux aussi demander une carte précise à l'autre joueur.",
+      en: "Live trade with another player: fish, items, food, cards (one copy or the whole card), boosters and Monocoins. Each side offers up to 6 things, and it only happens when both press Ready. You can also ask the other player for a specific card."
     }
   },
   {
@@ -223,23 +215,23 @@ const commandsData = [
     name: { fr: "/quetes", en: "/quests" },
     category: "progression",
     desc: {
-      fr: "Tes 3 quêtes du jour (1 changement gratuit), dont des quêtes Neo World Quest si tu as un héros, ton niveau, l'objectif commun de la semaine, le bonus ×2 XP du week-end et l'heure de la Happy Hour du jour.",
-      en: "Your 3 daily quests (1 free reroll), including Neo World Quest ones if you have a hero, your level, the weekly community goal, the weekend ×2 XP bonus and today's Happy Hour."
+      fr: "Tes 3 quêtes du jour (1 changement gratuit), dont des quêtes Neo World Quest si tu as un héros, ton niveau, l'objectif commun de la semaine, le bonus ×2 XP du week-end et l'heure de la Happy Hour du jour. Ce que tu as déjà fait aujourd'hui compte, même pour une quête changée, et les quêtes rapportent des Chiboosters. Le bouton Semaine montre 3 quêtes hebdomadaires avec de plus grosses récompenses.",
+      en: "Your 3 daily quests (1 free reroll), including Neo World Quest ones if you have a hero, your level, the weekly community goal, the weekend ×2 XP bonus and today's Happy Hour. The Week button shows 3 weekly quests with bigger rewards."
     }
   },
   {
     name: { fr: "/capsule", en: "/capsule" },
     category: "progression",
     desc: {
-      fr: "Lance la Machine MonoMono (100 Monocoins ou un jeton). Les chances sont affichées et des garanties épique / légendaire existent.",
-      en: "Spin the MonoMono Machine (100 Monocoins or a token). Odds are displayed, with epic and legendary guarantees."
+      fr: "Lance la Machine MonoMono (100 Monocoins ou un jeton). Les chances sont affichées et des garanties épique / légendaire existent. Elle peut aussi donner des Chiboosters. Un bouton ×10 lance 10 capsules d'un coup.",
+      en: "Spin the MonoMono Machine (100 Monocoins or a token). Odds are displayed, with epic and legendary guarantees. A ×10 button opens 10 capsules at once."
     }
   },
   {
     name: { fr: "/roue", en: "/wheel" },
     category: "progression",
     desc: {
-      fr: "Tourne gratuitement la roue de Monokuma une fois par jour. Ses cases changent chaque jour : jackpot de 500 Monocoins, mais aussi pertes de Monocoins, d'Espoir ou de Faim. Les vraies chances sont affichées à côté de la roue, sur la même image.",
+      fr: "Tourne gratuitement la roue de Monokuma une fois par jour. Ses cases changent chaque jour : jackpot de 500 Monocoins, mais aussi pertes de Monocoins, d'Espoir ou de Faim. Les vraies chances sont affichées à côté de la roue, sur la même image. Des cases donnent aussi des Chiboosters.",
       en: "Spin Monokuma's wheel for free once a day. Its slots change daily: a 500 Monocoins jackpot, but also Monocoins, Hope or Hunger losses. The real odds are shown next to the wheel, in the same picture."
     }
   },
@@ -287,7 +279,7 @@ const commandsData = [
     name: { fr: "/quotidien", en: "/daily" },
     category: "economy",
     desc: {
-      fr: "Récompense quotidienne avec calendrier de 7 jours, bonus et gels de série. Les séries de 7, 30 et 100 jours débloquent des titres.",
+      fr: "Récompense quotidienne avec calendrier de 7 jours, bonus et gels de série. Les séries de 7, 30 et 100 jours débloquent des titres. Elle donne aussi des Chiboosters.",
       en: "Daily reward with a 7-day calendar, streak bonuses and streak freezes. Streaks of 7, 30 and 100 days unlock titles."
     }
   },
@@ -327,24 +319,24 @@ const commandsData = [
     name: { fr: "/tcg chibooster", en: "/tcg chibooster" },
     category: "games",
     desc: {
-      fr: "Ouvre un Chibooster de 3 cartes (N à MR). 2 offerts par jour (avec /quotidien ou le menu « Autres… » de /chihiro), d'autres à acheter (300, 600, 900...), 1 toutes les 5 victoires sans limite, 1 par niveau gagné, et d'autres avec certaines quêtes, le travail, le top 3 de la semaine et l'Avent. Un bouton ×10 ouvre jusqu'à 10 boosters d'un coup. Une SSR au moins tous les 20 boosters, une LR tous les 100.",
-      en: "Opens a Chibooster of 3 cards (N to MR). 2 free a day (through /daily or the More menu of /chihiro), more to buy (300, 600, 900...), 1 every 5 wins with no daily limit, 1 per level gained, and more from some quests, work, the weekly top 3 and the Advent calendar. A ×10 button opens up to 10 boosters at once. At least one SSR every 20 boosters and one LR every 100."
+      fr: "Ouvre un Chibooster de 3 cartes (N à MR). Des boosters offerts chaque jour (encore plus en VIP, avec /quotidien ou le menu « Autres… » de /chihiro), d'autres à acheter (300, 600, 900...), 2 toutes les 3 victoires, 5 par niveau, et encore avec les quêtes, le travail, la pêche, l'École, la capsule, la roue, le vote, les succès, le top 3 de la semaine et l'Avent. Un bouton ×10 ouvre jusqu'à 10 boosters d'un coup. Une SSR au moins tous les 20 boosters, une LR tous les 100. Un bouton cloche t'envoie un MP quand le booster du jour est prêt.",
+      en: "Opens a Chibooster of 3 cards (N to MR). Free boosters every day (even more with VIP, through /daily or the More menu of /chihiro), more to buy (300, 600, 900...), 2 every 3 wins, 5 per level, and more from quests, work, fishing, School Mode, the capsule, the wheel, votes, achievements, the weekly top 3 and the Advent calendar. A ×10 button opens up to 10 boosters at once. At least one SSR every 20 boosters and one LR every 100. A bell button sends you a DM when your daily booster is ready."
     }
   },
   {
     name: { fr: "/tcg collection", en: "/tcg collection" },
     category: "games",
     desc: {
-      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Chaque double ajoute une étoile tout seul (jusqu'à 10), qui augmente les dégâts et la résistance. Le bouton œil montre la carte seule en grand, le cœur en fait ta favorite, accrochée en tableau dans ta chambre de /chihiro. L'option utilisateur ouvre le classeur d'un autre joueur.",
-      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. Every duplicate adds a star by itself (up to 10) that raises damage and resistance. The eye button shows the card alone in full size, the heart makes it your favourite, hung as a painting in your /chihiro room. The user option opens another player's binder."
+      fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Chaque double ajoute une étoile tout seul (jusqu'à 10), qui augmente les dégâts et la résistance. Le bouton œil montre la carte seule en grand, le cœur en fait ta favorite, accrochée en tableau dans ta chambre de /chihiro. L'option utilisateur ouvre le classeur d'un autre joueur. Un bouton de recherche trouve une carte par son nom.",
+      en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. Every duplicate adds a star by itself (up to 10) that raises damage and resistance. The eye button shows the card alone in full size, the heart makes it your favourite, hung as a painting in your /chihiro room. The user option opens another player's binder. A search button finds a card by name."
     }
   },
   {
     name: { fr: "/tcg index", en: "/tcg index" },
     category: "games",
     desc: {
-      fr: "Les 1731 cartes, la chance de chacune et combien d'exemplaires existent, avec des filtres par rareté, édition et personnage.",
-      en: "All 1731 cards, the odds of each and how many copies exist, filtered by rarity, edition and character."
+      fr: "Les 1731 cartes, la chance de chacune et combien d'exemplaires existent, avec des filtres par rareté, édition et personnage. Un filtre montre les cartes qui te manquent, et un menu les ajoute à tes souhaits.",
+      en: "All 1731 cards, the odds of each and how many copies exist, filtered by rarity, edition and character. A filter shows the cards you are missing, and a menu adds them to your wishlist."
     }
   },
   {
@@ -359,7 +351,7 @@ const commandsData = [
     name: { fr: "/voter", en: "/vote" },
     category: "economy",
     desc: {
-      fr: "Vote pour Chihiro sur top.gg toutes les 12 h : chaque vote rapporte 1 jeton de capsule et 50 Monocoins, le double le week-end.",
+      fr: "Vote pour Chihiro sur top.gg toutes les 12 h : chaque vote rapporte 1 jeton de capsule et 50 Monocoins, le double le week-end. Chaque vote donne aussi 5 Chiboosters.",
       en: "Vote for Chihiro on top.gg every 12 hours: each vote gives 1 capsule token and 50 Monocoins, doubled on weekends."
     }
   },
@@ -375,16 +367,16 @@ const commandsData = [
     name: { fr: "/tuto", en: "/tutorial" },
     category: "progression",
     desc: {
-      fr: "Tutoriel en 4 chapitres de 4 étapes (nourrir, travailler, jouer, pêcher, capsule, Mode École, quêtes, cartes...). Chaque étape rapporte des Monocoins, chaque chapitre un bonus (jetons de capsule, gel de série), et le troisième le titre « Ultime Élève Modèle ». Les étapes se cochent toutes seules en jouant.",
-      en: "Tutorial in 4 chapters of 4 steps (feed, work, play, fish, capsule, School Mode, quests, cards...). Each step pays Monocoins, each chapter a bonus (capsule tokens, streak freeze), and the third one the \"Ultimate Model Student\" title. Steps tick themselves as you play."
+      fr: "Tutoriel en 5 chapitres de 4 étapes (nourrir, travailler, jouer, pêcher, capsule, Mode École, quêtes, cartes, échanges, marché...). Chaque étape rapporte des Monocoins, chaque chapitre un bonus (jetons de capsule, gel de série), et le troisième le titre « Ultime Élève Modèle ». Les étapes se cochent toutes seules en jouant.",
+      en: "Tutorial in 5 chapters of 4 steps (feed, work, play, fish, capsule, School Mode, quests, cards, trade, market...). Each step pays Monocoins, each chapter a bonus (capsule tokens, streak freeze), and the third one the \"Ultimate Model Student\" title. Steps tick themselves as you play."
     }
   },
   {
     name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
-      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure, Cartes) puis un des 33 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global.",
-      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure, Cards) then one of 33 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking."
+      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure, Cartes) puis un des 33 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global. Les pseudos VIP sont dorés.",
+      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure, Cards) then one of 33 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking. VIP names are shown in gold."
     }
   },
   {
@@ -399,8 +391,8 @@ const commandsData = [
     name: { fr: "/mail liste", en: "/mail box" },
     category: "mail",
     desc: {
-      fr: "Consulte ta boîte de réception (visible par toi seul), récupère tes cadeaux et gère tes messages. Les onglets Joueurs et Système séparent les mails des joueurs des notes de mise à jour et récompenses, et le bouton Tout lire marque l'onglet ouvert comme lu.",
-      en: "Opens your private inbox (only you can see it) to read messages and claim attachments. The Players and System tabs keep player mail apart from update notes and rewards, and Read all marks the open tab as read."
+      fr: "Consulte ta boîte de réception (visible par toi seul), récupère tes cadeaux et gère tes messages. Les onglets Joueurs et Système séparent les mails des joueurs des notes de mise à jour et récompenses, l'onglet Cadeaux regroupe les mails avec pièces jointes, et le bouton Tout lire et prendre lit tout et récupère les récompenses. Un bouton supprime les mails lus.",
+      en: "Opens your private inbox (only you can see it) to read messages and claim attachments. The Players and System tabs keep player mail apart from update notes and rewards, the Gifts tab gathers the mails with attachments, Read and claim all reads everything and collects every reward, and a button deletes read mails."
     }
   },
   {
@@ -410,6 +402,38 @@ const commandsData = [
       fr: "Envoie une lettre, des Monocoins ou un objet à un autre élève de l'Académie.",
       en: "Send a letter, Monocoins, or an item to another student."
     }
+  },
+  {
+    name: { fr: "/marche", en: "/market" },
+    category: "economy",
+    desc: {
+      fr: "Enchères de cartes entre joueurs : mets une carte en vente 1, 6 ou 24 heures avec un prix de départ et un achat immédiat, ou enchéris sur celles des autres. Une enchère dans les 2 dernières minutes prolonge la vente, et 10 % de taxe est prélevée sur les ventes.",
+      en: "Card auctions between players: put a card on sale for 1, 6 or 24 hours with a starting price and a buy-now price, or bid on other players' cards. A bid in the last 2 minutes extends the sale, and sales pay a 10% tax."
+    }
+  },
+  {
+    name: { fr: "/tcg souhaits", en: "/tcg wishlist" },
+    category: "games",
+    desc: {
+      fr: "Les cartes que tu cherches (18 au maximum). Tu reçois un courrier quand l'une d'elles est mise en vente au marché (et tu es prévenu tout de suite si elle l'est déjà), et les autres joueurs les voient pendant un échange.",
+      en: "The cards you are looking for (18 at most). You get a mail when one is put on sale in the market (or are told right away if it already is), and other players see them during a trade."
+    }
+  },
+  {
+    name: { fr: "/mine", en: "/mine" },
+    category: "economy",
+    desc: {
+      fr: "Alter Ego mine des Monocoins pendant ton absence (8 heures de stock). Améliore la mine jusqu'au niveau 10.",
+      en: "Alter Ego mines Monocoins while you are away (8 hours of storage). Upgrade the mine up to level 10."
+    }
+  },
+  {
+    name: { fr: "/passe", en: "/pass" },
+    category: "progression",
+    desc: {
+      fr: "Le passe de combat du mois : 30 paliers débloqués en jouant. La voie Premium (3000 Monocoins) donne plus de récompenses et le titre Champion de la saison Ultime au dernier palier. Les récompenses non réclamées arrivent par courrier à la fin du mois.",
+      en: "This month's battle pass: 30 tiers unlocked by playing. The Premium track (3000 Monocoins) gives more rewards and the Ultimate Season Champion title on the last tier. Unclaimed rewards arrive by mail when the month ends."
+    }
   }
 ];
 
@@ -417,7 +441,7 @@ const legalDocs = {
   tos: {
     fr: `
       <h1>Conditions d'Utilisation · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 10 décembre 2026 (Version 2.45.0)</em></p>
+      <p><em>Dernière mise à jour : 12 décembre 2026 (Version 2.49.0)</em></p>
 
       <h2>1. Acceptation des Conditions</h2>
       <p>En invitant ou en interagissant avec le bot Discord <strong>"Chihiro [AI]"</strong>, vous reconnaissez avoir lu, compris et accepté l'intégralité de ces Conditions d'Utilisation, ainsi que la Politique de Confidentialité associée. Vous acceptez également de respecter les Conditions d'Utilisation officielles de Discord.</p>
@@ -428,7 +452,7 @@ const legalDocs = {
       <ul>
         <li><strong>Usage Autorisé :</strong> L'utilisation du bot se limite à ses fonctionnalités de jeu prévues (Tamagotchi, mini-jeux, inventaire, courrier, etc.).</li>
         <li><strong>Usage Interdit :</strong> Il est strictement interdit d'exploiter des bugs, d'automatiser des requêtes (macro / auto-clicker) pour nuire au service ou fausser les classements, ou d'utiliser le bot à des fins malveillantes ou commerciales.</li>
-        <li><strong>Objets virtuels :</strong> Les Monocoins, les cartes et les boosters sont fictifs : ils n'ont aucune valeur réelle et ne s'achètent ni ne se revendent contre de l'argent réel.</li>
+        <li><strong>Objets virtuels :</strong> Les Monocoins, les cartes, les boosters, le VIP, les gamepass et le passe de combat sont fictifs : ils n'ont aucune valeur réelle et ne s'achètent ni ne se revendent contre de l'argent réel.</li>
         <li><strong>Commandes Restreintes :</strong> Les commandes de développement (<code>/dev</code>) et d'administration (<code>/reset</code>) sont strictement réservées à l'équipe de développement.</li>
       </ul>
 
@@ -453,7 +477,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Terms of Service · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 10, 2026 (Version 2.45.0)</em></p>
+      <p><em>Last Updated: December 12, 2026 (Version 2.49.0)</em></p>
 
       <h2>1. Acceptance of Terms</h2>
       <p>By inviting or interacting with the Discord bot <strong>"Chihiro [AI]"</strong>, you acknowledge that you have read, understood, and agree to be bound by these entire Terms of Service, as well as the associated Privacy Policy. You also agree to comply with Discord's official Terms of Service.</p>
@@ -464,7 +488,7 @@ const legalDocs = {
       <ul>
         <li><strong>Permitted Use:</strong> Use of the bot is limited to its intended features (Tamagotchi, mini-games, inventory, mail, etc.).</li>
         <li><strong>Prohibited Use:</strong> Exploiting bugs, macro automation, spamming commands to disrupt service or manipulate leaderboards, or using the bot for commercial or malicious purposes is strictly forbidden.</li>
-        <li><strong>Virtual Items:</strong> Monocoins, cards and boosters are fictional: they have no real-world value and cannot be bought or sold for real money.</li>
+        <li><strong>Virtual Items:</strong> Monocoins, cards, boosters, VIP, gamepasses and the battle pass are fictional: they have no real-world value and cannot be bought or sold for real money.</li>
         <li><strong>Restricted Commands:</strong> Development (<code>/dev</code>) and administrative (<code>/reset</code>) commands are strictly reserved for the bot developer.</li>
       </ul>
 
@@ -491,7 +515,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 10 décembre 2026 (Version 2.47.0)</em></p>
+      <p><em>Dernière mise à jour : 12 décembre 2026 (Version 2.49.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -500,9 +524,10 @@ const legalDocs = {
         <li><strong>État du Tamagotchi :</strong> Vos jauges d'Espoir, de Faim et de Désespoir, la propreté de la chambre (nombre de cacas et compteur de pas), votre solde de Monocoins, le statut d'activité (éveillé / endormi) et votre inventaire.</li>
         <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
         <li><strong>Neo World Quest :</strong> Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.</li>
-        <li><strong>Cartes (Chihiro TCG) :</strong> Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité. Votre carte favorite. Votre profil (/profile) et votre classeur (/tcg collection), que les autres joueurs peuvent ouvrir, montrent votre collection, votre carte favorite et vos cartes les plus rares ; les classements Cartes montrent votre pseudo et vos totaux. Les boosters ouverts et les cartes rares tirées sont notés dans un journal privé réservé au développeur.</li>
+        <li><strong>Cartes (Chihiro TCG) :</strong> Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité. Votre carte favorite. Votre profil (/profile) et votre classeur (/tcg collection), que les autres joueurs peuvent ouvrir, montrent votre collection, votre carte favorite et vos cartes les plus rares ; les classements Cartes montrent votre pseudo et vos totaux. Les boosters ouverts et les cartes rares tirées sont notés dans un journal privé réservé au développeur. Votre liste de souhaits (visible par le joueur avec qui vous échangez) et votre choix de recevoir ou non un message privé quand le booster du jour est prêt.</li>
         <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
-        <li><strong>Statut VIP :</strong> Si le développeur vous l'accorde, la date de fin du statut.</li>
+        <li><strong>Statut VIP :</strong> Si vous l'achetez ou que le développeur vous l'accorde, la date de fin du statut et les semaines déjà payées.</li>
+        <li><strong>Marché, mine et passe :</strong> Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le niveau et la dernière récolte de votre mine, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
         <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
@@ -532,7 +557,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 10, 2026 (Version 2.47.0)</em></p>
+      <p><em>Last Updated: December 12, 2026 (Version 2.49.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -541,9 +566,10 @@ const legalDocs = {
         <li><strong>Tamagotchi State:</strong> Your Hope, Hunger & Despair gauges, room cleanliness (poop count and step counter), Monocoins balance, activity status (awake / asleep), and inventory items.</li>
         <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
         <li><strong>Neo World Quest:</strong> Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.</li>
-        <li><strong>Cards (Chihiro TCG):</strong> The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you. Your favourite card. Your profile (/profile) and your binder (/tcg collection), which other players can open, show your collection, your favourite card and your rarest cards; the Cards leaderboards show your name and totals. Boosters opened and rare cards drawn are written to a private log only the developer can see.</li>
+        <li><strong>Cards (Chihiro TCG):</strong> The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you. Your favourite card. Your profile (/profile) and your binder (/tcg collection), which other players can open, show your collection, your favourite card and your rarest cards; the Cards leaderboards show your name and totals. Boosters opened and rare cards drawn are written to a private log only the developer can see. Your wishlist (visible to the player you are trading with) and whether you want a direct message when your daily booster is ready.</li>
         <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
-        <li><strong>VIP status:</strong> If the developer grants it, its end date.</li>
+        <li><strong>VIP status:</strong> If you buy it or the developer grants it, its end date and the weeks already paid out.</li>
+        <li><strong>Market, mine and pass:</strong> The cards you auction, prices, bids and purchases (other players see your seller name), your mine level and last collection, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
         <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
@@ -574,7 +600,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.48.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.49.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -591,6 +617,7 @@ const legalDocs = {
         <li><strong>Mode École :</strong> 10 chapitres pour construire les Monokuma de secours, recruter la classe et remplir les bulletins.</li>
         <li><strong>Neo World Quest :</strong> Un RPG sans fin dans la console de Chiaki : camps, races, classes Ultimes, combats au tour par tour, boss, voyages en temps réel, Ruines Néo, équipement, forge, procès de classe, missions, équipes, expéditions, réputation, guerre des camps, boss mondial, arène et duels.</li>
         <li><strong>Chihiro TCG :</strong> 1731 cartes Danganronpa (DR1, DR2 et V3) à collectionner, 7 raretés, boosters quotidiens et étoiles jusqu'à 10 avec <code>/tcg</code>.</li>
+        <li><strong>Marché, mine et passe :</strong> Enchères de cartes, liste de souhaits, mine qui travaille sans vous, passe de combat mensuel et gamepass permanents.</li>
         <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
         <li><strong>Parrainage :</strong> Invitez un ami avec <code>/parrainage</code> : à son niveau 3, vous recevez tous les deux une capsule et des Monocoins.</li>
         <li><strong>Discussion IA :</strong> Parlez avec Chihiro dans votre langue. Les réponses sont générées par une IA tierce et filtrées contre les contenus sexuels et les insultes.</li>
@@ -601,7 +628,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.48.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.49.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -618,6 +645,7 @@ const legalDocs = {
         <li><strong>School Mode:</strong> 10 chapters to build the backup Monokumas, recruit your class and fill report cards.</li>
         <li><strong>Neo World Quest:</strong> An endless RPG inside Chiaki's console: sides, races, Ultimate classes, turn-based fights, bosses, real-time trips, the Neo Ruins, gear, a forge, class trials, missions, teams, expeditions, reputation, a faction war, a world boss, the arena and duels.</li>
         <li><strong>Chihiro TCG:</strong> 1731 Danganronpa cards (DR1, DR2 and V3) to collect, 7 rarities, daily boosters and up to 10 stars with <code>/tcg</code>.</li>
+        <li><strong>Market, mine and pass:</strong> Card auctions, a wishlist, a mine that works without you, a monthly battle pass and permanent gamepasses.</li>
         <li><strong>Progression:</strong> Levels, XP, titles, prestige, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
         <li><strong>Referral:</strong> Invite a friend with <code>/referral</code>: when they reach level 3, you both get a capsule and Monocoins.</li>
         <li><strong>AI Chat:</strong> Talk with Chihiro in your language. Replies are generated by a third-party AI and filtered against sexual content and insults.</li>
@@ -640,7 +668,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.48.0 EN LIGNE", en: "ALTER EGO v2.48.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.49.0 EN LIGNE", en: "ALTER EGO v2.49.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -664,6 +692,8 @@ const i18nTexts = {
   "feat6_desc": { fr: "10 chapitres pour reconstruire les Monokuma de secours, recruter toute la classe et remplir les bulletins.", en: "10 chapters to rebuild the backup Monokumas, recruit the whole class and fill report cards." },
   "feat7_title": { fr: "Chihiro TCG", en: "Chihiro TCG" },
   "feat7_desc": { fr: "1731 cartes Danganronpa (DR1, DR2 et V3) à collectionner avec /tcg : boosters quotidiens, 7 raretés, étoiles et un index mondial.", en: "1731 Danganronpa cards (DR1, DR2 and V3) to collect with /tcg: daily boosters, 7 rarities, stars and a worldwide index." },
+  "feat8_title": { fr: "Marché, Mine & Passe", en: "Market, Mine & Pass" },
+  "feat8_desc": { fr: "Enchères de cartes, liste de souhaits, mine qui travaille sans toi, passe de combat mensuel et gamepass permanents.", en: "Card auctions, a wishlist, a mine that works without you, a monthly battle pass and permanent gamepasses." },
   "gallery_label": { fr: "Galerie d'écrans du bot", en: "Bot screenshot gallery" },
   "gallery_prev": { fr: "Image précédente", en: "Previous image" },
   "gallery_next": { fr: "Image suivante", en: "Next image" },
