@@ -515,7 +515,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 13 décembre 2026 (Version 2.50.1)</em></p>
+      <p><em>Dernière mise à jour : 13 décembre 2026 (Version 2.51.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -534,7 +534,7 @@ const legalDocs = {
         <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
         <li><strong>Personnes dont vous parlez à Chihiro (mémoire commune) :</strong> Quand vous taguez quelqu'un en lui parlant, y compris en MP, le bot peut enregistrer l'identifiant et le pseudo de la personne, un court extrait de votre message, votre identifiant et la date. L'extrait peut inclure votre message précédent si Chihiro vous avait posé une question. <strong>Le pseudo de la personne et ces extraits sont communs à tous les joueurs, sur tous les serveurs et en MP</strong> : ils peuvent apparaître dans les réponses de Chihiro à d'autres personnes. Votre identifiant n'est pas transmis à l'IA avec ces notes. Les messages contenant un point d'interrogation ne sont pas enregistrés dans cette mémoire. Des filtres automatiques écartent aussi les liens, adresses e-mail, numéros de téléphone et contenus inappropriés, sans garantie d'efficacité totale. Le bot garde au maximum 6 extraits par personne et 30 par auteur. Chaque extrait n'est plus utilisé 90 jours après son enregistrement, puis est supprimé automatiquement. Le développeur peut aussi créer une fiche sur une personne, sans durée limitée. Les notes privées créées avec la version 2.21.0 ne sont ni partagées ni utilisées. Elles sont supprimées automatiquement 90 jours après leur dernière mise à jour.</li>
         <li><strong>Données de Courrier :</strong> Les messages reçus ou envoyés via le système <code>/mail</code>, ainsi que les pièces jointes (objets / Monocoins). Les notes de mise à jour du bot sont aussi déposées dans la boîte <code>/mail</code> de chaque joueur (jamais en message privé Discord).</li>
-        <li><strong>Logs :</strong> Le bot envoie des logs dans des salons Discord privés, visibles uniquement par les administrateurs du serveur support. Ils servent à la modération et à corriger les problèmes. Ils peuvent inclure votre identifiant, votre pseudo, votre avatar, les commandes utilisées et leurs options, le serveur et le salon, les discussions avec Chihiro, les mails (objet, texte, destinataire et pièces jointes), les achats, échanges et duels, les changements de Monocoins, les nouveaux joueurs, les game over et les erreurs. Les logs indiquent aussi les serveurs que le bot rejoint ou quitte, avec leur nom, leur identifiant, leur nombre de membres et l'identifiant de leur propriétaire. Ils peuvent contenir un lien d'invitation vers un serveur. Les logs déjà envoyés dans ces salons ne sont pas supprimés automatiquement, même si vous supprimez un mail ou effacez une discussion. Des journaux d'erreurs temporaires peuvent aussi être conservés sur le serveur du bot.</li>
+        <li><strong>Logs :</strong> Le bot envoie des logs dans des salons Discord privés, visibles uniquement par les administrateurs du serveur support. Ils servent à la modération et à corriger les problèmes. Ils peuvent inclure votre identifiant, votre pseudo, votre avatar, les commandes utilisées et leurs options, le serveur et le salon, les discussions avec Chihiro, les mails (objet, texte, destinataire et pièces jointes), les achats, échanges et duels, les changements de Monocoins, les votes top.gg récompensés, les nouveaux joueurs, les game over et les erreurs. Les logs indiquent aussi les serveurs que le bot rejoint ou quitte, avec leur nom, leur identifiant, leur nombre de membres et l'identifiant de leur propriétaire. Ils peuvent contenir un lien d'invitation vers un serveur. Les logs déjà envoyés dans ces salons ne sont pas supprimés automatiquement, même si vous supprimez un mail ou effacez une discussion. Des journaux d'erreurs temporaires peuvent aussi être conservés sur le serveur du bot.</li>
       </ul>
 
       <h2>2. Stockage & Sécurité</h2>
@@ -559,7 +559,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 13, 2026 (Version 2.50.1)</em></p>
+      <p><em>Last Updated: December 13, 2026 (Version 2.51.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -578,7 +578,7 @@ const legalDocs = {
         <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
         <li><strong>People you tell Chihiro about (shared memory):</strong> When you tag someone while talking to him, including in DMs, the bot may store the person's ID and name, a short excerpt of your message, your ID and the date. The excerpt may include your previous message if Chihiro had asked you a question. <strong>The person's name and these excerpts are shared across all players, in every server and DM</strong>: they may appear in Chihiro's replies to other people. Your ID is not sent to the AI with these notes. Messages containing a question mark are not saved in this memory. Automatic filters also reject links, email addresses, phone numbers and inappropriate content, with no guarantee of complete effectiveness. The bot keeps up to 6 excerpts per person and 30 per author. Each excerpt stops being used 90 days after it is saved, then is deleted automatically. The developer can also create a profile about a person, with no time limit. Private notes created with version 2.21.0 are neither shared nor used. They are deleted automatically 90 days after their last update.</li>
         <li><strong>Mailbox Data:</strong> Messages received or sent through the <code>/mail</code> system, including attached gifts and Monocoins. The bot's update notes are also placed in every player's <code>/mail</code> box (never sent as Discord direct messages).</li>
-        <li><strong>Logs:</strong> The bot sends logs to private Discord channels that only administrators of the support server can see. They are used for moderation and troubleshooting. They may include your ID, name, avatar, the commands you use and their options, the server and channel, your chats with Chihiro, your mail (subject, text, recipient and attachments), purchases, trades and duels, Monocoin changes, new players, game overs and errors. The logs also show when the bot joins or leaves a server, with its name, ID, member count and owner's ID. They may contain an invite link to a server. Logs already sent to these channels are not deleted automatically, even if you delete a mail or clear a chat. Temporary error logs may also be kept on the bot's server.</li>
+        <li><strong>Logs:</strong> The bot sends logs to private Discord channels that only administrators of the support server can see. They are used for moderation and troubleshooting. They may include your ID, name, avatar, the commands you use and their options, the server and channel, your chats with Chihiro, your mail (subject, text, recipient and attachments), purchases, trades and duels, Monocoin changes, rewarded top.gg votes, new players, game overs and errors. The logs also show when the bot joins or leaves a server, with its name, ID, member count and owner's ID. They may contain an invite link to a server. Logs already sent to these channels are not deleted automatically, even if you delete a mail or clear a chat. Temporary error logs may also be kept on the bot's server.</li>
       </ul>
 
       <h2>2. Storage & Security</h2>
@@ -604,7 +604,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.50.1</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.51.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -632,7 +632,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.50.1</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.51.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -672,7 +672,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.50.1 EN LIGNE", en: "ALTER EGO v2.50.1 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.51.0 EN LIGNE", en: "ALTER EGO v2.51.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
