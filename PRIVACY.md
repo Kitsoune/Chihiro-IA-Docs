@@ -13,6 +13,7 @@ Chihiro \[AI] est un bot persistant. Pour fonctionner, il a besoin de sauvegarde
 - **Données de cartes (Chihiro TCG) :** Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité. Votre carte favorite. Votre profil (/profile) et votre classeur (/tcg collection), que les autres joueurs peuvent ouvrir, montrent votre collection, votre carte favorite et vos cartes les plus rares ; les classements Cartes montrent votre pseudo et vos totaux. Les boosters ouverts et les cartes rares tirées sont notés dans un journal privé réservé au développeur. Votre liste de souhaits (visible par le joueur avec qui vous échangez) et votre choix de recevoir ou non un message privé quand le booster du jour est prêt.
 - **Parrainage :** Si vous choisissez un parrain avec `/parrainage`, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.
 - **Statut VIP :** Si vous l'achetez ou que le développeur vous l'accorde, la date de fin du statut et les semaines déjà payées.
+- **Votes top.gg :** Si vous utilisez `/voter`, la date du dernier vote récompensé et le nombre de votes récompensés.
 - **Marché, mine et passe :** Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le niveau et la dernière récolte de votre mine, la dernière intervention de l'Ange Gardien, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.
 - **Données de Progression :** Vos statistiques à long terme, comme le nombre de morts de Chihiro, votre maximum de Monocoins, et vos scores (parties jouées/gagnées) dans les mini-jeux, ainsi que les jauges et tours bonus des MonoMono Slots.
 - **Données de Courrier :** Le contenu des messages, les sujets, et les informations sur les pièces jointes (objets/Monocoins) que vous envoyez via la commande `/mail write`. Les notes de mise à jour du bot sont aussi déposées dans votre boîte `/mail` (jamais en message privé Discord).
@@ -30,6 +31,8 @@ Toutes les données sont stockées dans une base de données locale (`chihiro.db
 **Aucune donnée n'est vendue ni louée.** Les données du jeu restent au sein de l'application Chihiro. Les notes de la mémoire commune peuvent apparaître dans les réponses de Chihiro à d'autres personnes, comme expliqué plus haut.
 
 **Discussion avec l'IA :** quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et les informations utiles de la mémoire commune sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Le message et la réponse apparaissent aussi dans les logs privés décrits plus haut. N'envoyez aucune information personnelle à l'IA.
+
+**Votes :** quand vous utilisez `/voter` ou son bouton de vérification, votre identifiant Discord est envoyé à top.gg pour savoir si vous avez voté. top.gg renvoie la date du vote, son expiration et son poids (double le week-end). Le vote lui-même se fait sur le site de top.gg, selon sa propre politique de confidentialité.
 
 ## Quels sont vos droits sur vos données ?
 
@@ -51,7 +54,7 @@ _En ajoutant et en utilisant le bot Chihiro [AI], vous consentez à la collecte 
 
 # 🇺🇸 Privacy Policy · Chihiro [AI]
 
-_Last Updated: December 12, 2026_
+_Last Updated: December 13, 2026_
 
 ## What data do we collect?
 
@@ -64,6 +67,7 @@ Chihiro [AI] is a persistent bot. To function, it needs to save certain informat
 - **Card data (Chihiro TCG):** The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you. Your favourite card. Your profile (/profile) and your binder (/tcg collection), which other players can open, show your collection, your favourite card and your rarest cards; the Cards leaderboards show your name and totals. Boosters opened and rare cards drawn are written to a private log only the developer can see. Your wishlist (visible to the player you are trading with) and whether you want a direct message when your daily booster is ready.
 - **Referral Data:** If you pick a sponsor with `/referral`, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.
 - **VIP status:** If you buy it or the developer grants it, its end date and the weeks already paid out.
+- **top.gg votes:** If you use `/vote`, the date of your last rewarded vote and your number of rewarded votes.
 - **Market, mine and pass:** The cards you auction, prices, bids and purchases (other players see your seller name), your mine level and last collection, the last time your Guardian Angel saved you, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.
 - **Progression Data:** Your long-term statistics, such as Chihiro's death count, your maximum Monocoins, and your scores (games played/won) in mini-games, as well as your MonoMono Slots gauges and bonus spins.
 - **Mail Data:** The content of messages, subjects, and information about attachments (items/Monocoins) that you send via the `/mail write` command. The bot's update notes are also placed in your `/mail` box (never sent as Discord direct messages).
@@ -81,6 +85,8 @@ All data is stored in a local database (`chihiro.db`) located on the private ser
 **We never sell or rent your data.** Game data stays within the bot's private ecosystem. Notes from the shared memory may appear in Chihiro's replies to other people, as explained above.
 
 **AI chat:** when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and relevant information from the shared memory are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. The message and the reply also appear in the private logs described above. Do not send any personal information to the AI.
+
+**Votes:** when you use `/vote` or its check button, your Discord ID is sent to top.gg to see whether you voted. top.gg returns the vote date, its expiry and its weight (double on weekends). Voting itself happens on the top.gg website, under its own privacy policy.
 
 ## What are your rights over your data?
 
