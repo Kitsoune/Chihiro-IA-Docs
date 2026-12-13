@@ -335,8 +335,8 @@ const commandsData = [
     name: { fr: "/tcg index", en: "/tcg index" },
     category: "games",
     desc: {
-      fr: "Les 1731 cartes, la chance de chacune et combien d'exemplaires existent, avec des filtres par rareté, édition et personnage. Un filtre montre les cartes qui te manquent, et un menu les ajoute à tes souhaits.",
-      en: "All 1731 cards, the odds of each and how many copies exist, filtered by rarity, edition and character. A filter shows the cards you are missing, and a menu adds them to your wishlist."
+      fr: "Les 1854 cartes, la chance de chacune et combien d'exemplaires existent, avec des filtres par rareté, édition et personnage. Un filtre montre les cartes qui te manquent, et un menu les ajoute à tes souhaits.",
+      en: "All 1854 cards, the odds of each and how many copies exist, filtered by rarity, edition and character. A filter shows the cards you are missing, and a menu adds them to your wishlist."
     }
   },
   {
@@ -515,7 +515,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 13 décembre 2026 (Version 2.51.0)</em></p>
+      <p><em>Dernière mise à jour : 13 décembre 2026 (Version 2.52.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -559,7 +559,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 13, 2026 (Version 2.51.0)</em></p>
+      <p><em>Last Updated: December 13, 2026 (Version 2.52.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -604,7 +604,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.51.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.52.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -620,7 +620,7 @@ const legalDocs = {
         <li><strong>Économie & Collection :</strong> Gagnez des Monocoins, attrapez des dizaines d'espèces de poissons au Lac de l'Espoir (dont de rares poissons chromatiques) et tentez votre chance à la Machine MonoMono.</li>
         <li><strong>Mode École :</strong> 10 chapitres pour construire les Monokuma de secours, recruter la classe et remplir les bulletins.</li>
         <li><strong>Neo World Quest :</strong> Un RPG sans fin dans la console de Chiaki : camps, races, classes Ultimes, combats au tour par tour, boss, voyages en temps réel, Ruines Néo, équipement, forge, procès de classe, missions, équipes, expéditions, réputation, guerre des camps, boss mondial, arène et duels.</li>
-        <li><strong>Chihiro TCG :</strong> 1731 cartes Danganronpa (DR1, DR2 et V3) à collectionner, 7 raretés, boosters quotidiens et étoiles jusqu'à 10 avec <code>/tcg</code>.</li>
+        <li><strong>Chihiro TCG :</strong> 1854 cartes Danganronpa (DR1, DR2, V3 et séries spéciales) à collectionner, 7 raretés, boosters quotidiens et étoiles jusqu'à 10 avec <code>/tcg</code>.</li>
         <li><strong>Marché, mine et passe :</strong> Enchères de cartes, liste de souhaits, mine qui travaille sans vous, passe de combat mensuel et gamepass permanents.</li>
         <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
         <li><strong>Parrainage :</strong> Invitez un ami avec <code>/parrainage</code> : à son niveau 3, vous recevez tous les deux une capsule et des Monocoins.</li>
@@ -632,7 +632,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.51.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.52.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -648,7 +648,7 @@ const legalDocs = {
         <li><strong>Economy & Collecting:</strong> Earn Monocoins, fish unique species in the Lake of Hope (including rare chromatic fish) and try your luck at the MonoMono Machine.</li>
         <li><strong>School Mode:</strong> 10 chapters to build the backup Monokumas, recruit your class and fill report cards.</li>
         <li><strong>Neo World Quest:</strong> An endless RPG inside Chiaki's console: sides, races, Ultimate classes, turn-based fights, bosses, real-time trips, the Neo Ruins, gear, a forge, class trials, missions, teams, expeditions, reputation, a faction war, a world boss, the arena and duels.</li>
-        <li><strong>Chihiro TCG:</strong> 1731 Danganronpa cards (DR1, DR2 and V3) to collect, 7 rarities, daily boosters and up to 10 stars with <code>/tcg</code>.</li>
+        <li><strong>Chihiro TCG:</strong> 1854 Danganronpa cards (DR1, DR2, V3 and special series) to collect, 7 rarities, daily boosters and up to 10 stars with <code>/tcg</code>.</li>
         <li><strong>Market, mine and pass:</strong> Card auctions, a wishlist, a mine that works without you, a monthly battle pass and permanent gamepasses.</li>
         <li><strong>Progression:</strong> Levels, XP, titles, prestige, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
         <li><strong>Referral:</strong> Invite a friend with <code>/referral</code>: when they reach level 3, you both get a capsule and Monocoins.</li>
@@ -672,7 +672,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.51.0 EN LIGNE", en: "ALTER EGO v2.51.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.52.0 EN LIGNE", en: "ALTER EGO v2.52.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
@@ -695,7 +695,7 @@ const i18nTexts = {
   "feat6_title": { fr: "Mode École", en: "School Mode" },
   "feat6_desc": { fr: "10 chapitres pour reconstruire les Monokuma de secours, recruter toute la classe et remplir les bulletins.", en: "10 chapters to rebuild the backup Monokumas, recruit the whole class and fill report cards." },
   "feat7_title": { fr: "Chihiro TCG", en: "Chihiro TCG" },
-  "feat7_desc": { fr: "1731 cartes Danganronpa (DR1, DR2 et V3) à collectionner avec /tcg : boosters quotidiens, 7 raretés, étoiles et un index mondial.", en: "1731 Danganronpa cards (DR1, DR2 and V3) to collect with /tcg: daily boosters, 7 rarities, stars and a worldwide index." },
+  "feat7_desc": { fr: "1854 cartes Danganronpa (DR1, DR2, V3 et séries spéciales) à collectionner avec /tcg : boosters quotidiens, 7 raretés, étoiles et un index mondial.", en: "1854 Danganronpa cards (DR1, DR2, V3 and special series) to collect with /tcg: daily boosters, 7 rarities, stars and a worldwide index." },
   "feat8_title": { fr: "Marché, Mine & Passe", en: "Market, Mine & Pass" },
   "feat8_desc": { fr: "Enchères de cartes, liste de souhaits, mine qui travaille sans toi, passe de combat mensuel et gamepass permanents.", en: "Card auctions, a wishlist, a mine that works without you, a monthly battle pass and permanent gamepasses." },
   "gallery_label": { fr: "Galerie d'écrans du bot", en: "Bot screenshot gallery" },
