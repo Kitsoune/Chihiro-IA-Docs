@@ -95,8 +95,8 @@ const commandsData = [
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 9 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 10 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle. L'écran annonce les nouveautés pas encore essayées, avec un bouton pour les ouvrir. Le menu « Autres… » propose Tout faire (avec son gamepass), le marché, la liste de souhaits, la mine et le passe de combat.",
-      en: "Opens the interactive e-Handbook dashboard with 9 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 10 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble. The screen announces features you have not tried yet, with a button to open them. The More menu has Do everything (with its gamepass), the market, wishlist, mine and battle pass."
+      fr: "Ouvre l'e-Handbook interactif avec les 9 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 15 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle. L'écran annonce les nouveautés pas encore essayées, avec un bouton pour les ouvrir. Le menu « Autres… » propose Tout faire (avec son gamepass), le marché, la liste de souhaits, la mine et le passe de combat.",
+      en: "Opens the interactive e-Handbook dashboard with 9 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 15 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble. The screen announces features you have not tried yet, with a button to open them. The More menu has Do everything (with its gamepass), the market, wishlist, mine and battle pass."
     }
   },
   {
@@ -231,8 +231,8 @@ const commandsData = [
     name: { fr: "/roue", en: "/wheel" },
     category: "progression",
     desc: {
-      fr: "Tourne gratuitement la roue de Monokuma une fois par jour. Ses cases changent chaque jour : jackpot de 500 Monocoins, mais aussi pertes de Monocoins, d'Espoir ou de Faim. Les vraies chances sont affichées à côté de la roue, sur la même image. Des cases donnent aussi des Chiboosters.",
-      en: "Spin Monokuma's wheel for free once a day. Its slots change daily: a 500 Monocoins jackpot, but also Monocoins, Hope or Hunger losses. The real odds are shown next to the wheel, in the same picture."
+      fr: "Tourne gratuitement la roue de Monokuma une fois par jour. Ses cases changent chaque jour : jackpot de 750 Monocoins, mais aussi pertes de Monocoins, d'Espoir ou de Faim. Les vraies chances sont affichées à côté de la roue, sur la même image. Des cases donnent aussi des Chiboosters.",
+      en: "Spin Monokuma's wheel for free once a day. Its slots change daily: a 750 Monocoins jackpot, but also Monocoins, Hope or Hunger losses. The real odds are shown next to the wheel, in the same picture."
     }
   },
   {
@@ -279,8 +279,8 @@ const commandsData = [
     name: { fr: "/quotidien", en: "/daily" },
     category: "economy",
     desc: {
-      fr: "Récompense quotidienne avec calendrier de 7 jours, bonus et gels de série. Les séries de 7, 30 et 100 jours débloquent des titres. Elle donne aussi des Chiboosters.",
-      en: "Daily reward with a 7-day calendar, streak bonuses and streak freezes. Streaks of 7, 30 and 100 days unlock titles."
+      fr: "Récompense quotidienne avec calendrier de 7 jours, bonus et gels de série. Les séries de 7, 30 et 100 jours débloquent des titres. Elle donne aussi des Chiboosters. Elle revient chaque jour à minuit (UTC).",
+      en: "Daily reward with a 7-day calendar, streak bonuses and streak freezes. Streaks of 7, 30 and 100 days unlock titles. It comes back every day at midnight (UTC)."
     }
   },
   {
@@ -303,8 +303,8 @@ const commandsData = [
     name: { fr: "/minijeu slots", en: "/game slots" },
     category: "games",
     desc: {
-      fr: "MonoMono Slots : 5 rouleaux et 5 lignes. Mise de 10 à 70 ou de 100 à 700 Monocoins. Monokuma 7 (jusqu'à ×1000 par ligne), Monokubs et jokers ; chaque ligne paie sur un cinquième de la mise. 3 symboles BONUS offrent 5 tours gratuits. Aucun XP ni perte d'Espoir, mais les tours comptent pour les quêtes quotidiennes. Monocoins virtuels uniquement. Aussi dans le menu des mini-jeux de /chihiro.",
-      en: "MonoMono Slots: 5 reels and 5 lines. Bet 10 to 70 or 100 to 700 Monocoins. Monokuma 7s (up to ×1000 per line), Monokubs and wilds; each line pays on a fifth of the bet. 3 BONUS symbols give 5 free spins. No XP and no Hope loss, but spins count for daily quests. Virtual Monocoins only. Also in the mini-game menu in /chihiro."
+      fr: "MonoMono Slots : 5 rouleaux, 9 lignes et les colonnes. 3 symboles identiques suffisent, depuis la gauche ou en colonne (Monokuma 7 jusqu'à ×40 la mise). 3 Machines MonoMono offrent 5 tours gratuits, et trois jauges se remplissent avec des jetons vert, bleu et rouge : 5 tours gratuits, 5 tours avec un rouleau joker, ou 5 tours à gains multipliés par 2 à 5. Mise de 10 à 70 ou de 100 à 700 Monocoins. Aucun XP ni perte d'Espoir, mais les tours comptent pour les quêtes quotidiennes. Monocoins virtuels uniquement. Aussi dans le menu des mini-jeux de /chihiro.",
+      en: "MonoMono Slots: 5 reels, 9 lines plus columns. 3 matching symbols are enough, from the left or in a column (Monokuma 7s pay up to ×40 your bet). 3 MonoMono Machines give 5 free spins, and green, blue and red tokens fill three gauges: 5 free spins, 5 free spins with a joker reel, or 5 free spins with wins multiplied by 2 to 5. Bet 10 to 70 or 100 to 700 Monocoins. No XP and no Hope loss, but spins count for daily quests. Virtual Monocoins only. Also in the mini-game menu in /chihiro."
     }
   },
   {
@@ -351,16 +351,16 @@ const commandsData = [
     name: { fr: "/voter", en: "/vote" },
     category: "economy",
     desc: {
-      fr: "Vote pour Chihiro sur top.gg toutes les 12 h : chaque vote rapporte 1 jeton de capsule et 50 Monocoins, le double le week-end. Chaque vote donne aussi 5 Chiboosters.",
-      en: "Vote for Chihiro on top.gg every 12 hours: each vote gives 1 capsule token and 50 Monocoins, doubled on weekends."
+      fr: "Vote pour Chihiro sur top.gg toutes les 12 h : chaque vote rapporte 1 jeton de capsule et 75 Monocoins, le double le week-end. Chaque vote donne aussi 5 Chiboosters.",
+      en: "Vote for Chihiro on top.gg every 12 hours: each vote gives 1 capsule token and 75 Monocoins, doubled on weekends."
     }
   },
   {
     name: { fr: "/parrainage", en: "/referral" },
     category: "progression",
     desc: {
-      fr: "Parraine un ami : le panneau donne un bouton pour inviter Chihiro et un message à lui envoyer. Dans ses 7 premiers jours (avant le niveau 3), ton ami te choisit avec l'option parrain. À son niveau 3, vous recevez tous les deux 1 capsule et 150 Monocoins par courrier. Titre « Ultime Recruteur » à 3 filleuls, 5 récompenses de parrain par semaine au plus, compte Discord d'au moins 30 jours. Si vous avez un héros Neo World Quest du même camp, ton filleul est invité dans ton équipe.",
-      en: "Invite a friend: the panel has an Invite Chihiro button and a message to send. In their first 7 days (before level 3), your friend picks you with the sponsor option. At their level 3, you both get 1 capsule and 150 Monocoins by mail. \"Ultimate Recruiter\" title at 3 friends, at most 5 sponsor rewards a week, Discord account at least 30 days old. If you both have a Neo World Quest hero on the same side, your friend is invited to your team."
+      fr: "Parraine un ami : le panneau donne un bouton pour inviter Chihiro et un message à lui envoyer. Dans ses 7 premiers jours (avant le niveau 3), ton ami te choisit avec l'option parrain. À son niveau 3, vous recevez tous les deux 1 capsule et 225 Monocoins par courrier. Titre « Ultime Recruteur » à 3 filleuls, 5 récompenses de parrain par semaine au plus, compte Discord d'au moins 30 jours. Si vous avez un héros Neo World Quest du même camp, ton filleul est invité dans ton équipe.",
+      en: "Invite a friend: the panel has an Invite Chihiro button and a message to send. In their first 7 days (before level 3), your friend picks you with the sponsor option. At their level 3, you both get 1 capsule and 225 Monocoins by mail. \"Ultimate Recruiter\" title at 3 friends, at most 5 sponsor rewards a week, Discord account at least 30 days old. If you both have a Neo World Quest hero on the same side, your friend is invited to your team."
     }
   },
   {
@@ -375,8 +375,8 @@ const commandsData = [
     name: { fr: "/classement", en: "/leaderboard" },
     category: "progression",
     desc: {
-      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure, Cartes) puis un des 33 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global. Les pseudos VIP sont dorés.",
-      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure, Cards) then one of 33 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking. VIP names are shown in gold."
+      fr: "Écran de classement avec podium, avatars et titres, ta position même hors du top 10 et plusieurs pages. Choisis une famille (Progression, Mini-jeux, Pêche, Chihiro, Mode École, Aventure, Cartes, Blackjack) puis un des 36 classements, au global ou seulement entre les membres de ton serveur. L'XP de la semaine est récompensée chaque lundi au classement global. Les pseudos VIP sont dorés.",
+      en: "Ranking screen with a podium, avatars and titles, your own position even outside the top 10 and several pages. Pick a family (Progression, Mini-games, Fishing, Chihiro, School Mode, Adventure, Cards, Blackjack) then one of 36 rankings, globally or only among the members of your server. Weekly XP is rewarded every Monday on the global ranking. VIP names are shown in gold."
     }
   },
   {
@@ -423,8 +423,8 @@ const commandsData = [
     name: { fr: "/mine", en: "/mine" },
     category: "economy",
     desc: {
-      fr: "Alter Ego mine des Monocoins pendant ton absence (8 heures de stock). Améliore la mine jusqu'au niveau 10. Avec le gamepass Auto-Pêche, ses filets attrapent aussi des poissons.",
-      en: "Alter Ego mines Monocoins while you are away (8 hours of storage). Upgrade the mine up to level 10. With the Auto Fish gamepass, its nets catch fish too."
+      fr: "Alter Ego mine des Monocoins pendant ton absence (8 heures de stock). Améliore la mine jusqu'au niveau 10, sans perdre le stock. Avec le gamepass Auto-Pêche, ses filets attrapent aussi des poissons.",
+      en: "Alter Ego mines Monocoins while you are away (8 hours of storage). Upgrade the mine up to level 10 and keep the stored coins. With the Auto Fish gamepass, its nets catch fish too."
     }
   },
   {
@@ -515,7 +515,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 12 décembre 2026 (Version 2.49.0)</em></p>
+      <p><em>Dernière mise à jour : 13 décembre 2026 (Version 2.50.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -528,7 +528,7 @@ const legalDocs = {
         <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
         <li><strong>Statut VIP :</strong> Si vous l'achetez ou que le développeur vous l'accorde, la date de fin du statut et les semaines déjà payées.</li>
         <li><strong>Marché, mine et passe :</strong> Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le niveau et la dernière récolte de votre mine, la dernière intervention de l'Ange Gardien, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.</li>
-        <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge et scores hebdomadaires.</li>
+        <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge, scores hebdomadaires, et les jauges et tours bonus des MonoMono Slots.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
         <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
         <li><strong>Personnes dont vous parlez à Chihiro (mémoire commune) :</strong> Quand vous taguez quelqu'un en lui parlant, y compris en MP, le bot peut enregistrer l'identifiant et le pseudo de la personne, un court extrait de votre message, votre identifiant et la date. L'extrait peut inclure votre message précédent si Chihiro vous avait posé une question. <strong>Le pseudo de la personne et ces extraits sont communs à tous les joueurs, sur tous les serveurs et en MP</strong> : ils peuvent apparaître dans les réponses de Chihiro à d'autres personnes. Votre identifiant n'est pas transmis à l'IA avec ces notes. Les messages contenant un point d'interrogation ne sont pas enregistrés dans cette mémoire. Des filtres automatiques écartent aussi les liens, adresses e-mail, numéros de téléphone et contenus inappropriés, sans garantie d'efficacité totale. Le bot garde au maximum 6 extraits par personne et 30 par auteur. Chaque extrait n'est plus utilisé 90 jours après son enregistrement, puis est supprimé automatiquement. Le développeur peut aussi créer une fiche sur une personne, sans durée limitée. Les notes privées créées avec la version 2.21.0 ne sont ni partagées ni utilisées. Elles sont supprimées automatiquement 90 jours après leur dernière mise à jour.</li>
@@ -557,7 +557,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 12, 2026 (Version 2.49.0)</em></p>
+      <p><em>Last Updated: December 13, 2026 (Version 2.50.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -570,7 +570,7 @@ const legalDocs = {
         <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
         <li><strong>VIP status:</strong> If you buy it or the developer grants it, its end date and the weeks already paid out.</li>
         <li><strong>Market, mine and pass:</strong> The cards you auction, prices, bids and purchases (other players see your seller name), your mine level and last collection, the last time your Guardian Angel saved you, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.</li>
-        <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns and weekly scores.</li>
+        <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns, weekly scores and your MonoMono Slots gauges and bonus spins.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
         <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
         <li><strong>People you tell Chihiro about (shared memory):</strong> When you tag someone while talking to him, including in DMs, the bot may store the person's ID and name, a short excerpt of your message, your ID and the date. The excerpt may include your previous message if Chihiro had asked you a question. <strong>The person's name and these excerpts are shared across all players, in every server and DM</strong>: they may appear in Chihiro's replies to other people. Your ID is not sent to the AI with these notes. Messages containing a question mark are not saved in this memory. Automatic filters also reject links, email addresses, phone numbers and inappropriate content, with no guarantee of complete effectiveness. The bot keeps up to 6 excerpts per person and 30 per author. Each excerpt stops being used 90 days after it is saved, then is deleted automatically. The developer can also create a profile about a person, with no time limit. Private notes created with version 2.21.0 are neither shared nor used. They are deleted automatically 90 days after their last update.</li>
@@ -600,7 +600,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.49.1</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.50.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -628,7 +628,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.49.1</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.50.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -668,7 +668,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.49.1 EN LIGNE", en: "ALTER EGO v2.49.1 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.50.0 EN LIGNE", en: "ALTER EGO v2.50.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
