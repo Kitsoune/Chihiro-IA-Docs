@@ -103,8 +103,8 @@ const commandsData = [
     name: { fr: "/ecole", en: "/school" },
     category: "tamagotchi",
     desc: {
-      fr: "Le Mode École, chapitre par chapitre : chaque chapitre demande des pièces pour construire un Monokuma de secours, avec la salle où les trouver. 3 élèves au départ, les autres rejoignent la classe en finissant les chapitres (les joueurs existants gardent tout). « Envoyer l'équipe » choisit les salles ; récoltes de 2 h (5 minutes au début), ménage en 1 h. Atelier après le chapitre 1, voyages et bulletins après le chapitre 2. Sous 25 % de propreté, Monokuma confisque la moitié des récoltes.",
-      en: "School Mode, chapter by chapter: each chapter asks for parts to build a backup Monokuma and shows the room for each one. 3 students at first, the others join as you finish chapters (existing players keep everything). \"Send the team\" picks the rooms; runs take 2 hours (5 minutes at first), cleaning 1 hour. Workshop after chapter 1, trips and report cards after chapter 2. Below 25% cleanliness Monokuma confiscates half of every haul."
+      fr: "Le Mode École, chapitre par chapitre : chaque chapitre demande des pièces pour construire un Monokuma de secours, avec la salle où les trouver. 3 élèves au départ, les autres rejoignent la classe en finissant les chapitres (les joueurs existants gardent tout). « Envoyer l'équipe » choisit les salles ; récoltes de 2 h (5 minutes au début), ménage en 1 h. Atelier après le chapitre 1. Après le chapitre 2, temps libres et bulletins : 3 par jour (2 de plus avec des tickets), devine avec son indice où l'élève veut aller et offre-lui un cadeau (3 préférés à découvrir) ; à 3, 6 et 10 cœurs il devient meilleur à l'école. Chaque objet a son icône dans l'inventaire de l'école. Sous 25 % de propreté, Monokuma confisque la moitié des récoltes.",
+      en: "School Mode, chapter by chapter: each chapter asks for parts to build a backup Monokuma and shows the room for each one. 3 students at first, the others join as you finish chapters (existing players keep everything). \"Send the team\" picks the rooms; runs take 2 hours (5 minutes at first), cleaning 1 hour. Workshop after chapter 1. After chapter 2, free time and report cards: 3 a day (2 more with tickets), guess from their hint where the classmate wants to go and give them a present (3 favourites to discover); at 3, 6 and 10 hearts they get better at school work. Every item has its own icon in the school inventory. Below 25% cleanliness Monokuma confiscates half of every haul."
     }
   },
   {
@@ -343,8 +343,8 @@ const commandsData = [
     name: { fr: "/rappel", en: "/reminder" },
     category: "tamagotchi",
     desc: {
-      fr: "Active ou coupe les rappels dans le salon : Chihiro te mentionne quand il a faim, perd espoir ou que sa chambre est sale, au plus une fois toutes les 12 h. Jamais en MP, seulement sur un serveur où le bot est installé.",
-      en: "Turns channel reminders on or off: Chihiro mentions you when hungry, losing hope or when the room is dirty, at most once every 12 hours. Never in DMs, only in servers where the bot is installed."
+      fr: "Active ou coupe les rappels dans le salon : Chihiro te mentionne quand il a faim, perd espoir ou que sa chambre est sale (au plus une fois toutes les 12 h), et quand tu peux revoter sur top.gg. Jamais en MP, seulement sur un serveur où le bot est installé.",
+      en: "Turns channel reminders on or off: Chihiro mentions you when hungry, losing hope or when the room is dirty (at most once every 12 hours), and when you can vote again on top.gg. Never in DMs, only in servers where the bot is installed."
     }
   },
   {
@@ -423,8 +423,8 @@ const commandsData = [
     name: { fr: "/mine", en: "/mine" },
     category: "economy",
     desc: {
-      fr: "Alter Ego mine des Monocoins pendant ton absence (8 heures de stock). Améliore la mine jusqu'au niveau 10, sans perdre le stock. Avec le gamepass Auto-Pêche, ses filets attrapent aussi des poissons.",
-      en: "Alter Ego mines Monocoins while you are away (8 hours of storage). Upgrade the mine up to level 10 and keep the stored coins. With the Auto Fish gamepass, its nets catch fish too."
+      fr: "Alter Ego mine des Monocoins pendant ton absence (8 heures de stock). Améliore la mine jusqu'au niveau 30 sans perdre le stock : chaque niveau ajoute une machine à la salle, et les niveaux 11 et 21 ouvrent une nouvelle salle. Avec le gamepass Auto-Pêche, ses filets attrapent aussi des poissons.",
+      en: "Alter Ego mines Monocoins while you are away (8 hours of storage). Upgrade the mine up to level 30 and keep the stored coins: every level adds a machine to the room, and levels 11 and 21 open a new room. With the Auto Fish gamepass, its nets catch fish too."
     }
   },
   {
@@ -515,14 +515,14 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 13 décembre 2026 (Version 2.52.0)</em></p>
+      <p><em>Dernière mise à jour : 14 décembre 2026 (Version 2.53.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
       <ul>
         <li><strong>Identifiant Discord :</strong> Votre identifiant numérique Discord (User ID) est utilisé comme clé unique pour lier vos sauvegardes de jeu.</li>
         <li><strong>État du Tamagotchi :</strong> Vos jauges d'Espoir, de Faim et de Désespoir, la propreté de la chambre (nombre de cacas et compteur de pas), votre solde de Monocoins, le statut d'activité (éveillé / endormi) et votre inventaire.</li>
-        <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage et les cœurs des bulletins.</li>
+        <li><strong>Mode École :</strong> Les élèves de votre classe, leur énergie et leurs tâches, les chapitres terminés, les matériaux, outils et objets fabriqués, la propreté de l'école, les Monokuma de secours construits, les tickets de voyage, les temps libres du jour, les cadeaux préférés découverts et les cœurs des bulletins.</li>
         <li><strong>Neo World Quest :</strong> Votre personnage (camp, race, sexe, classe, niveau, statistiques), ses objets et ses octets, sa zone et ses voyages, sa progression dans les chapitres, son équipement et ses niveaux de forge, ses missions du jour, ses trophées d'arène, ses points de guerre des camps, ses dégâts contre le boss mondial, sa réputation, ses techniques, ses expéditions, son équipe, ses invitations, les renforts demandés, ses victoires de la semaine, la date de votre dernière partie, et votre choix de recevoir ou non un message privé à l'arrivée et au retour d'une expédition. Les classements, le boss mondial, l'arène, les duels et les équipes montrent aux autres joueurs votre pseudo, votre personnage et ses résultats. Vos coéquipiers voient aussi si vous avez joué ces dernières 24 heures, et une invitation d'équipe est publiée dans le salon où elle est envoyée.</li>
         <li><strong>Cartes (Chihiro TCG) :</strong> Les cartes que vous possédez, leur nombre et leurs étoiles, vos boosters en stock et achetés, le nombre de boosters ouverts et vos compteurs de victoires et de garantie. Le nombre total d'exemplaires de chaque carte est affiché à tous, sans lien avec votre identité. Votre carte favorite. Votre profil (/profile) et votre classeur (/tcg collection), que les autres joueurs peuvent ouvrir, montrent votre collection, votre carte favorite et vos cartes les plus rares ; les classements Cartes montrent votre pseudo et vos totaux. Les boosters ouverts et les cartes rares tirées sont notés dans un journal privé réservé au développeur. Votre liste de souhaits (visible par le joueur avec qui vous échangez) et votre choix de recevoir ou non un message privé quand le booster du jour est prêt.</li>
         <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
@@ -559,14 +559,14 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 13, 2026 (Version 2.52.0)</em></p>
+      <p><em>Last Updated: December 14, 2026 (Version 2.53.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
       <ul>
         <li><strong>Discord User ID:</strong> Your numerical Discord ID is used as a unique primary key to bind your game saves.</li>
         <li><strong>Tamagotchi State:</strong> Your Hope, Hunger & Despair gauges, room cleanliness (poop count and step counter), Monocoins balance, activity status (awake / asleep), and inventory items.</li>
-        <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets and report card hearts.</li>
+        <li><strong>School Mode:</strong> The students of your class, their energy and tasks, finished chapters, gathered materials, tools and crafted items, the school's cleanliness, the Monokuma backups you built, Trip Tickets, today's free time, the favourite presents you discovered and report card hearts.</li>
         <li><strong>Neo World Quest:</strong> Your character (side, race, sex, class, level, stats), its items and bytes, its zone and trips, its chapter progress, its gear and forge levels, daily missions, arena trophies, faction war points, world boss damage, reputation, techniques, expeditions, team, invitations, backup calls, weekly wins, the date you last played, and whether you want a direct message on arrival and when an expedition returns. Rankings, the world boss, the arena, duels and teams show other players your username, your character and its results. Your teammates also see whether you played in the last 24 hours, and a team invitation is posted in the channel where it is sent.</li>
         <li><strong>Cards (Chihiro TCG):</strong> The cards you own, their number and stars, your boosters in stock and bought, how many boosters you opened, and your win and guarantee counters. The total number of copies of each card is shown to everyone, without any link to you. Your favourite card. Your profile (/profile) and your binder (/tcg collection), which other players can open, show your collection, your favourite card and your rarest cards; the Cards leaderboards show your name and totals. Boosters opened and rare cards drawn are written to a private log only the developer can see. Your wishlist (visible to the player you are trading with) and whether you want a direct message when your daily booster is ready.</li>
         <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
@@ -604,7 +604,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.52.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.53.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -632,7 +632,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.52.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.53.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -672,7 +672,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.52.0 EN LIGNE", en: "ALTER EGO v2.52.0 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.53.0 EN LIGNE", en: "ALTER EGO v2.53.0 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
