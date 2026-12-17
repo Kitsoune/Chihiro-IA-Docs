@@ -404,11 +404,11 @@ const commandsData = [
     }
   },
   {
-    name: { fr: "/marche", en: "/market" },
-    category: "economy",
+    name: { fr: "/tcg marche", en: "/tcg market" },
+    category: "games",
     desc: {
-      fr: "Enchères de cartes entre joueurs : mets une carte en vente 1, 6 ou 24 heures avec un prix de départ et un achat immédiat, ou enchéris sur celles des autres. Une enchère dans les 2 dernières minutes prolonge la vente, et 10 % de taxe est prélevée sur les ventes.",
-      en: "Card auctions between players: put a card on sale for 1, 6 or 24 hours with a starting price and a buy-now price, or bid on other players' cards. A bid in the last 2 minutes extends the sale, and sales pay a 10% tax."
+      fr: "Enchères de cartes entre joueurs, dans le groupe /tcg : mets une carte en vente 1, 6 ou 24 heures avec un prix de départ et un achat immédiat, ou enchéris sur celles des autres. Chaque annonce indique si tu possèdes déjà la carte et à combien d'étoiles. Une enchère dans les 2 dernières minutes prolonge la vente, et 10 % de taxe est prélevée sur les ventes. Quand une de tes cartes est vendue (aux enchères ou en achat immédiat) ou revient invendue, un encadré te le dit sur /chihiro, en plus du courrier.",
+      en: "Card auctions between players, inside the /tcg group: put a card on sale for 1, 6 or 24 hours with a starting price and a buy-now price, or bid on other players' cards. Each listing says whether you already own the card and at how many stars. A bid in the last 2 minutes extends the sale, and sales pay a 10% tax. When one of your cards sells (at auction or by buy-now) or comes back unsold, a box tells you on /chihiro, on top of the mail."
     }
   },
   {
@@ -515,7 +515,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 14 décembre 2026 (Version 2.53.4)</em></p>
+      <p><em>Dernière mise à jour : 17 décembre 2026 (Version 2.53.4)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -528,7 +528,7 @@ const legalDocs = {
         <li><strong>Parrainage :</strong> Si vous choisissez un parrain avec <code>/parrainage</code>, l'identifiant Discord de votre parrain, la date de ce lien et la date de la récompense. La date de création de votre compte Discord, déduite de votre identifiant, est vérifiée à ce moment sans être enregistrée. Votre parrain voit votre mention et votre niveau dans son panneau tant que vous n'avez pas atteint le niveau 3.</li>
         <li><strong>Statut VIP :</strong> Si vous l'achetez ou que le développeur vous l'accorde, la date de fin du statut et les semaines déjà payées.</li>
         <li><strong>Votes top.gg :</strong> Si vous utilisez <code>/voter</code>, la date du dernier vote récompensé et le nombre de votes récompensés.</li>
-        <li><strong>Marché, mine et passe :</strong> Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le niveau et la dernière récolte de votre mine, la dernière intervention de l'Ange Gardien, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.</li>
+        <li><strong>Marché, mine et passe :</strong> Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le résultat de vos ventes (vendue ou invendue) tant que vous ne l'avez pas vu dans /chihiro, le niveau et la dernière récolte de votre mine, la dernière intervention de l'Ange Gardien, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge, scores hebdomadaires, et les jauges et tours bonus des MonoMono Slots.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
         <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
@@ -559,7 +559,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 14, 2026 (Version 2.53.4)</em></p>
+      <p><em>Last Updated: December 17, 2026 (Version 2.53.4)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -572,7 +572,7 @@ const legalDocs = {
         <li><strong>Referral:</strong> If you pick a sponsor with <code>/referral</code>, your sponsor's Discord ID, the date of this link and the date of the reward. The creation date of your Discord account, read from your ID, is checked at that moment and not stored. Your sponsor sees your mention and your level in their panel until you reach level 3.</li>
         <li><strong>VIP status:</strong> If you buy it or the developer grants it, its end date and the weeks already paid out.</li>
         <li><strong>top.gg votes:</strong> If you use <code>/vote</code>, the date of your last rewarded vote and your number of rewarded votes.</li>
-        <li><strong>Market, mine and pass:</strong> The cards you auction, prices, bids and purchases (other players see your seller name), your mine level and last collection, the last time your Guardian Angel saved you, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.</li>
+        <li><strong>Market, mine and pass:</strong> The cards you auction, prices, bids and purchases (other players see your seller name), the result of your sales (sold or unsold) until you have seen it in /chihiro, your mine level and last collection, the last time your Guardian Angel saved you, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns, weekly scores and your MonoMono Slots gauges and bonus spins.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
         <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
