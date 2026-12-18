@@ -119,8 +119,8 @@ const commandsData = [
     name: { fr: "/profil", en: "/profile" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant, écran de statistiques, bilan des mini-jeux, mur des 175 succès, tes cartes et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (à vie dans la boutique) ont un badge, des boosters en plus, un salaire en Monocoins chaque semaine et l'entrée des mini-jeux gratuite.",
-      en: "Opens your illustrated student file: ID card, stats screen, mini-game records, wall of 175 achievements, your cards and fish collection by rarity. Change your banner, colour and title from it. VIP players (for life in the shop) get a badge, extra boosters, a weekly Monocoin salary and free mini-game entry."
+      fr: "Ouvre ton dossier d'élève en images : carte d'étudiant (avec ton niveau et ta barre d'XP), écran de statistiques, bilan des mini-jeux, mur des 175 succès, tes cartes et collection de poissons par rareté. Modifie ta bannière, ta couleur et ton titre depuis le dossier. Les joueurs VIP (à vie dans la boutique) ont un badge, des boosters en plus, un salaire en Monocoins chaque semaine et l'entrée des mini-jeux gratuite.",
+      en: "Opens your illustrated student file: ID card (with your level and XP bar), stats screen, mini-game records, wall of 175 achievements, your cards and fish collection by rarity. Change your banner, colour and title from it. VIP players (for life in the shop) get a badge, extra boosters, a weekly Monocoin salary and free mini-game entry."
     }
   },
   {
@@ -175,8 +175,8 @@ const commandsData = [
     name: { fr: "/inventaire", en: "/inventory" },
     category: "economy",
     desc: {
-      fr: "Ouvre ton inventaire illustré, avec des onglets Nourriture, Objets et Poissons : images, quantités, rareté et effets de chaque article, un menu de tri et un bouton pour nourrir Chihiro ou lui offrir un objet. Deux autres onglets montrent tes gamepass et tes thèmes.",
-      en: "Opens your illustrated inventory, with Food, Objects and Fish tabs: pictures, quantities, rarity and each item's effects, a sorting menu and a button to feed Chihiro or give him an object. Two more tabs show your gamepasses and themes."
+      fr: "Ouvre ton inventaire illustré, avec des onglets Nourriture, Objets et Poissons : images, quantités, rareté et effets de chaque article, un menu de tri et un bouton pour nourrir Chihiro ou lui offrir un objet. Dans l'onglet Poissons, vends un poisson ou toute une pile contre des Monocoins, donne-en un à manger à Chihiro, ou échange une pile contre des Chiboosters (plus le poisson est rare, moins il en faut : 20 communs, 8 rares, 3 épiques ou 1 légendaire). Les poissons chromatiques et ton plus gros et ton plus lourd de chaque espèce sont toujours gardés. Deux autres onglets montrent tes gamepass et tes thèmes.",
+      en: "Opens your illustrated inventory, with Food, Objects and Fish tabs: pictures, quantities, rarity and each item's effects, a sorting menu and a button to feed Chihiro or give him an object. In the Fish tab, sell a fish or a whole pile for Monocoins, feed one to Chihiro, or trade a pile for Chiboosters (the rarer the fish, the fewer you need: 20 common, 8 rare, 3 epic or 1 legendary). Chromatic fish and your biggest and heaviest fish of each species are always kept. Two more tabs show your gamepasses and themes."
     }
   },
   {
@@ -515,7 +515,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 17 décembre 2026 (Version 2.53.4)</em></p>
+      <p><em>Dernière mise à jour : 17 décembre 2026 (Version 2.53.5)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -559,7 +559,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 17, 2026 (Version 2.53.4)</em></p>
+      <p><em>Last Updated: December 17, 2026 (Version 2.53.5)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -604,7 +604,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.53.4</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v2.53.5</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -632,7 +632,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.53.4</h1>
+      <h1>Official Documentation · Chihiro [AI] v2.53.5</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -672,7 +672,7 @@ const i18nTexts = {
   "nav_support": { fr: "Support Discord", en: "Support Server" },
   "dock_features": { fr: "Fonctions", en: "Features" },
   "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.53.4 EN LIGNE", en: "ALTER EGO v2.53.4 ONLINE" },
+  "hero_tag": { fr: "ALTER EGO v2.53.5 EN LIGNE", en: "ALTER EGO v2.53.5 ONLINE" },
   "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
   "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
   "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
