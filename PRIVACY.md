@@ -1,6 +1,6 @@
 # 🇫🇷 Politique de Confidentialité · Chihiro [AI]
 
-_Dernière mise à jour : 17 décembre 2026_
+_Dernière mise à jour : 19 décembre 2026_
 
 ## Quelles données collectons-nous ?
 
@@ -15,6 +15,8 @@ Chihiro \[AI] est un bot persistant. Pour fonctionner, il a besoin de sauvegarde
 - **Statut VIP :** Si vous l'achetez ou que le développeur vous l'accorde, la date de fin du statut et les semaines déjà payées.
 - **Votes top.gg :** Si vous utilisez `/voter`, la date du dernier vote récompensé et le nombre de votes récompensés.
 - **Marché, mine et passe :** Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le résultat de vos ventes (vendue ou invendue) tant que vous ne l'avez pas vu dans /chihiro, le niveau et la dernière récolte de votre mine, la dernière intervention de l'Ange Gardien, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.
+- **Duels de cartes :** Votre classe de duel, votre étage dans la Tour du Désespoir, vos trophées et votre ligue du mois, vos victoires et défaites, vos essais à l'énigme du jour et si vous avez fini le duel guidé. Le classement des duels montre votre pseudo, votre avatar et vos trophées aux joueurs.
+- **Chambre, meubles et événements :** Les meubles que vous possédez, leur disposition, vos pièces, la pièce affichée, le niveau de votre coffre-fort et les Monocoins qu'il garde après un Game Over, vos talents de prestige, et les cadeaux d'événements déjà reçus.
 - **Données de Progression :** Vos statistiques à long terme, comme le nombre de morts de Chihiro, votre maximum de Monocoins, et vos scores (parties jouées/gagnées) dans les mini-jeux, ainsi que les jauges et tours bonus des MonoMono Slots.
 - **Données de Courrier :** Le contenu des messages, les sujets, et les informations sur les pièces jointes (objets/Monocoins) que vous envoyez via la commande `/mail write`. Les notes de mise à jour du bot sont aussi déposées dans votre boîte `/mail` (jamais en message privé Discord).
 - **Données d'Utilisation :** Le bot envoie des logs dans des salons Discord privés, visibles uniquement par les administrateurs du serveur support. Ils servent à la modération et à corriger les problèmes. Ils peuvent inclure votre identifiant, votre pseudo, votre avatar, les commandes utilisées et leurs options, le serveur et le salon, les discussions avec Chihiro, les mails (objet, texte, destinataire et pièces jointes), les achats, échanges et duels, les changements de Monocoins, les votes top.gg récompensés, les nouveaux joueurs, les game over et les erreurs. Les logs indiquent aussi les serveurs que le bot rejoint ou quitte, avec leur nom, leur identifiant, leur nombre de membres et l'identifiant de leur propriétaire. Ils peuvent contenir un lien d'invitation vers un serveur. Les logs déjà envoyés dans ces salons ne sont pas supprimés automatiquement, même si vous supprimez un mail ou effacez une discussion.
@@ -30,7 +32,7 @@ Toutes les données sont stockées dans une base de données locale (`chihiro.db
 
 **Aucune donnée n'est vendue ni louée.** Les données du jeu restent au sein de l'application Chihiro. Les notes de la mémoire commune peuvent apparaître dans les réponses de Chihiro à d'autres personnes, comme expliqué plus haut.
 
-**Discussion avec l'IA :** quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et les informations utiles de la mémoire commune sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Le message et la réponse apparaissent aussi dans les logs privés décrits plus haut. N'envoyez aucune information personnelle à l'IA.
+**Discussion avec l'IA :** quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et les informations utiles de la mémoire commune sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Pour vous aider dans le jeu, le bot y ajoute un résumé de **votre propre** partie, lu au moment de votre message : niveau, prestige et XP, Monocoins, jauges et état de Chihiro, quêtes restantes, nombre de boosters et de cartes, palier du passe. Ce résumé n'est pas conservé, et celui d'un autre joueur n'est jamais ajouté. Le message et la réponse apparaissent aussi dans les logs privés décrits plus haut. N'envoyez aucune information personnelle à l'IA.
 
 **Votes :** quand vous utilisez `/voter` ou son bouton de vérification, votre identifiant Discord est envoyé à top.gg pour savoir si vous avez voté. top.gg renvoie la date du vote, son expiration et son poids (double le week-end). Le vote lui-même se fait sur le site de top.gg, selon sa propre politique de confidentialité.
 
@@ -54,7 +56,7 @@ _En ajoutant et en utilisant le bot Chihiro [AI], vous consentez à la collecte 
 
 # 🇺🇸 Privacy Policy · Chihiro [AI]
 
-_Last Updated: December 17, 2026_
+_Last Updated: December 19, 2026_
 
 ## What data do we collect?
 
@@ -69,6 +71,8 @@ Chihiro [AI] is a persistent bot. To function, it needs to save certain informat
 - **VIP status:** If you buy it or the developer grants it, its end date and the weeks already paid out.
 - **top.gg votes:** If you use `/vote`, the date of your last rewarded vote and your number of rewarded votes.
 - **Market, mine and pass:** The cards you auction, prices, bids and purchases (other players see your seller name), the result of your sales (sold or unsold) until you have seen it in /chihiro, your mine level and last collection, the last time your Guardian Angel saved you, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.
+- **Card duels:** Your duel class, your floor in the Tower of Despair, your trophies and monthly league, your wins and losses, your daily puzzle attempts and whether you finished the guided duel. The duel ranking shows your name, avatar and trophies to players.
+- **Room, furniture and events:** The furniture you own, how it is placed, your rooms, the room on display, your safe's level and the Monocoins it keeps after a Game Over, your prestige talents, and the event gifts you already received.
 - **Progression Data:** Your long-term statistics, such as Chihiro's death count, your maximum Monocoins, and your scores (games played/won) in mini-games, as well as your MonoMono Slots gauges and bonus spins.
 - **Mail Data:** The content of messages, subjects, and information about attachments (items/Monocoins) that you send via the `/mail write` command. The bot's update notes are also placed in your `/mail` box (never sent as Discord direct messages).
 - **Usage Data:** The bot sends logs to private Discord channels that only administrators of the support server can see. They are used for moderation and troubleshooting. They may include your ID, name, avatar, the commands you use and their options, the server and channel, your chats with Chihiro, your mail (subject, text, recipient and attachments), purchases, trades and duels, Monocoin changes, rewarded top.gg votes, new players, game overs and errors. The logs also show when the bot joins or leaves a server, with its name, ID, member count and owner's ID. They may contain an invite link to a server. Logs already sent to these channels are not deleted automatically, even if you delete a mail or clear a chat.
@@ -84,7 +88,7 @@ All data is stored in a local database (`chihiro.db`) located on the private ser
 
 **We never sell or rent your data.** Game data stays within the bot's private ecosystem. Notes from the shared memory may appear in Chihiro's replies to other people, as explained above.
 
-**AI chat:** when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and relevant information from the shared memory are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. The message and the reply also appear in the private logs described above. Do not send any personal information to the AI.
+**AI chat:** when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and relevant information from the shared memory are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. To help you in the game, the bot adds a summary of **your own** progress, read when you send your message: level, prestige and XP, Monocoins, Chihiro's gauges and status, remaining quests, number of boosters and cards, battle pass tier. This summary is not kept, and another player's summary is never added. The message and the reply also appear in the private logs described above. Do not send any personal information to the AI.
 
 **Votes:** when you use `/vote` or its check button, your Discord ID is sent to top.gg to see whether you voted. top.gg returns the vote date, its expiry and its weight (double on weekends). Voting itself happens on the top.gg website, under its own privacy policy.
 
