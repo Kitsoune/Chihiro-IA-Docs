@@ -1,6 +1,6 @@
 let currentLang = 'fr';
 let currentDoc = 'tos';
-let currentCategory = 'all';
+let currentCategory = 'essentials';
 const STATS_GIST_ID = 'fe73718d356174fe65d655e9f85e31a9';
 
 const quotes = {
@@ -95,24 +95,24 @@ const commandsData = [
     name: { fr: "/chihiro", en: "/chihiro" },
     category: "tamagotchi",
     desc: {
-      fr: "Ouvre l'e-Handbook interactif avec les 9 raccourcis rapides (profil, jeux, boutique, etc.). L'onglet mini-jeux montre un aperçu de chaque jeu, de Neo World Quest, de la pêche et du Mode École, avec des flèches, une liste et un bouton Jouer. La chambre se salit quand tu joues : tant qu'il reste des cacas, la jauge de Désespoir monte. Nettoyer arrête la montée, mais seuls certains cadeaux (objets qui ne se mangent pas) retirent des crânes. Nourrir et Offrir un objet sont deux actions séparées. À 10 crânes, Chihiro meurt. Nettoyer rapporte aussi des Monocoins, et tu ne peux nettoyer que s'il y a des cacas et que Chihiro est réveillé. Un Monokuma se cache parfois dans la chambre : trouve le bon côté pour gagner 15 Monocoins (3 par jour, 30 à trouver). Les mini-jeux lancés d'ici s'ouvrent dans le même message, avec un bouton Retour en fin de partie. Les résultats, niveaux et rappels s'affichent en pop-ups directement dans l'image de la chambre, comme dans la pêche et le Game over. Le personnage de ton thème parle à sa façon dans la bulle. L'écran annonce les nouveautés pas encore essayées, avec un bouton pour les ouvrir. Le menu « Autres… » propose Tout faire (avec son gamepass), le marché, la liste de souhaits, la mine et le passe de combat.",
-      en: "Opens the interactive e-Handbook dashboard with 9 quick shortcuts. The mini-games tab shows a preview of every game, Neo World Quest, fishing and School Mode, with arrows, a list and a Play button. The room gets dirty as you play: while poop is left, the Despair gauge rises. Cleaning stops it, but only some gifts (items you can't eat) remove skulls. Feed and Give an object are separate actions. At 10 skulls, Chihiro dies. Cleaning also earns Monocoins, and you can only clean when there is poop and Chihiro is awake. Monokuma sometimes hides in the room: pick the right side to win 15 Monocoins (3 a day, 30 to find). Mini-games started from here open in the same message, with a Back button at the end of the game. Results, level-ups and reminders appear as pop-ups right inside the room picture, and fishing and Game Over work the same way. The character of your theme talks in their own way in the speech bubble. The screen announces features you have not tried yet, with a button to open them. The More menu has Do everything (with its gamepass), the market, wishlist, mine and battle pass."
+      fr: "Ouvre l'e-Handbook : la chambre de Chihiro, ses jauges et 9 raccourcis vers tout le jeu. Nourris-le, offre-lui des cadeaux, fais-le travailler ou dormir. La chambre se salit quand tu joues : nettoie-la, sinon le Désespoir monte, et à 10 crânes Chihiro meurt. Un Monokuma s'y cache parfois : trouve le bon côté pour gagner 15 Monocoins. Le menu « Autres… » mène au marché, à la mine, au passe et au reste.",
+      en: "Opens the e-Handbook: Chihiro's room, his gauges and 9 shortcuts to the whole game. Feed him, give him presents, send him to work or to sleep. The room gets dirty as you play: clean it, or Despair rises, and at 10 skulls Chihiro dies. Monokuma sometimes hides there: pick the right side to win 15 Monocoins. The More menu leads to the market, mine, pass and the rest."
     }
   },
   {
     name: { fr: "/ecole", en: "/school" },
     category: "tamagotchi",
     desc: {
-      fr: "Le Mode École, chapitre par chapitre : chaque chapitre demande des pièces pour construire un Monokuma de secours, avec la salle où les trouver. 3 élèves au départ, les autres rejoignent la classe en finissant les chapitres (les joueurs existants gardent tout). « Envoyer l'équipe » choisit les salles ; récoltes de 2 h (5 minutes au début), ménage en 1 h. Atelier après le chapitre 1. Après le chapitre 2, temps libres et bulletins : 3 par jour (2 de plus avec des tickets), devine avec son indice où l'élève veut aller et offre-lui un cadeau (3 préférés à découvrir) ; à 3, 6 et 10 cœurs il devient meilleur à l'école. Chaque objet a son icône dans l'inventaire de l'école. Sous 25 % de propreté, Monokuma confisque la moitié des récoltes.",
-      en: "School Mode, chapter by chapter: each chapter asks for parts to build a backup Monokuma and shows the room for each one. 3 students at first, the others join as you finish chapters (existing players keep everything). \"Send the team\" picks the rooms; runs take 2 hours (5 minutes at first), cleaning 1 hour. Workshop after chapter 1. After chapter 2, free time and report cards: 3 a day (2 more with tickets), guess from their hint where the classmate wants to go and give them a present (3 favourites to discover); at 3, 6 and 10 hearts they get better at school work. Every item has its own icon in the school inventory. Below 25% cleanliness Monokuma confiscates half of every haul."
+      fr: "Le Mode École : 10 chapitres pour construire des Monokuma de secours. Chaque chapitre demande des pièces et montre où les trouver. Envoie tes élèves les récolter (2 h), garde l'école propre et recrute toute la classe. Après le chapitre 2, les temps libres t'ouvrent le cœur des élèves, qui deviennent meilleurs à l'école.",
+      en: "School Mode: 10 chapters to build backup Monokumas. Each chapter asks for parts and shows where to find them. Send your students to collect them (2 hours), keep the school clean and recruit the whole class. After chapter 2, free time opens your classmates' hearts, and they get better at school work."
     }
   },
   {
     name: { fr: "/aventure", en: "/adventure" },
     category: "games",
     desc: {
-      fr: "Neo World Quest, un RPG dans la console pixel de Chiaki (à la couleur de ton profil). Choisis la Fondation du Futur ou l'Ultime Désespoir, une race, un sexe et une des 6 classes Ultimes. Combats au tour par tour : l'ennemi annonce son coup, Vérité bat Mensonge, qui bat Doute, qui bat Vérité. Des chapitres puis un boss par zone, jusqu'à l'Académie Saishu et aux Ruines Néo sans fin (niveaux jusqu'à 999), 1 endurance par combat (+1 toutes les 15 min). Les voyages durent des heures réelles (VIP : -20 %), avec un message privé à l'arrivée. Monnaie à part : les octets. Équipement à 4 raretés et forge sans niveau maximum, procès de classe sur les boss, événements en voyage, missions du jour, guerre des camps, boss mondial, arène, classements et duels avec /aventure adversaire. Combats variés (élites, charges, comptes à rebours, Couloir du désespoir, techniques de boss), équipes de 5 avec renforts et contrat hebdomadaire, expéditions d'Alter Ego et réputation sans fin.",
-      en: "Neo World Quest, an RPG inside Chiaki's pixel console (in your profile colour). Pick the Future Foundation or Ultimate Despair, a race, a sex and one of 6 Ultimate classes. Turn-based fights: enemies announce their move, Truth beats Lie, Lie beats Doubt, Doubt beats Truth. Chapters then a boss per zone, up to Saishu Academy and the endless Neo Ruins (levels up to 999), 1 stamina per fight (+1 every 15 min). Trips take real hours (VIP: 20% shorter) with a direct message on arrival. It has its own currency: bytes. Gear in 4 rarities and a forge with no maximum level, class trials against bosses, road events, daily missions, a faction war, a world boss, the arena, rankings and duels with /adventure opponent. Varied fights (elites, charges, countdowns, the Corridor of Despair, boss techniques), teams of 5 with backup calls and a weekly contract, Alter Ego expeditions and endless reputation."
+      fr: "Neo World Quest, un RPG sans fin dans la console de Chiaki. Choisis ton camp, ta race et une des 6 classes Ultimes. L'ennemi annonce son coup : Vérité bat Mensonge, Mensonge bat Doute, Doute bat Vérité. Bats le boss de chaque zone, forge ton équipement, forme une équipe de 5, envoie Alter Ego en expédition et défie un joueur avec l'option adversaire.",
+      en: "Neo World Quest, an endless RPG inside Chiaki's console. Pick your side, race and one of 6 Ultimate classes. The enemy announces its move: Truth beats Lie, Lie beats Doubt, Doubt beats Truth. Beat the boss of each zone, forge your gear, build a team of 5, send Alter Ego on expeditions and challenge a player with the opponent option."
     }
   },
   {
@@ -183,13 +183,13 @@ const commandsData = [
     name: { fr: "/item boutique", en: "/item shop" },
     category: "economy",
     desc: {
-      fr: "Ouvre la Boutique de l'école : 3 aliments renouvelés toutes les 3 h (avec toujours un en-cas et un repas) et 3 objets renouvelés toutes les 6 h. Chaque carte montre les effets (Faim, Espoir, Désespoir), le prix et combien tu en possèdes. Certains articles ont un défaut. Chaque joueur a son propre stock, renouvelé quand les articles changent : une limite au hasard de 1 à 6 pour chaque aliment (tu peux en acheter plusieurs à la fois) et un seul exemplaire de chaque objet. Tu peux aussi voir les poses d'un thème avant de l'acheter. L'onglet Gamepass vend 18 avantages permanents en Monocoins, en trois catégories : VIP, X2 Boosters, X2 Chance, X2 XP, X2 Monocoins, X2 Roue, X2 Mine, Auto-Pêche, Ange Gardien, Tout faire et bien d'autres.",
-      en: "Opens the School Store: 3 foods that change every 3 hours (always including a snack and a meal) and 3 objects that change every 6 hours. Each card shows its effects (Hunger, Hope, Despair), its price and how many you own. Some items have a downside. Each player has their own stock, which resets when the items change: a random limit of 1 to 6 for each food (you can buy several at once) and only one of each object. You can also see a theme's poses before you buy it. The Gamepass tab sells 18 permanent perks in Monocoins, in three categories: VIP, 2x Boosters, 2x Luck, 2x XP, 2x Monocoins, 2x Wheel, 2x Mine, Auto Fish, Guardian Angel, Do Everything and many more."
+      fr: "La Boutique de l'école : 3 aliments renouvelés toutes les 3 h et 3 objets toutes les 6 h. Chaque carte montre les effets, le prix et combien tu en possèdes. L'onglet Gamepass vend 18 avantages permanents en Monocoins : VIP, X2 XP, X2 Chance, Auto-Pêche, Ange Gardien, Tout faire et d'autres. Les thèmes s'achètent ici aussi.",
+      en: "The School Store: 3 foods that change every 3 hours and 3 objects every 6 hours. Each card shows its effects, price and how many you own. The Gamepass tab sells 18 permanent perks in Monocoins: VIP, 2x XP, 2x Luck, Auto Fish, Guardian Angel, Do Everything and more. Themes are sold here too."
     }
   },
   {
     name: { fr: "/peche lancer", en: "/fishing cast" },
-    category: "fishing",
+    category: "games",
     desc: {
       fr: "Lance ta ligne dans le lac de Kibougamine pour pêcher parmi 50 espèces (65 % commun, 25 % rare, 9 % épique, 1 % légendaire), avec 1 chance sur 500 d'un poisson chromatique. Aussi dans l'onglet mini-jeux de /chihiro, avec un bouton Relancer.",
       en: "Cast your fishing rod into the Lake of Hope to catch one of 50 species (65% common, 25% rare, 9% epic, 1% legendary), with a 1 in 500 chance of a chromatic fish. Also in the mini-games tab of /chihiro, with a Cast again button."
@@ -205,7 +205,7 @@ const commandsData = [
   },
   {
     name: { fr: "/peche bestiaire", en: "/fishing bestiary" },
-    category: "fishing",
+    category: "games",
     desc: {
       fr: "Ta collection de poissons, une page par rareté comme dans ton profil, avec un menu pour ouvrir la fiche record de chaque espèce attrapée.",
       en: "Your fish collection, one page per rarity like on your profile, with a menu to open the record card of every species you caught."
@@ -271,8 +271,8 @@ const commandsData = [
     name: { fr: "/prestige", en: "/prestige" },
     category: "progression",
     desc: {
-      fr: "Au niveau 50, remets ton niveau à 1 contre un bonus d'XP permanent (+10 % par prestige, jusqu'à +30 %).",
-      en: "At level 50, reset your level to 1 for a permanent XP bonus (+10% per prestige, up to +30%)."
+      fr: "Au niveau 50, remets ton niveau à 1 contre un bonus d'XP permanent (+25 % par prestige, sans limite) et un point de talent à placer : XP, Monocoins, chance de pêche ou mine. Titres aux prestiges 2, 3, 5 et 10.",
+      en: "At level 50, reset your level to 1 for a permanent XP bonus (+25% per prestige, no limit) and a talent point to spend: XP, Monocoins, fishing luck or mine. Titles at prestige 2, 3, 5 and 10."
     }
   },
   {
@@ -316,8 +316,16 @@ const commandsData = [
     }
   },
   {
+    name: { fr: "/tcg duel", en: "/tcg duel" },
+    category: "cards",
+    desc: {
+      fr: "Joue tes cartes dans un duel façon procès de classe. Compose une classe de 5 élèves, puis choisis chaque tour un élève et un argument en secret : Vérité bat Mensonge, Mensonge bat Doute, Doute bat Vérité. Trois adversaires exclus et tu gagnes. Duel guidé en 3 leçons pour débuter, Tour du Désespoir de 30 étages contre l'IA, matchs classés avec une ligue par mois et énigme du jour. Ajoute un joueur à la commande pour le défier en direct. Pas de cartes ? Une classe de départ t'est prêtée.",
+      en: "Play your cards in a Class Trial style duel. Build a class of 5 students, then each turn secretly pick a student and an argument: Truth beats Lie, Lie beats Doubt, Doubt beats Truth. Three expelled opponents and you win. A guided duel in 3 lessons to start, a 30-floor Tower of Despair against the AI, ranked matches with a monthly league and a daily puzzle. Add a player to the command to challenge them live. No cards yet? A starter class is lent to you."
+    }
+  },
+  {
     name: { fr: "/tcg chibooster", en: "/tcg chibooster" },
-    category: "games",
+    category: "cards",
     desc: {
       fr: "Ouvre un Chibooster de 3 cartes (N à MR). Des boosters offerts chaque jour (encore plus en VIP, avec /quotidien ou le menu « Autres… » de /chihiro), d'autres à acheter (300, 600, 900...), 2 toutes les 3 victoires, 5 par niveau, et encore avec les quêtes, le travail, la pêche, l'École, la capsule, la roue, le vote, les succès, le top 3 de la semaine et l'Avent. Un bouton ×10 ouvre jusqu'à 10 boosters d'un coup. Une SSR au moins tous les 20 boosters, une LR tous les 100. Un bouton cloche t'envoie un MP quand le booster du jour est prêt.",
       en: "Opens a Chibooster of 3 cards (N to MR). Free boosters every day (even more with VIP, through /daily or the More menu of /chihiro), more to buy (300, 600, 900...), 2 every 3 wins, 5 per level, and more from quests, work, fishing, School Mode, the capsule, the wheel, votes, achievements, the weekly top 3 and the Advent calendar. A ×10 button opens up to 10 boosters at once. At least one SSR every 20 boosters and one LR every 100. A bell button sends you a DM when your daily booster is ready."
@@ -325,7 +333,7 @@ const commandsData = [
   },
   {
     name: { fr: "/tcg collection", en: "/tcg collection" },
-    category: "games",
+    category: "cards",
     desc: {
       fr: "Ton classeur : 18 cartes par page, tri au choix, carte en grand avec sa chance et son nombre dans le monde. Chaque double ajoute une étoile tout seul (jusqu'à 10), qui augmente les dégâts et la résistance. Le bouton œil montre la carte seule en grand, le cœur en fait ta favorite, accrochée en tableau dans ta chambre de /chihiro. L'option utilisateur ouvre le classeur d'un autre joueur. Un bouton de recherche trouve une carte par son nom.",
       en: "Your binder: 18 cards a page, sort as you like, view a card full size with its odds and how many exist. Every duplicate adds a star by itself (up to 10) that raises damage and resistance. The eye button shows the card alone in full size, the heart makes it your favourite, hung as a painting in your /chihiro room. The user option opens another player's binder. A search button finds a card by name."
@@ -333,7 +341,7 @@ const commandsData = [
   },
   {
     name: { fr: "/tcg index", en: "/tcg index" },
-    category: "games",
+    category: "cards",
     desc: {
       fr: "Les 1854 cartes, la chance de chacune et combien d'exemplaires existent, avec des filtres par rareté, édition et personnage. Un filtre montre les cartes qui te manquent, et un menu les ajoute à tes souhaits.",
       en: "All 1854 cards, the odds of each and how many copies exist, filtered by rarity, edition and character. A filter shows the cards you are missing, and a menu adds them to your wishlist."
@@ -343,8 +351,8 @@ const commandsData = [
     name: { fr: "/rappel", en: "/reminder" },
     category: "tamagotchi",
     desc: {
-      fr: "Active ou coupe les rappels dans le salon : Chihiro te mentionne quand il a faim, perd espoir ou que sa chambre est sale (au plus une fois toutes les 12 h), et quand tu peux revoter sur top.gg. Jamais en MP, seulement sur un serveur où le bot est installé.",
-      en: "Turns channel reminders on or off: Chihiro mentions you when hungry, losing hope or when the room is dirty (at most once every 12 hours), and when you can vote again on top.gg. Never in DMs, only in servers where the bot is installed."
+      fr: "Active ou coupe les rappels dans le salon : Chihiro te mentionne quand il a faim, perd espoir ou que sa chambre est sale (au plus une fois toutes les 12 h), quand la mine est pleine, et quand tu peux revoter sur top.gg. Jamais en MP, seulement sur un serveur où le bot est installé.",
+      en: "Turns channel reminders on or off: Chihiro mentions you when hungry, losing hope or when the room is dirty (at most once every 12 hours), when the mine is full, and when you can vote again on top.gg. Never in DMs, only in servers where the bot is installed."
     }
   },
   {
@@ -381,7 +389,7 @@ const commandsData = [
   },
   {
     name: { fr: "/duel", en: "/duel" },
-    category: "fishing",
+    category: "games",
     desc: {
       fr: "Défie un ami en duel de pêche : le plus beau poisson remporte les Monocoins misés, résultat affiché sur une carte face à face. Un duel utilise le temps de recharge de la pêche des deux joueurs.",
       en: "Challenge a friend to a fishing duel: the best fish wins the Monocoins at stake, shown on a face-off result card. A duel uses both players' fishing cooldown."
@@ -389,7 +397,7 @@ const commandsData = [
   },
   {
     name: { fr: "/mail liste", en: "/mail box" },
-    category: "mail",
+    category: "economy",
     desc: {
       fr: "Consulte ta boîte de réception (visible par toi seul), récupère tes cadeaux et gère tes messages. Les onglets Joueurs et Système séparent les mails des joueurs des notes de mise à jour et récompenses, l'onglet Cadeaux regroupe les mails avec pièces jointes, et le bouton Tout lire et prendre lit tout et récupère les récompenses. Un bouton supprime les mails lus.",
       en: "Opens your private inbox (only you can see it) to read messages and claim attachments. The Players and System tabs keep player mail apart from update notes and rewards, the Gifts tab gathers the mails with attachments, Read and claim all reads everything and collects every reward, and a button deletes read mails."
@@ -397,7 +405,7 @@ const commandsData = [
   },
   {
     name: { fr: "/mail ecrire", en: "/mail write" },
-    category: "mail",
+    category: "economy",
     desc: {
       fr: "Envoie une lettre, des Monocoins ou un objet à un autre élève de l'Académie.",
       en: "Send a letter, Monocoins, or an item to another student."
@@ -405,7 +413,7 @@ const commandsData = [
   },
   {
     name: { fr: "/tcg marche", en: "/tcg market" },
-    category: "games",
+    category: "cards",
     desc: {
       fr: "Enchères de cartes entre joueurs, dans le groupe /tcg : mets une carte en vente 1, 6 ou 24 heures avec un prix de départ et un achat immédiat, ou enchéris sur celles des autres. Chaque annonce indique si tu possèdes déjà la carte et à combien d'étoiles. Une enchère dans les 2 dernières minutes prolonge la vente, et 10 % de taxe est prélevée sur les ventes. Quand une de tes cartes est vendue (aux enchères ou en achat immédiat) ou revient invendue, un encadré te le dit sur /chihiro, en plus du courrier.",
       en: "Card auctions between players, inside the /tcg group: put a card on sale for 1, 6 or 24 hours with a starting price and a buy-now price, or bid on other players' cards. Each listing says whether you already own the card and at how many stars. A bid in the last 2 minutes extends the sale, and sales pay a 10% tax. When one of your cards sells (at auction or by buy-now) or comes back unsold, a box tells you on /chihiro, on top of the mail."
@@ -413,10 +421,18 @@ const commandsData = [
   },
   {
     name: { fr: "/tcg souhaits", en: "/tcg wishlist" },
-    category: "games",
+    category: "cards",
     desc: {
       fr: "Les cartes que tu cherches (18 au maximum). Tu reçois un courrier quand l'une d'elles est mise en vente au marché (et tu es prévenu tout de suite si elle l'est déjà), et les autres joueurs les voient pendant un échange.",
       en: "The cards you are looking for (18 at most). You get a mail when one is put on sale in the market (or are told right away if it already is), and other players see them during a trade."
+    }
+  },
+  {
+    name: { fr: "/chambre", en: "/room" },
+    category: "tamagotchi",
+    desc: {
+      fr: "Décore chez Chihiro : plus de 300 meubles en 5 raretés et 7 styles, 8 papiers peints, une boutique et un inventaire. Achète la salle de classe, le labo d'Alter Ego, le jardin et la salle du Procès, puis choisis la pièce affichée sur /chihiro. Chaque pièce possédée donne un petit bonus permanent, certains meubles rares aussi une fois placés. Le coffre-fort garde une partie des Monocoins après un Game Over. Les événements de l'année offrent des meubles exclusifs, jamais vendus.",
+      en: "Decorate Chihiro's home: more than 300 pieces of furniture in 5 rarities and 7 styles, 8 wallpapers, a shop and an inventory. Buy the classroom, Alter Ego's lab, the garden and the trial grounds, then pick the room shown on /chihiro. Every room you own gives a small permanent bonus, and some rare furniture too once placed. The safe keeps part of the Monocoins after a Game Over. Yearly events give exclusive furniture that is never sold."
     }
   },
   {
@@ -515,7 +531,7 @@ const legalDocs = {
   privacy: {
     fr: `
       <h1>Politique de Confidentialité · Chihiro [AI]</h1>
-      <p><em>Dernière mise à jour : 17 décembre 2026 (Version 2.53.5)</em></p>
+      <p><em>Dernière mise à jour : 19 décembre 2026 (Version 3.0.0)</em></p>
 
       <h2>1. Données Collectées</h2>
       <p>Chihiro [AI] est un jeu persistant. Pour fonctionner, il sauvegarde uniquement les informations nécessaires au gameplay associées à votre compte Discord :</p>
@@ -530,6 +546,8 @@ const legalDocs = {
         <li><strong>Votes top.gg :</strong> Si vous utilisez <code>/voter</code>, la date du dernier vote récompensé et le nombre de votes récompensés.</li>
         <li><strong>Marché, mine et passe :</strong> Les cartes que vous mettez aux enchères, les prix, les enchères et les achats (les autres joueurs voient votre pseudo de vendeur), le résultat de vos ventes (vendue ou invendue) tant que vous ne l'avez pas vu dans /chihiro, le niveau et la dernière récolte de votre mine, la dernière intervention de l'Ange Gardien, vos points et paliers du passe de combat et les gamepass achetés, et les nouveautés que vous avez déjà ouvertes depuis /chihiro.</li>
         <li><strong>Statistiques de Progression :</strong> Vos scores de mini-jeux (parties jouées / victoires), succès débloqués, poissons pêchés, niveau, XP, titres, quêtes, capsules, duels, temps de recharge, scores hebdomadaires, et les jauges et tours bonus des MonoMono Slots.</li>
+        <li><strong>Duels de cartes :</strong> Votre classe de duel, votre étage dans la Tour du Désespoir, vos trophées et votre ligue du mois, vos victoires et défaites, vos essais à l'énigme du jour et si vous avez fini le duel guidé. Le classement des duels montre votre pseudo, votre avatar et vos trophées aux joueurs.</li>
+        <li><strong>Chambre, meubles et événements :</strong> Les meubles que vous possédez, leur disposition, vos pièces, la pièce affichée, le niveau de votre coffre-fort et les Monocoins qu'il garde après un Game Over, vos talents de prestige, et les cadeaux d'événements déjà reçus.</li>
         <li><strong>Discussion avec l'IA :</strong> Le texte de vos messages à Chihiro, votre pseudo et un court historique de la conversation (gardé en mémoire quelques heures au maximum).</li>
         <li><strong>Message choisi par clic droit :</strong> Avec « Faire répondre Chihiro », le texte du message choisi et le pseudo de son auteur sont traités comme un message envoyé à Chihiro, même si cet auteur n'utilise pas le bot. Les autres messages du salon ne sont pas lus par cette commande.</li>
         <li><strong>Personnes dont vous parlez à Chihiro (mémoire commune) :</strong> Quand vous taguez quelqu'un en lui parlant, y compris en MP, le bot peut enregistrer l'identifiant et le pseudo de la personne, un court extrait de votre message, votre identifiant et la date. L'extrait peut inclure votre message précédent si Chihiro vous avait posé une question. <strong>Le pseudo de la personne et ces extraits sont communs à tous les joueurs, sur tous les serveurs et en MP</strong> : ils peuvent apparaître dans les réponses de Chihiro à d'autres personnes. Votre identifiant n'est pas transmis à l'IA avec ces notes. Les messages contenant un point d'interrogation ne sont pas enregistrés dans cette mémoire. Des filtres automatiques écartent aussi les liens, adresses e-mail, numéros de téléphone et contenus inappropriés, sans garantie d'efficacité totale. Le bot garde au maximum 6 extraits par personne et 30 par auteur. Chaque extrait n'est plus utilisé 90 jours après son enregistrement, puis est supprimé automatiquement. Le développeur peut aussi créer une fiche sur une personne, sans durée limitée. Les notes privées créées avec la version 2.21.0 ne sont ni partagées ni utilisées. Elles sont supprimées automatiquement 90 jours après leur dernière mise à jour.</li>
@@ -542,7 +560,7 @@ const legalDocs = {
 
       <h2>3. Partage des Données</h2>
       <p><strong>Aucune donnée n'est vendue ni louée.</strong> Les données du jeu restent au sein de l'application Chihiro. Les notes de la mémoire commune peuvent apparaître dans les réponses de Chihiro à d'autres personnes, comme expliqué plus haut.</p>
-      <p><strong>Discussion avec l'IA :</strong> quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et les informations utiles de la mémoire commune sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Le message et la réponse apparaissent aussi dans les logs privés décrits plus haut. N'envoyez aucune information personnelle à l'IA.</p>
+      <p><strong>Discussion avec l'IA :</strong> quand vous parlez à Chihiro ou le faites répondre à un message, ce message (les mentions y sont remplacées par des noms quand ils sont disponibles), le pseudo de son auteur, le vôtre, un court historique et les informations utiles de la mémoire commune sont envoyés à un fournisseur d'IA tiers (Groq, Google Gemini, OpenRouter ou Pollinations) pour générer la réponse. Pour vous aider dans le jeu, le bot y ajoute un résumé de <strong>votre propre</strong> partie, lu au moment de votre message : niveau, prestige et XP, Monocoins, jauges et état de Chihiro, quêtes restantes, nombre de boosters et de cartes, palier du passe. Ce résumé n'est pas conservé, et celui d'un autre joueur n'est jamais ajouté. Le message et la réponse apparaissent aussi dans les logs privés décrits plus haut. N'envoyez aucune information personnelle à l'IA.</p>
       <p><strong>Votes :</strong> quand vous utilisez <code>/voter</code> ou son bouton de vérification, votre identifiant Discord est envoyé à top.gg pour savoir si vous avez voté. top.gg renvoie la date du vote, son expiration et son poids (double le week-end). Le vote lui-même se fait sur le site de top.gg, selon sa propre politique de confidentialité.</p>
 
       <h2>4. Vos Droits & Suppression des Données</h2>
@@ -559,7 +577,7 @@ const legalDocs = {
     `,
     en: `
       <h1>Privacy Policy · Chihiro [AI]</h1>
-      <p><em>Last Updated: December 17, 2026 (Version 2.53.5)</em></p>
+      <p><em>Last Updated: December 19, 2026 (Version 3.0.0)</em></p>
 
       <h2>1. Collected Data</h2>
       <p>Chihiro [AI] is a persistent bot. To function, it only stores the data strictly necessary for game progression linked to your Discord account:</p>
@@ -574,6 +592,8 @@ const legalDocs = {
         <li><strong>top.gg votes:</strong> If you use <code>/vote</code>, the date of your last rewarded vote and your number of rewarded votes.</li>
         <li><strong>Market, mine and pass:</strong> The cards you auction, prices, bids and purchases (other players see your seller name), the result of your sales (sold or unsold) until you have seen it in /chihiro, your mine level and last collection, the last time your Guardian Angel saved you, your battle pass points and tiers, and the gamepasses you bought, and which new features you already opened from /chihiro.</li>
         <li><strong>Progression Statistics:</strong> Mini-game records (games played / won), unlocked achievements, fishing bestiary entries, level, XP, titles, quests, capsules, duels, cooldowns, weekly scores and your MonoMono Slots gauges and bonus spins.</li>
+        <li><strong>Card duels:</strong> Your duel class, your floor in the Tower of Despair, your trophies and monthly league, your wins and losses, your daily puzzle attempts and whether you finished the guided duel. The duel ranking shows your name, avatar and trophies to players.</li>
+        <li><strong>Room, furniture and events:</strong> The furniture you own, how it is placed, your rooms, the room on display, your safe's level and the Monocoins it keeps after a Game Over, your prestige talents, and the event gifts you already received.</li>
         <li><strong>AI Chat:</strong> The text of your messages to Chihiro, your display name and a short conversation history (kept in memory for a few hours at most).</li>
         <li><strong>Message selected by right-click:</strong> With "Make Chihiro reply", the text of the selected message and its author's name are processed like a message sent to Chihiro, even if that author does not use the bot. This command does not read other messages in the channel.</li>
         <li><strong>People you tell Chihiro about (shared memory):</strong> When you tag someone while talking to him, including in DMs, the bot may store the person's ID and name, a short excerpt of your message, your ID and the date. The excerpt may include your previous message if Chihiro had asked you a question. <strong>The person's name and these excerpts are shared across all players, in every server and DM</strong>: they may appear in Chihiro's replies to other people. Your ID is not sent to the AI with these notes. Messages containing a question mark are not saved in this memory. Automatic filters also reject links, email addresses, phone numbers and inappropriate content, with no guarantee of complete effectiveness. The bot keeps up to 6 excerpts per person and 30 per author. Each excerpt stops being used 90 days after it is saved, then is deleted automatically. The developer can also create a profile about a person, with no time limit. Private notes created with version 2.21.0 are neither shared nor used. They are deleted automatically 90 days after their last update.</li>
@@ -586,7 +606,7 @@ const legalDocs = {
 
       <h2>3. Third-Party Sharing</h2>
       <p><strong>We never sell or rent your data.</strong> Game data stays within the bot's private ecosystem. Notes from the shared memory may appear in Chihiro's replies to other people, as explained above.</p>
-      <p><strong>AI chat:</strong> when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and relevant information from the shared memory are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. The message and the reply also appear in the private logs described above. Do not send any personal information to the AI.</p>
+      <p><strong>AI chat:</strong> when you talk to Chihiro or make him reply to a message, that message (mentions are replaced by names when available), its author's name, your own name, a short history and relevant information from the shared memory are sent to a third-party AI provider (Groq, Google Gemini, OpenRouter or Pollinations) to generate the reply. To help you in the game, the bot adds a summary of <strong>your own</strong> progress, read when you send your message: level, prestige and XP, Monocoins, Chihiro's gauges and status, remaining quests, number of boosters and cards, battle pass tier. This summary is not kept, and another player's summary is never added. The message and the reply also appear in the private logs described above. Do not send any personal information to the AI.</p>
       <p><strong>Votes:</strong> when you use <code>/vote</code> or its check button, your Discord ID is sent to top.gg to see whether you voted. top.gg returns the vote date, its expiry and its weight (double on weekends). Voting itself happens on the top.gg website, under its own privacy policy.</p>
 
       <h2>4. Your Rights & Data Deletion</h2>
@@ -604,7 +624,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v2.53.5</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v3.0.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -620,9 +640,10 @@ const legalDocs = {
         <li><strong>Économie & Collection :</strong> Gagnez des Monocoins, attrapez des dizaines d'espèces de poissons au Lac de l'Espoir (dont de rares poissons chromatiques) et tentez votre chance à la Machine MonoMono.</li>
         <li><strong>Mode École :</strong> 10 chapitres pour construire les Monokuma de secours, recruter la classe et remplir les bulletins.</li>
         <li><strong>Neo World Quest :</strong> Un RPG sans fin dans la console de Chiaki : camps, races, classes Ultimes, combats au tour par tour, boss, voyages en temps réel, Ruines Néo, équipement, forge, procès de classe, missions, équipes, expéditions, réputation, guerre des camps, boss mondial, arène et duels.</li>
-        <li><strong>Chihiro TCG :</strong> 1854 cartes Danganronpa (DR1, DR2, V3 et séries spéciales) à collectionner, 7 raretés, boosters quotidiens et étoiles jusqu'à 10 avec <code>/tcg</code>.</li>
+        <li><strong>Chihiro TCG :</strong> 1854 cartes Danganronpa (DR1, DR2, V3 et séries spéciales) à collectionner, 7 raretés, boosters quotidiens et étoiles jusqu'à 10 avec <code>/tcg</code>, puis à jouer en duel : Tour de 30 étages, matchs classés, énigme du jour et défis entre amis.</li>
+        <li><strong>Chambre et événements :</strong> Plus de 300 meubles, 5 pièces avec leurs bonus, un coffre-fort et 8 événements par an qui offrent des meubles exclusifs, avec <code>/chambre</code>.</li>
         <li><strong>Marché, mine et passe :</strong> Enchères de cartes, liste de souhaits, mine qui travaille sans vous, passe de combat mensuel et gamepass permanents.</li>
-        <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
+        <li><strong>Progression :</strong> Niveaux, XP, titres, prestige, talents ultimes, quêtes quotidiennes, objectif commun hebdomadaire, classement de la semaine, Happy Hour quotidienne, roue de Monokuma, codes cadeaux et week-ends ×2 XP.</li>
         <li><strong>Parrainage :</strong> Invitez un ami avec <code>/parrainage</code> : à son niveau 3, vous recevez tous les deux une capsule et des Monocoins.</li>
         <li><strong>Discussion IA :</strong> Parlez avec Chihiro dans votre langue. Les réponses sont générées par une IA tierce et filtrées contre les contenus sexuels et les insultes.</li>
         <li><strong>Boîte Mail Components V2 :</strong> Une messagerie Discord ultra soignée avec des conteneurs interactifs pour envoyer des lettres et des cadeaux.</li>
@@ -632,7 +653,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v2.53.5</h1>
+      <h1>Official Documentation · Chihiro [AI] v3.0.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
@@ -643,14 +664,15 @@ const legalDocs = {
       <h2>Key Features</h2>
       <ul>
         <li><strong>Persistent Tamagotchi:</strong> Feed your Chihiro, put him to bed, clean his room, and nurture his Hope, Hunger & Despair gauges.</li>
-        <li><strong>e-Handbook Dashboard v2:</strong> Use <code>/chihiro</code> to open a streamlined, interactive control panel with 8 fast shortcuts.</li>
+        <li><strong>e-Handbook Dashboard v2:</strong> Use <code>/chihiro</code> to open a streamlined, interactive control panel with 9 fast shortcuts.</li>
         <li><strong>Danganronpa Mini-Games:</strong> Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit, and Tic-Tac-Toe against Chiaki Nanami.</li>
         <li><strong>Economy & Collecting:</strong> Earn Monocoins, fish unique species in the Lake of Hope (including rare chromatic fish) and try your luck at the MonoMono Machine.</li>
         <li><strong>School Mode:</strong> 10 chapters to build the backup Monokumas, recruit your class and fill report cards.</li>
         <li><strong>Neo World Quest:</strong> An endless RPG inside Chiaki's console: sides, races, Ultimate classes, turn-based fights, bosses, real-time trips, the Neo Ruins, gear, a forge, class trials, missions, teams, expeditions, reputation, a faction war, a world boss, the arena and duels.</li>
-        <li><strong>Chihiro TCG:</strong> 1854 Danganronpa cards (DR1, DR2, V3 and special series) to collect, 7 rarities, daily boosters and up to 10 stars with <code>/tcg</code>.</li>
+        <li><strong>Chihiro TCG:</strong> 1854 Danganronpa cards (DR1, DR2, V3 and special series) to collect, 7 rarities, daily boosters and up to 10 stars with <code>/tcg</code>, then to play in duels: a 30-floor Tower, ranked matches, a daily puzzle and challenges between friends.</li>
+        <li><strong>Room and events:</strong> More than 300 pieces of furniture, 5 rooms with their bonuses, a safe and 8 events a year giving exclusive furniture, with <code>/room</code>.</li>
         <li><strong>Market, mine and pass:</strong> Card auctions, a wishlist, a mine that works without you, a monthly battle pass and permanent gamepasses.</li>
-        <li><strong>Progression:</strong> Levels, XP, titles, prestige, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
+        <li><strong>Progression:</strong> Levels, XP, titles, prestige, Ultimate talents, daily quests, a weekly community goal, a weekly leaderboard, a daily Happy Hour, Monokuma's wheel, gift codes and ×2 XP weekends.</li>
         <li><strong>Referral:</strong> Invite a friend with <code>/referral</code>: when they reach level 3, you both get a capsule and Monocoins.</li>
         <li><strong>AI Chat:</strong> Talk with Chihiro in your language. Replies are generated by a third-party AI and filtered against sexual content and insults.</li>
         <li><strong>Components V2 Mailbox:</strong> A clean, modern messaging interface designed with Discord's latest Components V2 containers.</li>
@@ -663,99 +685,98 @@ const legalDocs = {
 };
 
 const i18nTexts = {
-  "page_title": { fr: "Chihiro [AI] · L'Ultime Bot Discord Danganronpa", en: "Chihiro [AI] · The Ultimate Danganronpa Discord Bot" },
-  "meta_desc": { fr: "Chihiro [AI] est un bot Discord Danganronpa persistant avec Tamagotchi Alter Ego, mini-jeux de procès de classe, pêche, quêtes, niveaux, cartes de profil et boîte mail Components V2.", en: "Chihiro [AI] is a persistent Danganronpa Discord bot with an Alter Ego Tamagotchi, Class Trial mini-games, fishing, quests, levels, profile cards and a Components V2 mailbox." },
+  "page_title": { fr: "Chihiro [AI] · Le bot Discord Danganronpa", en: "Chihiro [AI] · The Danganronpa Discord Bot" },
+  "meta_desc": { fr: "Chihiro [AI] est un bot Discord Danganronpa gratuit : Tamagotchi, procès de classe, 1854 cartes à collectionner et à jouer en duel, RPG, pêche et chambres à décorer.", en: "Chihiro [AI] is a free Danganronpa Discord bot: Tamagotchi, Class Trials, 1854 cards to collect and play in duels, an RPG, fishing and rooms to decorate." },
   "skip": { fr: "Aller au contenu", en: "Skip to content" },
-  "nav_features": { fr: "Fonctionnalités", en: "Features" },
+  "nav_features": { fr: "Découvrir", en: "Discover" },
   "nav_commands": { fr: "Commandes", en: "Commands" },
-  "nav_docs": { fr: "Documentation & ToS", en: "Docs & ToS" },
-  "nav_support": { fr: "Support Discord", en: "Support Server" },
-  "dock_features": { fr: "Fonctions", en: "Features" },
-  "dock_legal": { fr: "Légal", en: "Legal" },
-  "hero_tag": { fr: "ALTER EGO v2.53.5 EN LIGNE", en: "ALTER EGO v2.53.5 ONLINE" },
-  "hero_title": { fr: "L'Ultime Intelligence Artificielle sur Discord", en: "The Ultimate Artificial Intelligence on Discord" },
-  "hero_subtitle": { fr: "Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !", en: "Care for Chihiro, engage in Class Trials against Monokuma, level up with daily quests, and experience Danganronpa on Discord!" },
-  "btn_invite": { fr: "Inviter Chihiro", en: "Invite Chihiro" },
-  "btn_support": { fr: "Serveur de Support", en: "Support Server" },
+  "nav_support": { fr: "Support", en: "Support" },
+  "btn_invite": { fr: "Ajouter à Discord", en: "Add to Discord" },
+  "btn_invite_short": { fr: "Ajouter", en: "Add" },
+  "btn_steps": { fr: "Comment jouer", en: "How to play" },
+  "btn_support": { fr: "Serveur de support", en: "Support server" },
+  "hero_title_1": { fr: "Élève Chihiro.", en: "Raise Chihiro." },
+  "hero_title_2": { fr: "Déjoue Monokuma.", en: "Outsmart Monokuma." },
+  "hero_subtitle": { fr: "Il a faim, il s'ennuie, et Monokuma rôde dans sa chambre. À toi de jouer.", en: "He is hungry, he is bored, and Monokuma is lurking in his room. Your move." },
+  "proof_free": { fr: "Gratuit", en: "Free" },
+  "stat_servers": { fr: "serveurs", en: "servers" },
+  "stat_players": { fr: "joueurs", en: "players" },
   "talk_label": { fr: "Parler à Chihiro", en: "Talk to Chihiro" },
-  "sprite_hint": { fr: "Clique sur Chihiro pour lui parler !", en: "Click on Chihiro to talk!" },
-  "features_tag": { fr: "CAPACITÉS DU SYSTÈME", en: "SYSTEM CAPABILITIES" },
-  "features_title": { fr: "Une immersion complète dans l'Espoir", en: "Complete immersion in Hope" },
-  "features_desc": { fr: "Développé pour apporter l'ambiance authentique de Kibougamine avec une interface ultra-moderne.", en: "Built to bring the authentic Hope's Peak vibe with state-of-the-art Discord components." },
-  "feat1_title": { fr: "e-Handbook & Tamagotchi", en: "e-Handbook & Tamagotchi" },
-  "feat1_desc": { fr: "Dashboard interactif /chihiro avec 9 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.", en: "Interactive /chihiro dashboard with 8 shortcuts, Hope/Hunger/Despair gauges, character themes, and custom V2 profile cards." },
-  "feat2_title": { fr: "Mini-Jeux & Débats de Classe", en: "Class Trials & Mini-Games" },
-  "feat2_desc": { fr: "Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami, et tentez MonoMono Slots ou le blackjack contre Celestia.", en: "Battle Monokuma in Non-Stop Debates, Rebuttal Showdowns, Hangman's Gambit or Tic-Tac-Toe against Chiaki Nanami, and try MonoMono Slots or Blackjack against Celestia." },
-  "feat3_title": { fr: "Lac de l'Espoir & Capsules", en: "Lake of Hope & Capsules" },
-  "feat3_desc": { fr: "Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.", en: "Catch dozens of unique species, hunt chromatic fish, challenge friends to duels and open MonoMono capsules." },
-  "feat4_title": { fr: "Boîte Mail Components V2", en: "Components V2 Mailbox" },
-  "feat4_desc": { fr: "Système de courrier nouvelle génération avec boutons d'actions et envoi de pièces jointes sans spam.", en: "Next-gen mailbox with quick actions, attachments, and zero-spam delivery." },
-  "feat5_title": { fr: "Neo World Quest", en: "Neo World Quest" },
-  "feat5_desc": { fr: "Un RPG sans fin dans la console pixel de Chiaki : choisissez votre camp, votre race et votre classe Ultime, battez des boss, forgez votre équipement, formez une équipe et envoyez Alter Ego en expédition.", en: "An endless RPG inside Chiaki's pixel console: pick your side, race and Ultimate class, beat bosses, forge your gear, team up and send Alter Ego on expeditions." },
-  "feat6_title": { fr: "Mode École", en: "School Mode" },
-  "feat6_desc": { fr: "10 chapitres pour reconstruire les Monokuma de secours, recruter toute la classe et remplir les bulletins.", en: "10 chapters to rebuild the backup Monokumas, recruit the whole class and fill report cards." },
-  "feat7_title": { fr: "Chihiro TCG", en: "Chihiro TCG" },
-  "feat7_desc": { fr: "1854 cartes Danganronpa (DR1, DR2, V3 et séries spéciales) à collectionner avec /tcg : boosters quotidiens, 7 raretés, étoiles et un index mondial.", en: "1854 Danganronpa cards (DR1, DR2, V3 and special series) to collect with /tcg: daily boosters, 7 rarities, stars and a worldwide index." },
-  "feat8_title": { fr: "Marché, Mine & Passe", en: "Market, Mine & Pass" },
-  "feat8_desc": { fr: "Enchères de cartes, liste de souhaits, mine qui travaille sans toi, passe de combat mensuel et gamepass permanents.", en: "Card auctions, a wishlist, a mine that works without you, a monthly battle pass and permanent gamepasses." },
-  "gallery_label": { fr: "Galerie d'écrans du bot", en: "Bot screenshot gallery" },
-  "gallery_prev": { fr: "Image précédente", en: "Previous image" },
-  "gallery_next": { fr: "Image suivante", en: "Next image" },
-  "g1": { fr: "Élève ton Alter Ego", en: "Raise your Alter Ego" },
-  "g2": { fr: "Gagne le procès de classe", en: "Win the Class Trial" },
-  "g3": { fr: "Attrape 50 poissons", en: "Catch 50 fish" },
-  "g4": { fr: "Ouvre des capsules MonoMono", en: "Open MonoMono capsules" },
-  "g5": { fr: "Grimpe dans les classements", en: "Climb the leaderboards" },
-  "cmd_tag": { fr: "CONSOLE DES COMMANDES", en: "COMMAND CONSOLE" },
-  "cmd_title": { fr: "Toutes les commandes en un coup d'œil", en: "All commands at a glance" },
+  "start_title": { fr: "Entre à l'Académie", en: "Enter the Academy" },
+  "hope_label": { fr: "Espoir", en: "Hope" },
+  "hope_0": { fr: "Tu es déjà devant la porte.", en: "You are already at the door." },
+  "hope_1": { fr: "Encore 2 étapes.", en: "2 steps left." },
+  "hope_2": { fr: "Plus qu'une étape !", en: "Just one step left!" },
+  "hope_3": { fr: "C'est parti !", en: "You are ready!" },
+  "step_add_title": { fr: "Ajoute-le", en: "Add him" },
+  "step_add_desc": { fr: "Sur ton serveur, ou juste sur ton compte.", en: "To your server, or only to your account." },
+  "step_open_title": { fr: "Ouvre sa chambre", en: "Open his room" },
+  "step_open_desc": { fr: "Tout part de cet écran.", en: "Everything starts from this screen." },
+  "step_learn_title": { fr: "Suis le tuto", en: "Follow the tutorial" },
+  "step_learn_desc": { fr: "Suis les étapes, empoche les récompenses.", en: "Follow the steps, pocket the rewards." },
+  "path_end": { fr: "Espoir au maximum ! Chihiro t'attend sur Discord.", en: "Hope is at its peak! Chihiro is waiting for you on Discord." },
+  "copy": { fr: "Copier", en: "Copy" },
+  "copied": { fr: "Copié !", en: "Copied!" },
+  "cmd_home": { fr: "/chihiro", en: "/chihiro" },
+  "cmd_tuto": { fr: "/tuto", en: "/tutorial" },
+  "cmd_room": { fr: "/chambre", en: "/room" },
+  "cmd_duel": { fr: "/tcg duel", en: "/tcg duel" },
+  "cmd_debate": { fr: "/minijeu debat", en: "/game debate" },
+  "cmd_quest": { fr: "/aventure", en: "/adventure" },
+  "cmd_pass": { fr: "/passe", en: "/pass" },
+  "features_title": { fr: "Au programme", en: "Class schedule" },
+  "tile_room_title": { fr: "Élève et décore", en: "Raise and decorate" },
+  "tile_room_desc": { fr: "300 meubles, 5 pièces, et un Chihiro qui oublie de manger sans toi.", en: "300 pieces of furniture, 5 rooms, and a Chihiro who forgets to eat without you." },
+  "tile_cards_title": { fr: "Collectionne et duelle", en: "Collect and duel" },
+  "tile_cards_desc": { fr: "1854 cartes. Monte ta classe et fais exclure celle d'en face.", en: "1854 cards. Build your class and get the other one expelled." },
+  "tile_trial_title": { fr: "Gagne le procès", en: "Win the trial" },
+  "tile_trial_desc": { fr: "132 débats. Trouve la contradiction et tire.", en: "132 debates. Find the contradiction and shoot." },
+  "tile_quest_title": { fr: "Pars à l'aventure", en: "Go on an adventure" },
+  "tile_quest_desc": { fr: "Un RPG sans fin dans la console de Chiaki. Elle joue mieux que toi.", en: "An endless RPG inside Chiaki's console. She plays better than you." },
+  "tile_events_title": { fr: "Grimpe et fais la fête", en: "Climb and celebrate" },
+  "tile_events_desc": { fr: "36 classements, un passe par mois, 8 fêtes par an.", en: "36 leaderboards, a pass every month, 8 festivals a year." },
+  "cmd_title": { fr: "Les commandes", en: "The commands" },
+  "cmd_desc": { fr: "Six pour commencer. Le reste est rangé par thème.", en: "Six to get started. The rest is sorted by theme." },
   "search_label": { fr: "Rechercher une commande", en: "Search for a command" },
   "search_placeholder": { fr: "Rechercher une commande...", en: "Search for a command..." },
-  "cat_label": { fr: "Catégories", en: "Categories" },
+  "cat_label": { fr: "Thèmes", en: "Themes" },
   "count_one": { fr: "{n} commande", en: "{n} command" },
   "count_many": { fr: "{n} commandes", en: "{n} commands" },
   "empty": { fr: "Aucune commande trouvée.", en: "No commands found." },
-  "show_all": { fr: "Tout afficher", en: "Show all" },
-  "read_more": { fr: "Lire la suite", en: "Read more" },
-  "read_less": { fr: "Réduire", en: "Show less" },
+  "show_all": { fr: "Revenir aux essentielles", en: "Back to the essentials" },
+  "tab_essentials": { fr: "Essentielles", en: "Essentials" },
+  "tab_tamagotchi": { fr: "Chihiro", en: "Chihiro" },
+  "tab_games": { fr: "Jeux", en: "Games" },
+  "tab_cards": { fr: "Cartes", en: "Cards" },
+  "tab_economy": { fr: "Objets", en: "Items" },
+  "tab_progression": { fr: "Progression", en: "Progress" },
   "tab_all": { fr: "Toutes", en: "All" },
-  "tab_tamagotchi": { fr: "Tamagotchi", en: "Tamagotchi" },
-  "tab_games": { fr: "Mini-Jeux", en: "Mini-Games" },
-  "tab_economy": { fr: "Économie", en: "Economy" },
-  "tab_fishing": { fr: "Pêche", en: "Fishing" },
-  "tab_progression": { fr: "Progression", en: "Progression" },
-  "tab_mail": { fr: "Courrier", en: "Mail" },
-  "doc_tag": { fr: "DOCUMENTS LÉGAUX", en: "LEGAL DOCUMENTS" },
-  "doc_title": { fr: "Transparence & Documentation", en: "Transparency & Documentation" },
-  "tab_tos": { fr: "Conditions d'Utilisation", en: "Terms of Service" },
-  "tab_privacy": { fr: "Politique de Confidentialité", en: "Privacy Policy" },
-  "tab_readme": { fr: "Documentation", en: "Documentation" },
-  "stat_langs": { fr: "Langues", en: "Languages" },
-  "stat_cmds": { fr: "Commandes", en: "Commands" },
-  "stat_hope": { fr: "Espoir", en: "Hope" },
-  "stat_players": { fr: "Joueurs", en: "Players" },
-  "stat_servers": { fr: "Serveurs", en: "Servers" },
-  "footer_desc": { fr: "L'Ultime Programmeur et Alter Ego au service de vos serveurs Discord.", en: "The Ultimate Programmer and Alter Ego at the service of your Discord guilds." },
-  "footer_nav": { fr: "Navigation", en: "Navigation" },
-  "footer_community": { fr: "Communauté", en: "Community" },
-  "footer_discord_terms": { fr: "Conditions Discord", en: "Discord Terms" },
-  "footer_discord_privacy": { fr: "Vie Privée Discord", en: "Discord Privacy" },
-  "footer_dev": { fr: "Développeur", en: "Developer" },
+  "finale_title": { fr: "Il n'attend plus que toi", en: "He is waiting for you" },
+  "finale_desc": { fr: "Sa chambre est prête. Monokuma aussi.", en: "His room is ready. So is Monokuma." },
+  "back_home": { fr: "Retour à l'accueil", en: "Back to the home page" },
+  "doc_title": { fr: "Documents", en: "Documents" },
+  "tab_tos": { fr: "Conditions d'utilisation", en: "Terms of Service" },
+  "tab_privacy": { fr: "Confidentialité", en: "Privacy Policy" },
+  "tab_readme": { fr: "À propos du bot", en: "About the bot" },
+  "footer_links": { fr: "Liens", en: "Links" },
   "footer_copy": { fr: "© 2026 Chihiro [AI] · Développé avec Espoir par KITS Progress Inc.", en: "© 2026 Chihiro [AI] · Developed with Hope by KITS Progress Inc." },
-  "footer_host": { fr: "Hébergé fièrement sur GitHub Pages.", en: "Proudly hosted on GitHub Pages." },
   "disclaimer": {
     fr: "<strong>Avertissement Fan Project :</strong> Chihiro [AI] est un projet de fan à but non lucratif créé à des fins d'apprentissage et de divertissement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les noms, personnages, sprites et univers appartiennent exclusivement à leurs ayants droit respectifs.",
     en: "<strong>Fan Project Disclaimer:</strong> Chihiro [AI] is an unofficial non-profit fan project created for learning and entertainment purposes. It is in no way affiliated with <strong>Spike Chunsoft Co., Ltd.</strong> All names, characters, sprites, and assets belong exclusively to their respective rights holders."
   }
 };
 
+const essentials = ['/chihiro', '/tutorial', '/daily', '/tcg chibooster', '/adventure', '/quests'];
+const stepKeys = ['add', 'open', 'learn'];
+const legalRoutes = { legal: 'tos', tos: 'tos', privacy: 'privacy', docs: 'readme' };
 const categoryIcons = {
-  all: 'assets/ui/star.png',
+  essentials: 'assets/ui/star.png',
   tamagotchi: 'assets/ui/heart.png',
   games: 'assets/ui/tictactoe.png',
+  cards: 'assets/duel/versus.png',
   economy: 'assets/ui/monocoins.png',
-  fishing: 'assets/ui/fish.png',
   progression: 'assets/ui/trophy.png',
-  mail: 'assets/ui/mailbox.png'
+  all: 'assets/ui/truth-bullet.png'
 };
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -764,13 +785,16 @@ const commandList = document.getElementById('commands-list');
 const commandCount = document.getElementById('cmd-count');
 const chipBar = document.getElementById('chips');
 const docBody = document.getElementById('doc-body');
-const docTabs = [...document.querySelectorAll('.doc-tab')];
+const docTabs = document.querySelectorAll('.doc-tab');
+const home = document.getElementById('home');
+const legal = document.getElementById('legal');
 const sprite = document.getElementById('chihiro-sprite');
 const dialogueText = document.getElementById('dialogue-text');
 const dialogueLive = document.getElementById('dialogue-live');
 
 let quoteIndex = 0;
 let typingTimer = 0;
+let doneSteps = new Set();
 
 function t(key) {
   return i18nTexts[key] ? i18nTexts[key][currentLang] : key;
@@ -810,10 +834,18 @@ function countLabel(count) {
 function buildChips() {
   chipBar.innerHTML = Object.keys(categoryIcons).map((cat) => `
     <button type="button" class="chip plate" data-cat="${cat}" aria-pressed="false">
-      <img src="${categoryIcons[cat]}" alt="" width="22" height="22">
+      <img src="${categoryIcons[cat]}" alt="" width="22" height="22" class="px">
       <span data-i18n="tab_${cat}"></span>
-      <span class="chip-count"></span>
     </button>`).join('');
+}
+
+function inCategory(cmd) {
+  if (currentCategory === 'essentials') return essentials.includes(cmd.name.en);
+  return currentCategory === 'all' || cmd.category === currentCategory;
+}
+
+function firstSentence(text) {
+  return text.split(/(?<=[.!?])\s/)[0];
 }
 
 function emptyState() {
@@ -826,62 +858,92 @@ function emptyState() {
     </div>`;
 }
 
-function renderCommands(animate = false) {
+function renderCommand(cmd, query) {
+  const name = cmd.name[currentLang];
+  const desc = cmd.desc[currentLang];
+  const copy = name.startsWith('/') ? `<button type="button" class="plate copy" data-copy-text="${escapeHtml(name)}"><code>${escapeHtml(name)}</code><span class="copy-label">${t('copy')}</span></button>` : '';
+  return `
+    <details class="cmd">
+      <summary>
+        <img src="${categoryIcons[cmd.category]}" alt="" width="24" height="24" class="px">
+        <span class="cmd-name">${highlight(name, query)}</span>
+        <span class="cmd-short">${highlight(firstSentence(desc), query)}</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </summary>
+      <div class="cmd-body"><p>${highlight(desc, query)}</p>${copy}</div>
+    </details>`;
+}
+
+function renderCommands() {
   const query = fold(searchInput.value.trim());
-  const matching = commandsData.filter((cmd) => matchesQuery(cmd, query));
-  const counts = { all: matching.length };
-  matching.forEach((cmd) => { counts[cmd.category] = (counts[cmd.category] || 0) + 1; });
-
-  chipBar.querySelectorAll('.chip').forEach((chip) => {
-    chip.setAttribute('aria-pressed', chip.dataset.cat === currentCategory);
-    chip.querySelector('.chip-count').textContent = counts[chip.dataset.cat] || 0;
-  });
-
-  const shown = matching.filter((cmd) => currentCategory === 'all' || cmd.category === currentCategory);
+  const shown = commandsData.filter((cmd) => (query ? matchesQuery(cmd, query) : inCategory(cmd)));
+  if (!query && currentCategory === 'essentials') shown.sort((a, b) => essentials.indexOf(a.name.en) - essentials.indexOf(b.name.en));
+  chipBar.querySelectorAll('.chip').forEach((chip) => chip.setAttribute('aria-pressed', !query && chip.dataset.cat === currentCategory));
   commandCount.textContent = countLabel(shown.length);
-  commandList.classList.toggle('is-searching', Boolean(query));
-  commandList.classList.toggle('animate', animate);
+  commandList.innerHTML = shown.length ? shown.map((cmd) => renderCommand(cmd, query)).join('') : emptyState();
+}
 
-  if (!shown.length) {
-    commandList.innerHTML = emptyState();
+function renderLegalDoc() {
+  docBody.innerHTML = legalDocs[currentDoc][currentLang];
+  docTabs.forEach((tab) => {
+    if (tab.dataset.doc === currentDoc) tab.setAttribute('aria-current', 'page');
+    else tab.removeAttribute('aria-current');
+  });
+}
+
+function route() {
+  const key = location.hash.slice(1);
+  const isLegal = Object.hasOwn(legalRoutes, key);
+  const wasLegal = !legal.hidden;
+  home.hidden = isLegal;
+  legal.hidden = !isLegal;
+  if (isLegal) {
+    currentDoc = legalRoutes[key];
+    renderLegalDoc();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  } else if (wasLegal) {
+    (document.getElementById(key) || home).scrollIntoView({ behavior: 'instant' });
+  }
+}
+
+function renderPath() {
+  const current = stepKeys.find((key) => !doneSteps.has(key));
+  const hope = 25 * (1 + doneSteps.size);
+  document.querySelectorAll('.step').forEach((step) => {
+    const key = step.dataset.step;
+    const state = doneSteps.has(key) ? 'done' : key === current ? 'here' : 'locked';
+    step.dataset.state = state;
+    step.querySelector('.step-door').src = `assets/duel/${key === 'learn' ? 'boss' : 'door'}_${state}.png`;
+    step.querySelector('.step-action').classList.toggle('plate--pink', state === 'here');
+  });
+  document.getElementById('hope').setAttribute('aria-valuenow', hope);
+  document.getElementById('hope-value').textContent = `${hope} %`;
+  document.getElementById('hope-fill').style.transform = `scaleX(${hope / 100})`;
+  document.getElementById('hope-note').textContent = t(`hope_${doneSteps.size}`);
+  document.getElementById('path-end').hidden = Boolean(current);
+}
+
+function completeStep(key) {
+  if (doneSteps.has(key)) return;
+  doneSteps.add(key);
+  store('steps', [...doneSteps].join(','));
+  renderPath();
+}
+
+async function copyCommand(button) {
+  const label = button.querySelector('.copy-label');
+  try {
+    await navigator.clipboard.writeText(button.dataset.copyText || t(button.dataset.copy));
+  } catch {
+    getSelection().selectAllChildren(button.querySelector('code'));
     return;
   }
-
-  commandList.innerHTML = shown.map((cmd, index) => `
-    <article class="panel cmd" data-cat="${cmd.category}" style="--i:${index}">
-      <span class="panel-tab"><img src="${categoryIcons[cmd.category]}" alt="" width="22" height="22">${t(`tab_${cmd.category}`)}</span>
-      <h3 class="cmd-name">${highlight(cmd.name[currentLang], query)}</h3>
-      <p class="cmd-desc" id="cmd-desc-${index}">${highlight(cmd.desc[currentLang], query)}</p>
-      <button type="button" class="cmd-more" aria-expanded="false" aria-controls="cmd-desc-${index}" hidden><span>${t('read_more')}</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-    </article>`).join('');
-  updateClamps();
-}
-
-function updateClamps() {
-  if (commandList.classList.contains('is-searching')) return;
-  commandList.querySelectorAll('.cmd:not(.is-open)').forEach((card) => {
-    const desc = card.querySelector('.cmd-desc');
-    card.querySelector('.cmd-more').hidden = desc.scrollHeight <= desc.clientHeight + 2;
-  });
-}
-
-function renderLegalDoc(animate = false) {
-  docBody.innerHTML = legalDocs[currentDoc][currentLang];
-  if (!animate) return;
-  docBody.classList.remove('is-entering');
-  void docBody.offsetWidth;
-  docBody.classList.add('is-entering');
-}
-
-function selectDoc(tab, moveFocus = false) {
-  docTabs.forEach((item) => {
-    item.setAttribute('aria-selected', item === tab);
-    item.tabIndex = item === tab ? 0 : -1;
-  });
-  currentDoc = tab.dataset.doc;
-  docBody.setAttribute('aria-labelledby', tab.id);
-  renderLegalDoc(true);
-  if (moveFocus) tab.focus();
+  label.textContent = t('copied');
+  button.classList.add('is-copied');
+  setTimeout(() => {
+    label.textContent = t('copy');
+    button.classList.remove('is-copied');
+  }, 1600);
 }
 
 function showQuote(index, announce = false) {
@@ -922,17 +984,17 @@ function talk() {
   sprite.classList.add('is-bump');
 }
 
-function storeLanguage(lang) {
+function store(key, value) {
   try {
-    localStorage.setItem('lang', lang);
+    localStorage.setItem(key, value);
   } catch {
     return;
   }
 }
 
-function storedLanguage() {
+function stored(key) {
   try {
-    return localStorage.getItem('lang');
+    return localStorage.getItem(key);
   } catch {
     return null;
   }
@@ -953,35 +1015,14 @@ function setLanguage(lang) {
   });
   renderCommands();
   renderLegalDoc();
+  renderPath();
   showQuote(quoteIndex);
 }
 
 function initialLanguage() {
-  const stored = storedLanguage();
-  if (stored === 'fr' || stored === 'en') return stored;
+  const saved = stored('lang');
+  if (saved === 'fr' || saved === 'en') return saved;
   return (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
-}
-
-function setupGallery() {
-  const track = document.getElementById('gallery-track');
-  const slides = [...track.children];
-  const prev = document.getElementById('gallery-prev');
-  const next = document.getElementById('gallery-next');
-  const counter = document.getElementById('gallery-count');
-  let current = 0;
-  const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
-  const update = () => {
-    const atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
-    current = atEnd ? slides.length - 1 : Math.round(track.scrollLeft / step());
-    counter.textContent = `${current + 1} / ${slides.length}`;
-    prev.disabled = current === 0;
-    next.disabled = current === slides.length - 1;
-  };
-  const go = (index) => track.scrollTo({ left: index * step(), behavior: reducedMotion.matches ? 'auto' : 'smooth' });
-  prev.addEventListener('click', () => go(current - 1));
-  next.addEventListener('click', () => go(current + 1));
-  track.addEventListener('scroll', update, { passive: true });
-  update();
 }
 
 function setupObservers() {
@@ -1003,75 +1044,52 @@ function setupObservers() {
       else link.removeAttribute('aria-current');
     });
   }), { rootMargin: '-45% 0px -50% 0px' });
-  ['top', 'features', 'commands', 'legal'].forEach((id) => spy.observe(document.getElementById(id)));
+  ['top', 'features', 'commands', 'finale'].forEach((id) => spy.observe(document.getElementById(id)));
 }
 
 function bindEvents() {
   document.querySelectorAll('.lang-btn').forEach((button) => button.addEventListener('click', () => {
     setLanguage(button.dataset.lang);
-    storeLanguage(button.dataset.lang);
+    store('lang', button.dataset.lang);
   }));
   document.getElementById('talk').addEventListener('click', talk);
-  searchInput.addEventListener('input', () => renderCommands());
+  searchInput.addEventListener('input', renderCommands);
 
   chipBar.addEventListener('click', (event) => {
     const chip = event.target.closest('.chip');
     if (!chip) return;
+    searchInput.value = '';
     currentCategory = chip.dataset.cat;
-    renderCommands(true);
+    renderCommands();
   });
 
-  commandList.addEventListener('click', (event) => {
-    const more = event.target.closest('.cmd-more');
-    if (more) {
-      const open = more.closest('.cmd').classList.toggle('is-open');
-      more.setAttribute('aria-expanded', open);
-      more.querySelector('span').textContent = t(open ? 'read_less' : 'read_more');
-      return;
-    }
+  document.addEventListener('click', (event) => {
+    const copy = event.target.closest('.copy');
+    const action = event.target.closest('.step-action');
+    if (copy) copyCommand(copy);
+    if (action) completeStep(action.closest('.step').dataset.step);
+    else if (event.target.closest('[data-invite]')) completeStep('add');
     if (event.target.closest('[data-reset]')) {
       searchInput.value = '';
-      currentCategory = 'all';
-      renderCommands(true);
+      currentCategory = 'essentials';
+      renderCommands();
       searchInput.focus();
     }
   });
 
-  document.querySelector('.doc-tabs').addEventListener('click', (event) => {
-    const tab = event.target.closest('[role="tab"]');
-    if (tab) selectDoc(tab);
-  });
-
-  document.querySelector('.doc-tabs').addEventListener('keydown', (event) => {
-    const index = docTabs.indexOf(document.activeElement);
-    const moves = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: docTabs.length - 1 };
-    if (index < 0 || !(event.key in moves)) return;
-    event.preventDefault();
-    selectDoc(docTabs[(moves[event.key] + docTabs.length) % docTabs.length], true);
-  });
-
   document.addEventListener('keydown', (event) => {
-    if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey || home.hidden) return;
     if (event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
     event.preventDefault();
     searchInput.focus();
   });
 
-  let resizeFrame = 0;
-  window.addEventListener('resize', () => {
-    cancelAnimationFrame(resizeFrame);
-    resizeFrame = requestAnimationFrame(updateClamps);
-  });
-
+  window.addEventListener('hashchange', route);
   window.addEventListener('load', () => {
-    const target = location.hash && document.getElementById(location.hash.slice(1));
-    if (target) target.scrollIntoView({ behavior: 'instant' });
     const preload = () => new Set(quoteFaces).forEach((face) => { new Image().src = `assets/sprites/chihiro-${face}.webp`; });
     if ('requestIdleCallback' in window) requestIdleCallback(preload);
     else setTimeout(preload, 1500);
   });
-
-  if (document.fonts) document.fonts.ready.then(updateClamps);
 }
 
 async function loadLiveStats() {
@@ -1085,7 +1103,7 @@ async function loadLiveStats() {
       const value = stats[el.dataset.liveStat];
       if (!Number.isInteger(value) || value <= 0) return;
       el.textContent = value.toLocaleString();
-      el.closest('.stat').hidden = false;
+      el.closest('[data-live]').hidden = false;
     });
   } catch (error) {
     console.warn(error);
@@ -1093,10 +1111,10 @@ async function loadLiveStats() {
 }
 
 function init() {
-  document.querySelectorAll('[data-cmd-total]').forEach((el) => { el.textContent = commandsData.length; });
+  doneSteps = new Set((stored('steps') || '').split(',').filter((key) => stepKeys.includes(key)));
   buildChips();
   setLanguage(initialLanguage());
-  setupGallery();
+  route();
   setupObservers();
   bindEvents();
   loadLiveStats();

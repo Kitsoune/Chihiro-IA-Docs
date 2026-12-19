@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Chihiro [AI] · L'Ultime Bot Discord Danganronpa</title>
-  <meta name="description" content="Chihiro [AI] est un bot Discord Danganronpa persistant avec Tamagotchi Alter Ego, mini-jeux de procès de classe, pêche, quêtes, niveaux, cartes de profil et boîte mail Components V2.">
+  <meta name="description" content="Chihiro [AI] est un bot Discord Danganronpa gratuit : Tamagotchi, procès de classe, 1854 cartes à collectionner et à jouer en duel, RPG, pêche et chambres à décorer.">
   <link rel="canonical" href="https://chihiro.kitsoune.fr/">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta name="theme-color" content="#0c090d">
 
   <meta property="og:title" content="Chihiro [AI] · L'Ultime Bot Discord Danganronpa">
-  <meta property="og:description" content="Documentation officielle, Conditions d'Utilisation, Politique de Confidentialité et console de commandes pour Chihiro [AI].">
+  <meta property="og:description" content="Chihiro [AI] est un bot Discord Danganronpa gratuit : Tamagotchi, procès de classe, 1854 cartes à collectionner et à jouer en duel, RPG, pêche et chambres à décorer.">
   <meta property="og:image" content="https://chihiro.kitsoune.fr/assets/og-banner.jpg">
   <meta property="og:url" content="https://chihiro.kitsoune.fr/">
   <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
   <link rel="preload" href="assets/fonts/pixel.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -40,55 +40,49 @@
       <a href="#top" class="brand">
         <img src="assets/avatar.webp" alt="" class="brand-avatar" width="40" height="40">
         <span class="brand-name">CHIHIRO <span class="brand-ai">[AI]</span></span>
-        <span class="brand-version">v2.53.5</span>
+        <span class="brand-version">v3.0.0</span>
       </a>
 
       <nav class="topnav" aria-label="Navigation">
-        <a href="#features" data-spy="features"><span data-i18n="nav_features">Fonctionnalités</span></a>
+        <a href="#features" data-spy="features"><span data-i18n="nav_features">Découvrir</span></a>
         <a href="#commands" data-spy="commands"><span data-i18n="nav_commands">Commandes</span></a>
-        <a href="#legal" data-spy="legal"><span data-i18n="nav_docs">Documentation & ToS</span></a>
-        <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><span data-i18n="nav_support">Support Discord</span></a>
+        <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><span data-i18n="nav_support">Support</span></a>
       </nav>
 
       <div class="lang" role="group" aria-label="Langue / Language">
         <button type="button" class="lang-btn" data-lang="fr" aria-pressed="true">FR</button>
         <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
       </div>
+
+      <a href="https://discord.com/oauth2/authorize?client_id=1427232805435474021" target="_blank" rel="noopener" class="plate plate--pink topbar-invite" data-invite data-i18n="btn_invite_short">Ajouter</a>
     </div>
   </header>
 
   <main id="main">
+    <div id="home">
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero_tag">ALTER EGO v2.53.5 EN LIGNE</span></p>
           <h1 class="logo">
             <span class="logo-word">CHIHIRO</span>
             <span class="plate plate--pink logo-ai">[AI]</span>
           </h1>
-          <p class="plate kicker">ALTER EGO · DANGANRONPA TAMAGOTCHI</p>
-          <p class="hero-title" data-i18n="hero_title">L'Ultime Intelligence Artificielle sur Discord</p>
-          <p class="hero-subtitle" data-i18n="hero_subtitle">Prenez soin de Chihiro, participez aux débats de classe contre Monokuma, montez de niveau avec les quêtes et vivez l'expérience Danganronpa sur vos serveurs !</p>
+          <p class="hero-title"><span class="slab slab--white" data-i18n="hero_title_1">Élève Chihiro.</span> <span class="slab" data-i18n="hero_title_2">Déjoue Monokuma.</span></p>
+          <p class="hero-subtitle" data-i18n="hero_subtitle"></p>
 
           <div class="hero-actions">
-            <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn plate plate--pink">
-              <img src="assets/ui/heart.png" alt="" width="24" height="24" class="px">
-              <span data-i18n="btn_invite">Inviter Chihiro</span>
-            </a>
-            <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" class="btn plate">
+            <a href="https://discord.com/oauth2/authorize?client_id=1427232805435474021" target="_blank" rel="noopener" class="btn plate plate--pink" data-invite>
               <svg class="icon"><use href="#i-chat"/></svg>
-              <span data-i18n="btn_support">Serveur de Support</span>
+              <span data-i18n="btn_invite">Ajouter à Discord</span>
             </a>
+            <a href="#start" class="plate btn-ghost" data-i18n="btn_steps">Comment jouer</a>
           </div>
 
-          <dl class="stats">
-            <div class="stat"><dt>Version</dt><dd>v2.53.5</dd></div>
-            <div class="stat"><dt data-i18n="stat_langs">Langues</dt><dd>8</dd></div>
-            <div class="stat"><dt data-i18n="stat_cmds">Commandes</dt><dd data-cmd-total>51</dd></div>
-            <div class="stat"><dt data-i18n="stat_hope">Espoir</dt><dd>100%</dd></div>
-            <div class="stat" hidden><dt data-i18n="stat_players">Joueurs</dt><dd data-live-stat="users"></dd></div>
-            <div class="stat" hidden><dt data-i18n="stat_servers">Serveurs</dt><dd data-live-stat="servers"></dd></div>
-          </dl>
+          <ul class="proof">
+            <li><img src="assets/ui/monocoins.png" alt="" width="24" height="24" class="px"><span data-i18n="proof_free">Gratuit</span></li>
+            <li data-live hidden><img src="assets/ui/heart.png" alt="" width="24" height="24" class="px"><strong data-live-stat="users"></strong><span data-i18n="stat_players">joueurs</span></li>
+            <li data-live hidden><img src="assets/ui/trophy.png" alt="" width="24" height="24" class="px"><strong data-live-stat="servers"></strong><span data-i18n="stat_servers">serveurs</span></li>
+          </ul>
         </div>
 
         <div class="stage">
@@ -102,101 +96,103 @@
             </span>
           </button>
           <p class="sr-only" id="dialogue-live" aria-live="polite"></p>
-          <p class="stage-hint"><img src="assets/ui/star.png" alt="" width="18" height="18" class="px"> <span data-i18n="sprite_hint">Clique sur Chihiro pour lui parler !</span></p>
         </div>
       </div>
       <div class="checker" aria-hidden="true"></div>
     </section>
 
+    <section class="section" id="start">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" data-i18n="start_title">Commence en 3 étapes</h2>
+        </header>
+
+        <div class="hope" id="hope" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25" aria-label="Espoir" data-i18n-attr="aria-label:hope_label">
+          <span class="hope-label"><img src="assets/ui/heart.png" alt="" width="24" height="24" class="px"><span data-i18n="hope_label">Espoir</span> <strong id="hope-value">25 %</strong></span>
+          <span class="hope-bar"><span class="hope-fill" id="hope-fill"></span></span>
+        </div>
+        <p class="hope-note" id="hope-note" aria-live="polite"></p>
+
+        <ol class="path" id="path">
+          <li class="step" data-step="add">
+            <img class="step-door px" src="assets/duel/door_here.png" alt="" width="52" height="68">
+            <div class="step-copy">
+              <h3 class="step-title" data-i18n="step_add_title">Ajoute-le</h3>
+              <p data-i18n="step_add_desc">Sur ton serveur, ou juste sur ton compte.</p>
+            </div>
+            <a href="https://discord.com/oauth2/authorize?client_id=1427232805435474021" target="_blank" rel="noopener" class="plate step-action" data-invite data-i18n="btn_invite">Ajouter à Discord</a>
+          </li>
+          <li class="step" data-step="open">
+            <img class="step-door px" src="assets/duel/door_locked.png" alt="" width="52" height="68">
+            <div class="step-copy">
+              <h3 class="step-title" data-i18n="step_open_title">Ouvre sa chambre</h3>
+              <p data-i18n="step_open_desc">Tout le jeu part de cet écran.</p>
+            </div>
+            <button type="button" class="plate copy step-action" data-copy="cmd_home"><code data-i18n="cmd_home">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+          </li>
+          <li class="step" data-step="learn">
+            <img class="step-door px" src="assets/duel/boss_locked.png" alt="" width="52" height="68">
+            <div class="step-copy">
+              <h3 class="step-title" data-i18n="step_learn_title">Suis le tuto</h3>
+              <p data-i18n="step_learn_desc">Il te guide et te donne tes premières récompenses.</p>
+            </div>
+            <button type="button" class="plate copy step-action" data-copy="cmd_tuto"><code data-i18n="cmd_tuto">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+          </li>
+        </ol>
+
+        <div class="path-end" id="path-end" hidden>
+          <img src="assets/chihiro_hype.gif" alt="" class="px" loading="lazy">
+          <p data-i18n="path_end">Espoir au maximum ! Chihiro t'attend sur Discord.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="features">
       <div class="container">
         <header class="section-head reveal">
-          <p class="plate plate--pink section-tag" data-i18n="features_tag">CAPACITÉS DU SYSTÈME</p>
-          <h2 class="section-title" data-i18n="features_title">Une immersion complète dans l'Espoir</h2>
-          <p class="section-desc" data-i18n="features_desc">Développé pour apporter l'ambiance authentique de Kibougamine avec une interface ultra-moderne.</p>
+          <h2 class="section-title" data-i18n="features_title">Cinq raisons de rester</h2>
         </header>
-
-        <div class="features">
-          <article class="panel feature reveal" data-cat="tamagotchi">
-            <span class="panel-tab"><img src="assets/ui/heart.png" alt="" width="24" height="24" class="px">01</span>
-            <h3 class="feature-title" data-i18n="feat1_title">e-Handbook & Tamagotchi</h3>
-            <p data-i18n="feat1_desc">Dashboard interactif /chihiro avec 9 raccourcis rapides, jauges d'Espoir/Faim/Désespoir, thèmes de personnages et cartes de profil V2.</p>
+        <div class="tiles">
+          <article class="tile reveal">
+            <img class="tile-art" src="assets/promo/room.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="tile-copy">
+              <h3 class="tile-title" data-i18n="tile_room_title"></h3>
+              <p data-i18n="tile_room_desc"></p>
+              <button type="button" class="plate copy" data-copy="cmd_room"><code data-i18n="cmd_room">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+            </div>
           </article>
-          <article class="panel feature reveal" data-cat="games">
-            <span class="panel-tab"><img src="assets/ui/truth-bullet.png" alt="" width="24" height="24" class="px">02</span>
-            <h3 class="feature-title" data-i18n="feat2_title">Mini-Jeux & Débats de Classe</h3>
-            <p data-i18n="feat2_desc">Défiez Monokuma en Débat Non-Stop, duel de réfutation, jeu du pendu ou morpion contre Chiaki Nanami, et tentez MonoMono Slots ou le blackjack contre Celestia.</p>
+          <article class="tile reveal">
+            <img class="tile-art" src="assets/promo/cards.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="tile-copy">
+              <h3 class="tile-title" data-i18n="tile_cards_title"></h3>
+              <p data-i18n="tile_cards_desc"></p>
+              <button type="button" class="plate copy" data-copy="cmd_duel"><code data-i18n="cmd_duel">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+            </div>
           </article>
-          <article class="panel feature reveal" data-cat="fishing">
-            <span class="panel-tab"><img src="assets/ui/fishing-rod.png" alt="" width="24" height="24" class="px">03</span>
-            <h3 class="feature-title" data-i18n="feat3_title">Lac de l'Espoir & Capsules</h3>
-            <p data-i18n="feat3_desc">Pêchez des dizaines d'espèces uniques, traquez les poissons chromatiques, défiez vos amis en duel et ouvrez des capsules MonoMono.</p>
+          <article class="tile reveal">
+            <img class="tile-art" src="assets/promo/trial.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="tile-copy">
+              <h3 class="tile-title" data-i18n="tile_trial_title"></h3>
+              <p data-i18n="tile_trial_desc"></p>
+              <button type="button" class="plate copy" data-copy="cmd_debate"><code data-i18n="cmd_debate">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+            </div>
           </article>
-          <article class="panel feature reveal" data-cat="mail">
-            <span class="panel-tab"><img src="assets/ui/mailbox.png" alt="" width="24" height="24" class="px">04</span>
-            <h3 class="feature-title" data-i18n="feat4_title">Boîte Mail Components V2</h3>
-            <p data-i18n="feat4_desc">Système de courrier nouvelle génération avec boutons d'actions et envoi de pièces jointes sans spam.</p>
+          <article class="tile reveal">
+            <img class="tile-art" src="assets/promo/quest.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="tile-copy">
+              <h3 class="tile-title" data-i18n="tile_quest_title"></h3>
+              <p data-i18n="tile_quest_desc"></p>
+              <button type="button" class="plate copy" data-copy="cmd_quest"><code data-i18n="cmd_quest">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+            </div>
           </article>
-          <article class="panel feature reveal" data-cat="progression">
-            <span class="panel-tab"><img src="assets/ui/star.png" alt="" width="24" height="24" class="px">05</span>
-            <h3 class="feature-title" data-i18n="feat5_title">Neo World Quest</h3>
-            <p data-i18n="feat5_desc">Un RPG sans fin dans la console pixel de Chiaki : choisissez votre camp, votre race et votre classe Ultime, battez des boss, forgez votre équipement, formez une équipe et envoyez Alter Ego en expédition.</p>
+          <article class="tile reveal">
+            <img class="tile-art" src="assets/promo/events.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="tile-copy">
+              <h3 class="tile-title" data-i18n="tile_events_title"></h3>
+              <p data-i18n="tile_events_desc"></p>
+              <button type="button" class="plate copy" data-copy="cmd_pass"><code data-i18n="cmd_pass">/</code><span class="copy-label" data-i18n="copy">Copier</span></button>
+            </div>
           </article>
-          <article class="panel feature reveal" data-cat="tamagotchi">
-            <span class="panel-tab"><img src="assets/ui/trophy.png" alt="" width="24" height="24" class="px">06</span>
-            <h3 class="feature-title" data-i18n="feat6_title">Mode École</h3>
-            <p data-i18n="feat6_desc">10 chapitres pour reconstruire les Monokuma de secours, recruter toute la classe et remplir les bulletins.</p>
-          </article>
-          <article class="panel feature reveal" data-cat="games">
-            <span class="panel-tab"><img src="assets/ui/monocoins.png" alt="" width="24" height="24" class="px">07</span>
-            <h3 class="feature-title" data-i18n="feat7_title">Chihiro TCG</h3>
-            <p data-i18n="feat7_desc">1854 cartes Danganronpa (DR1, DR2, V3 et séries spéciales) à collectionner avec /tcg : boosters quotidiens, 7 raretés, étoiles et un index mondial.</p>
-          </article>
-          <article class="panel feature reveal" data-cat="economy">
-            <span class="panel-tab"><img src="assets/ui/monocoins.png" alt="" width="24" height="24" class="px">08</span>
-            <h3 class="feature-title" data-i18n="feat8_title">Marché, Mine & Passe</h3>
-            <p data-i18n="feat8_desc">Enchères de cartes, liste de souhaits, mine qui travaille sans toi, passe de combat mensuel et gamepass permanents.</p>
-          </article>
-        </div>
-
-        <div class="gallery reveal" role="region" aria-roledescription="carousel" aria-label="Galerie" data-i18n-attr="aria-label:gallery_label">
-          <ul class="gallery-track" id="gallery-track" tabindex="0">
-            <li class="slide">
-              <figure>
-                <img src="assets/promo/tamagotchi.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <figcaption class="plate plate--pink" data-i18n="g1">Élève ton Alter Ego</figcaption>
-              </figure>
-            </li>
-            <li class="slide">
-              <figure>
-                <img src="assets/promo/trial.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <figcaption class="plate plate--pink" data-i18n="g2">Gagne le procès de classe</figcaption>
-              </figure>
-            </li>
-            <li class="slide">
-              <figure>
-                <img src="assets/promo/fishing.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <figcaption class="plate plate--pink" data-i18n="g3">Attrape 50 poissons</figcaption>
-              </figure>
-            </li>
-            <li class="slide">
-              <figure>
-                <img src="assets/promo/capsules.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <figcaption class="plate plate--pink" data-i18n="g4">Ouvre des capsules MonoMono</figcaption>
-              </figure>
-            </li>
-            <li class="slide">
-              <figure>
-                <img src="assets/promo/leaderboards.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <figcaption class="plate plate--pink" data-i18n="g5">Grimpe dans les classements</figcaption>
-              </figure>
-            </li>
-          </ul>
-          <div class="gallery-ui">
-            <button type="button" class="gallery-btn plate" id="gallery-prev" aria-label="Image précédente" data-i18n-attr="aria-label:gallery_prev"><svg class="icon flip"><use href="#i-arrow"/></svg></button>
-            <p class="gallery-count" id="gallery-count" aria-live="polite">1 / 5</p>
-            <button type="button" class="gallery-btn plate" id="gallery-next" aria-label="Image suivante" data-i18n-attr="aria-label:gallery_next"><svg class="icon"><use href="#i-arrow"/></svg></button>
-          </div>
         </div>
       </div>
     </section>
@@ -204,39 +200,51 @@
     <section class="section" id="commands">
       <div class="container">
         <header class="section-head reveal">
-          <p class="plate plate--pink section-tag" data-i18n="cmd_tag">CONSOLE DES COMMANDES</p>
-          <h2 class="section-title" data-i18n="cmd_title">Toutes les commandes en un coup d'œil</h2>
+          <h2 class="section-title" data-i18n="cmd_title">Les commandes</h2>
+          <p class="section-desc" data-i18n="cmd_desc">Ces six-là suffisent pour bien jouer. Les autres sont rangées par thème.</p>
         </header>
 
-        <div class="toolbar reveal">
+        <div class="toolbar">
           <label class="search">
             <span class="sr-only" data-i18n="search_label">Rechercher une commande</span>
             <svg class="icon search-icon"><use href="#i-search"/></svg>
             <input type="search" id="cmd-search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Rechercher une commande..." data-i18n-attr="placeholder:search_placeholder">
             <kbd class="search-kbd" aria-hidden="true">/</kbd>
           </label>
-          <div class="chips" id="chips" role="group" aria-label="Catégories" data-i18n-attr="aria-label:cat_label"></div>
+          <div class="chips" id="chips" role="group" aria-label="Thèmes" data-i18n-attr="aria-label:cat_label"></div>
           <p class="cmd-count" id="cmd-count" aria-live="polite"></p>
         </div>
 
-        <div class="cmd-grid" id="commands-list"></div>
+        <div class="cmd-list" id="commands-list"></div>
       </div>
     </section>
 
-    <section class="section" id="legal">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="plate plate--pink section-tag" data-i18n="doc_tag">DOCUMENTS LÉGAUX</p>
-          <h2 class="section-title" data-i18n="doc_title">Transparence & Documentation</h2>
-        </header>
-
-        <div class="doc-tabs" role="tablist" aria-label="Documents">
-          <button type="button" role="tab" class="doc-tab plate" id="tab-tos" data-doc="tos" aria-controls="doc-body" aria-selected="true"><span data-i18n="tab_tos">Conditions d'Utilisation</span></button>
-          <button type="button" role="tab" class="doc-tab plate" id="tab-privacy" data-doc="privacy" aria-controls="doc-body" aria-selected="false" tabindex="-1"><span data-i18n="tab_privacy">Politique de Confidentialité</span></button>
-          <button type="button" role="tab" class="doc-tab plate" id="tab-readme" data-doc="readme" aria-controls="doc-body" aria-selected="false" tabindex="-1"><span data-i18n="tab_readme">Documentation</span></button>
+    <section class="finale" id="finale">
+      <div class="container finale-inner">
+        <div class="stage-rays" aria-hidden="true"></div>
+        <img class="finale-sprite" src="assets/sprites/chihiro-12.webp" alt="" width="294" height="544" loading="lazy" decoding="async">
+        <div class="finale-copy">
+          <h2 class="section-title" data-i18n="finale_title">Il n'attend plus que toi</h2>
+          <p class="section-desc" data-i18n="finale_desc">Deux clics pour l'inviter. Sa chambre est déjà prête.</p>
+          <a href="https://discord.com/oauth2/authorize?client_id=1427232805435474021" target="_blank" rel="noopener" class="btn plate plate--pink" data-invite>
+            <svg class="icon"><use href="#i-chat"/></svg>
+            <span data-i18n="btn_invite">Ajouter à Discord</span>
+          </a>
         </div>
+      </div>
+    </section>
+    </div>
 
-        <article class="panel doc" id="doc-body" role="tabpanel" aria-labelledby="tab-tos" tabindex="0"></article>
+    <section class="section" id="legal" hidden>
+      <div class="container">
+        <a href="#top" class="text-link back"><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"/></svg> <span data-i18n="back_home">Retour à l'accueil</span></a>
+        <h1 class="section-title" data-i18n="doc_title">Documents</h1>
+        <nav class="doc-tabs" aria-label="Documents">
+          <a class="doc-tab plate" href="#tos" data-doc="tos" data-i18n="tab_tos">Conditions d'utilisation</a>
+          <a class="doc-tab plate" href="#privacy" data-doc="privacy" data-i18n="tab_privacy">Confidentialité</a>
+          <a class="doc-tab plate" href="#docs" data-doc="readme" data-i18n="tab_readme">À propos du bot</a>
+        </nav>
+        <article class="panel doc" id="doc-body"></article>
       </div>
     </section>
   </main>
@@ -246,54 +254,25 @@
     <div class="container">
       <p class="disclaimer" data-i18n="disclaimer"><strong>Avertissement Fan Project :</strong> Chihiro [AI] est un projet de fan à but non lucratif créé à des fins d'apprentissage et de divertissement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les noms, personnages, sprites et univers appartiennent exclusivement à leurs ayants droit respectifs.</p>
 
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#top" class="brand">
-            <img src="assets/avatar.webp" alt="" class="brand-avatar" width="40" height="40" loading="lazy">
-            <span class="brand-name">CHIHIRO <span class="brand-ai">[AI]</span></span>
-          </a>
-          <p data-i18n="footer_desc">L'Ultime Programmeur et Alter Ego au service de vos serveurs Discord.</p>
-        </div>
-
-        <div class="footer-col">
-          <h2 class="footer-title" data-i18n="footer_nav">Navigation</h2>
-          <ul>
-            <li><a href="#features" data-i18n="nav_features">Fonctionnalités</a></li>
-            <li><a href="#commands" data-i18n="nav_commands">Commandes</a></li>
-            <li><a href="#legal" data-i18n="nav_docs">Documentation & ToS</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h2 class="footer-title" data-i18n="footer_community">Communauté</h2>
-          <ul>
-            <li><a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" data-i18n="btn_support">Serveur de Support</a></li>
-            <li><a href="https://discord.com/terms" target="_blank" rel="noopener" data-i18n="footer_discord_terms">Conditions Discord</a></li>
-            <li><a href="https://discord.com/privacy" target="_blank" rel="noopener" data-i18n="footer_discord_privacy">Vie Privée Discord</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h2 class="footer-title" data-i18n="footer_dev">Développeur</h2>
-          <ul>
-            <li><a href="https://github.com/Kitsoune" target="_blank" rel="noopener">GitHub @Kitsoune</a></li>
-            <li>Discord : @xkitsoune</li>
-          </ul>
-        </div>
-      </div>
+      <nav class="footer-links" aria-label="Liens" data-i18n-attr="aria-label:footer_links">
+        <a href="#tos" data-i18n="tab_tos">Conditions d'utilisation</a>
+        <a href="#privacy" data-i18n="tab_privacy">Confidentialité</a>
+        <a href="#docs" data-i18n="tab_readme">À propos du bot</a>
+        <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener" data-i18n="btn_support">Serveur de support</a>
+        <a href="https://github.com/Kitsoune" target="_blank" rel="noopener">GitHub @Kitsoune</a>
+      </nav>
 
       <div class="footer-bottom">
         <p data-i18n="footer_copy">© 2026 Chihiro [AI] · Développé avec Espoir par KITS Progress Inc.</p>
-        <p data-i18n="footer_host">Hébergé fièrement sur GitHub Pages.</p>
       </div>
     </div>
   </footer>
 
   <nav class="dock" aria-label="Navigation">
-    <a href="#features" data-spy="features"><svg class="icon"><use href="#i-star"/></svg><span data-i18n="dock_features">Fonctions</span></a>
+    <a href="#features" data-spy="features"><svg class="icon"><use href="#i-star"/></svg><span data-i18n="nav_features">Découvrir</span></a>
     <a href="#commands" data-spy="commands"><svg class="icon"><use href="#i-cmd"/></svg><span data-i18n="nav_commands">Commandes</span></a>
-    <a href="#legal" data-spy="legal"><svg class="icon"><use href="#i-doc"/></svg><span data-i18n="dock_legal">Légal</span></a>
-    <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg><span>Discord</span></a>
+    <a href="https://discord.gg/UzPgkAeshc" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg><span data-i18n="nav_support">Support</span></a>
+    <a href="https://discord.com/oauth2/authorize?client_id=1427232805435474021" target="_blank" rel="noopener" class="dock-invite" data-invite><span data-i18n="btn_invite_short">Ajouter</span></a>
   </nav>
 
   <script src="app.js" defer></script>
