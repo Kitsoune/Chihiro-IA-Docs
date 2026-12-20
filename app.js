@@ -431,8 +431,8 @@ const commandsData = [
     name: { fr: "/chambre", en: "/room" },
     category: "tamagotchi",
     desc: {
-      fr: "Décore chez Chihiro : plus de 300 meubles en 5 raretés et 7 styles, 8 papiers peints, une boutique et un inventaire. Achète la salle de classe, le labo d'Alter Ego, le jardin et la salle du Procès, puis choisis la pièce affichée sur /chihiro. Chaque pièce possédée donne un petit bonus permanent, certains meubles rares aussi une fois placés. Le coffre-fort garde une partie des Monocoins après un Game Over. Les événements de l'année offrent des meubles exclusifs, jamais vendus.",
-      en: "Decorate Chihiro's home: more than 300 pieces of furniture in 5 rarities and 7 styles, 8 wallpapers, a shop and an inventory. Buy the classroom, Alter Ego's lab, the garden and the trial grounds, then pick the room shown on /chihiro. Every room you own gives a small permanent bonus, and some rare furniture too once placed. The safe keeps part of the Monocoins after a Game Over. Yearly events give exclusive furniture that is never sold."
+      fr: "Décore chez Chihiro : plus de 300 meubles en 5 raretés et 7 styles, 8 papiers peints, une boutique et un inventaire. Achète la salle de classe, le labo d'Alter Ego, le jardin et la salle du Procès, puis choisis la pièce affichée sur /chihiro. Choisis un meuble pour le voir dans la pièce avant de le placer. Chaque pièce possédée donne un petit bonus permanent, et chaque meuble aussi une fois placé, sauf ceux de base. Le coffre-fort garde une partie des Monocoins après un Game Over. Les événements de l'année offrent des meubles et des décorations exclusifs, jamais vendus, que tu places où tu veux.",
+      en: "Decorate Chihiro's home: more than 300 pieces of furniture in 5 rarities and 7 styles, 8 wallpapers, a shop and an inventory. Buy the classroom, Alter Ego's lab, the garden and the trial grounds, then pick the room shown on /chihiro. Choose a piece to see it in the room before placing it. Every room you own gives a small permanent bonus, and so does every piece of furniture once placed, except the starter ones. The safe keeps part of the Monocoins after a Game Over. Yearly events give exclusive furniture and decorations that are never sold, and you place them as you like."
     }
   },
   {
@@ -624,7 +624,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v3.0.1</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v3.1.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -653,7 +653,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v3.0.1</h1>
+      <h1>Official Documentation · Chihiro [AI] v3.1.0</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
