@@ -175,16 +175,16 @@ const commandsData = [
     name: { fr: "/inventaire", en: "/inventory" },
     category: "economy",
     desc: {
-      fr: "Ouvre ton inventaire illustré, avec des onglets Nourriture, Objets et Poissons : images, quantités, rareté et effets de chaque article, un menu de tri et un bouton pour nourrir Chihiro ou lui offrir un objet. Dans l'onglet Poissons, vends un poisson ou toute une pile contre des Monocoins, donne-en un à manger à Chihiro, ou échange une pile contre des Chiboosters (plus le poisson est rare, moins il en faut : 20 communs, 8 rares, 3 épiques ou 1 légendaire). Les poissons chromatiques et ton plus gros et ton plus lourd de chaque espèce sont toujours gardés. Deux autres onglets montrent tes gamepass et tes thèmes.",
-      en: "Opens your illustrated inventory, with Food, Objects and Fish tabs: pictures, quantities, rarity and each item's effects, a sorting menu and a button to feed Chihiro or give him an object. In the Fish tab, sell a fish or a whole pile for Monocoins, feed one to Chihiro, or trade a pile for Chiboosters (the rarer the fish, the fewer you need: 20 common, 8 rare, 3 epic or 1 legendary). Chromatic fish and your biggest and heaviest fish of each species are always kept. Two more tabs show your gamepasses and themes."
+      fr: "Ouvre ton inventaire illustré, avec des onglets Nourriture, Objets, Poissons et Meubles : images, quantités, rareté et effets de chaque article, un menu de tri et un bouton pour nourrir Chihiro ou lui offrir un objet. Dans l'onglet Poissons, vends un poisson ou toute une pile contre des Monocoins, donne-en un à manger à Chihiro, ou échange une pile contre des Chiboosters (plus le poisson est rare, moins il en faut : 20 communs, 8 rares, 3 épiques ou 1 légendaire). Les poissons chromatiques et ton plus gros et ton plus lourd de chaque espèce sont toujours gardés. Deux autres onglets montrent tes gamepass et tes thèmes.",
+      en: "Opens your illustrated inventory, with Food, Objects, Fish and Furniture tabs: pictures, quantities, rarity and each item's effects, a sorting menu and a button to feed Chihiro or give him an object. In the Fish tab, sell a fish or a whole pile for Monocoins, feed one to Chihiro, or trade a pile for Chiboosters (the rarer the fish, the fewer you need: 20 common, 8 rare, 3 epic or 1 legendary). Chromatic fish and your biggest and heaviest fish of each species are always kept. Two more tabs show your gamepasses and themes."
     }
   },
   {
     name: { fr: "/item boutique", en: "/item shop" },
     category: "economy",
     desc: {
-      fr: "La Boutique de l'école : 3 aliments renouvelés toutes les 3 h et 3 objets toutes les 6 h. Chaque carte montre les effets, le prix et combien tu en possèdes. L'onglet Gamepass vend 18 avantages permanents en Monocoins : VIP, X2 XP, X2 Chance, Auto-Pêche, Ange Gardien, Tout faire et d'autres. Les thèmes s'achètent ici aussi.",
-      en: "The School Store: 3 foods that change every 3 hours and 3 objects every 6 hours. Each card shows its effects, price and how many you own. The Gamepass tab sells 18 permanent perks in Monocoins: VIP, 2x XP, 2x Luck, Auto Fish, Guardian Angel, Do Everything and more. Themes are sold here too."
+      fr: "La Boutique de l'école : 3 aliments renouvelés toutes les 3 h et 3 objets toutes les 6 h. Chaque carte montre les effets, le prix et combien tu en possèdes. L'onglet Gamepass vend 18 avantages permanents en Monocoins : VIP, X2 XP, X2 Chance, Auto-Pêche, Ange Gardien, Tout faire et d'autres. Les thèmes et les meubles ont aussi leur onglet.",
+      en: "The School Store: 3 foods that change every 3 hours and 3 objects every 6 hours. Each card shows its effects, price and how many you own. The Gamepass tab sells 18 permanent perks in Monocoins: VIP, 2x XP, 2x Luck, Auto Fish, Guardian Angel, Do Everything and more. Themes and furniture have their own tabs too."
     }
   },
   {
@@ -624,7 +624,7 @@ const legalDocs = {
   },
   readme: {
     fr: `
-      <h1>Documentation Officielle · Chihiro [AI] v3.0.0</h1>
+      <h1>Documentation Officielle · Chihiro [AI] v3.0.1</h1>
       <blockquote>
         <strong>Danganronpa Fan Project :</strong> Chihiro [AI] est un bot Discord d'apprentissage et de divertissement inspiré du chef-d'œuvre de Spike Chunsoft.
       </blockquote>
@@ -653,7 +653,7 @@ const legalDocs = {
       <p>Ce bot est un projet de fan non officiel créé à des fins de divertissement uniquement. Il n'est en aucun cas affilié à <strong>Spike Chunsoft Co., Ltd.</strong> Tous les droits, noms de personnages et visuels appartiennent à leurs ayants droit respectifs.</p>
     `,
     en: `
-      <h1>Official Documentation · Chihiro [AI] v3.0.0</h1>
+      <h1>Official Documentation · Chihiro [AI] v3.0.1</h1>
       <blockquote>
         <strong>Danganronpa Fan Project:</strong> Chihiro [AI] is an entertainment Discord bot inspired by Spike Chunsoft's acclaimed franchise.
       </blockquote>
